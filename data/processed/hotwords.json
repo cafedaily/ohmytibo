@@ -126,7 +126,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 9,
-   "lift": 1.37,
+   "lift": 1.36,
    "docs": 5,
    "share": 0.016,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
@@ -198,7 +198,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 10,
-   "lift": 0.6,
+   "lift": 0.59,
    "docs": 1,
    "share": 0.0096,
    "sample": "Inside OpenAI, dots are quickly becoming the primary way to get things done. We have dots building the dots system. https://t.co/5YtdTspKBk",
@@ -224,7 +224,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 9,
-   "lift": 1.37,
+   "lift": 1.36,
    "docs": 5,
    "share": 0.016,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
@@ -320,7 +320,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 10,
-   "lift": 0.6,
+   "lift": 0.59,
    "docs": 1,
    "share": 0.0096,
    "sample": "Inside OpenAI, dots are quickly becoming the primary way to get things done. We have dots building the dots system. https://t.co/5YtdTspKBk",
@@ -329,7 +329,7 @@
   }
  ],
  "tokens_recent": 313,
- "tokens_base": 1723,
+ "tokens_base": 1722,
  "topics": [
   {
    "topic": "Models",
@@ -500,19 +500,13 @@
    "total": 3
   },
   {
-   "handle": "danshipper",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "AzianMike",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "jxnlco",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "danshipper",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -524,13 +518,19 @@
    "total": 2
   },
   {
-   "handle": "amorriscode",
+   "handle": "AzianMike",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "every",
    "replies": 0,
    "named": 1,
    "total": 1
   },
   {
-   "handle": "every",
+   "handle": "amorriscode",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -557,10 +557,10 @@
   {
    "week": 1,
    "label": "7天前",
-   "reset": 3,
+   "reset": 2,
    "resets": 2,
    "reseted": 0,
-   "banked": 4,
+   "banked": 3,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
@@ -574,10 +574,10 @@
   {
    "week": 2,
    "label": "14天前",
-   "reset": 10,
+   "reset": 11,
    "resets": 3,
    "reseted": 0,
-   "banked": 2,
+   "banked": 3,
    "eod": 0,
    "propagate": 0,
    "propagated": 1,
