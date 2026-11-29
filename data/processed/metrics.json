@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T23:39:55.561994+00:00",
- "generated_at_local": "2026-11-29 07:39",
+ "generated_at": "2026-11-29T07:22:20.628898+00:00",
+ "generated_at_local": "2026-11-29 15:22",
  "timezone": "UTC+8",
  "posts": 960,
  "replies": 691,
@@ -10,15 +10,15 @@
  "resets_tracked": 38,
  "p_24h": 0.02,
  "p_48h": 0.0396,
- "modal_reset_at": "2026-11-29T06:39:55.561994+00:00",
+ "modal_reset_at": "2026-11-30T06:22:20.628898+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1424,
-  "brier_baseline": 0.1488,
-  "logloss": 0.438,
-  "logloss_baseline": 0.4741,
-  "skill": 0.076,
-  "base_rate": 0.1818
+  "brier": 0.1291,
+  "brier_baseline": 0.1338,
+  "logloss": 0.409,
+  "logloss_baseline": 0.4382,
+  "skill": 0.066,
+  "base_rate": 0.1591
  },
  "top_terms": [
   {
@@ -26,9 +26,9 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 4,
-   "lift": 2.35,
+   "lift": 2.41,
    "docs": 5,
-   "share": 0.0179,
+   "share": 0.0192,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
    "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
    "sample_ts": "2026-11-23T17:45:33Z"
@@ -36,23 +36,23 @@
   {
    "term": "chatgpt",
    "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 8,
-   "lift": 1.66,
-   "docs": 6,
-   "share": 0.0179,
-   "sample": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there? ht",
-   "sample_url": "https://x.com/thsottiaux/status/2124322968499282388",
-   "sample_ts": "2026-11-22T02:03:58Z"
+   "count_7d": 5,
+   "count_28d_before": 9,
+   "lift": 1.37,
+   "docs": 5,
+   "share": 0.016,
+   "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
+   "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
+   "sample_ts": "2026-11-23T17:45:33Z"
   },
   {
    "term": "usage",
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 10,
-   "lift": 1.17,
+   "lift": 1.25,
    "docs": 2,
-   "share": 0.0149,
+   "share": 0.016,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
    "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
    "sample_ts": "2026-11-23T17:45:33Z"
@@ -62,9 +62,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.69,
+   "lift": 1.74,
    "docs": 2,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it f",
    "sample_url": "https://x.com/thsottiaux/status/2124998553856844186",
    "sample_ts": "2026-11-23T22:48:30Z"
@@ -74,9 +74,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 4,
-   "lift": 1.45,
+   "lift": 1.51,
    "docs": 1,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
@@ -86,9 +86,21 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.07,
+   "lift": 1.14,
    "docs": 3,
-   "share": 0.0089,
+   "share": 0.0096,
+   "sample": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
+   "sample_url": "https://x.com/thsottiaux/status/2125299248782778588",
+   "sample_ts": "2026-11-24T18:43:21Z"
+  },
+  {
+   "term": "reset",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 7,
+   "lift": 0.98,
+   "docs": 3,
+   "share": 0.0096,
    "sample": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
    "sample_url": "https://x.com/thsottiaux/status/2125299248782778588",
    "sample_ts": "2026-11-24T18:43:21Z"
@@ -98,33 +110,21 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 8,
-   "lift": 0.77,
+   "lift": 0.84,
    "docs": 1,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "reset",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 9,
-   "lift": 0.64,
-   "docs": 3,
-   "share": 0.0089,
-   "sample": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
-   "sample_url": "https://x.com/thsottiaux/status/2125299248782778588",
-   "sample_ts": "2026-11-24T18:43:21Z"
   },
   {
    "term": "gpt",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 9,
-   "lift": 0.64,
+   "lift": 0.71,
    "docs": 1,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
@@ -134,24 +134,12 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 10,
-   "lift": 0.52,
+   "lift": 0.6,
    "docs": 1,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "Inside OpenAI, dots are quickly becoming the primary way to get things done. We have dots building the dots system. https://t.co/5YtdTspKBk",
    "sample_url": "https://x.com/thsottiaux/status/2124923055072043052",
    "sample_ts": "2026-11-23T17:48:30Z"
-  },
-  {
-   "term": "team",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 13,
-   "lift": 0.21,
-   "docs": 3,
-   "share": 0.0089,
-   "sample": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there? ht",
-   "sample_url": "https://x.com/thsottiaux/status/2124322968499282388",
-   "sample_ts": "2026-11-22T02:03:58Z"
   }
  ],
  "surge_terms": [
@@ -160,9 +148,9 @@
    "kind": "phrase",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 2.7,
+   "lift": 2.72,
    "docs": 4,
-   "share": 0.0119,
+   "share": 0.0128,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
    "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
    "sample_ts": "2026-11-23T17:45:33Z"
@@ -172,9 +160,9 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 4,
-   "lift": 2.35,
+   "lift": 2.41,
    "docs": 5,
-   "share": 0.0179,
+   "share": 0.0192,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
    "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
    "sample_ts": "2026-11-23T17:45:33Z"
@@ -186,7 +174,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.006,
+   "share": 0.0064,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
    "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
    "sample_ts": "2026-11-23T17:45:33Z"
@@ -198,7 +186,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.006,
+   "share": 0.0064,
    "sample": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
    "sample_url": "https://x.com/thsottiaux/status/2124922412219486443",
    "sample_ts": "2026-11-23T17:45:56Z"
@@ -210,7 +198,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 1,
-   "share": 0.006,
+   "share": 0.0064,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
@@ -222,7 +210,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 1,
-   "share": 0.006,
+   "share": 0.0064,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
@@ -232,9 +220,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.69,
+   "lift": 1.74,
    "docs": 2,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it f",
    "sample_url": "https://x.com/thsottiaux/status/2124998553856844186",
    "sample_ts": "2026-11-23T22:48:30Z"
@@ -244,33 +232,21 @@
    "kind": "phrase",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.69,
+   "lift": 1.74,
    "docs": 3,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
    "sample_url": "https://x.com/thsottiaux/status/2125299248782778588",
    "sample_ts": "2026-11-24T18:43:21Z"
-  },
-  {
-   "term": "chatgpt",
-   "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 8,
-   "lift": 1.66,
-   "docs": 6,
-   "share": 0.0179,
-   "sample": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there? ht",
-   "sample_url": "https://x.com/thsottiaux/status/2124322968499282388",
-   "sample_ts": "2026-11-22T02:03:58Z"
   },
   {
    "term": "gpt astra",
    "kind": "phrase",
    "count_7d": 2,
    "count_28d_before": 2,
-   "lift": 1.49,
+   "lift": 1.53,
    "docs": 1,
-   "share": 0.006,
+   "share": 0.0064,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
@@ -280,21 +256,33 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 4,
-   "lift": 1.45,
+   "lift": 1.51,
    "docs": 1,
-   "share": 0.0089,
+   "share": 0.0096,
    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
    "sample_ts": "2026-11-26T02:50:10Z"
+  },
+  {
+   "term": "chatgpt",
+   "kind": "word",
+   "count_7d": 5,
+   "count_28d_before": 9,
+   "lift": 1.37,
+   "docs": 5,
+   "share": 0.016,
+   "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
+   "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
+   "sample_ts": "2026-11-23T17:45:33Z"
   },
   {
    "term": "usage",
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 10,
-   "lift": 1.17,
+   "lift": 1.25,
    "docs": 2,
-   "share": 0.0149,
+   "share": 0.016,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
    "sample_url": "https://x.com/thsottiaux/status/2124922313019953319",
    "sample_ts": "2026-11-23T17:45:33Z"
@@ -303,14 +291,9 @@
  "topics": [
   {
    "topic": "Models",
-   "posts": 22,
-   "share": 0.301,
+   "posts": 21,
+   "share": 0.292,
    "examples": [
-    {
-     "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming & defense factory... What can",
-     "url": "https://x.com/thsottiaux/status/2121845965997101118",
-     "ts": "2026-11-15T06:01:14Z"
-    },
     {
      "text": "Codex team might have actually fixed the \"model at capacity\" errors that have been pestering you. https://t.co/EgS0HkOATY",
      "url": "https://x.com/thsottiaux/status/2122206990101536852",
@@ -320,19 +303,19 @@
      "text": "@AdamHoltererer 6.1 Sol forever https://t.co/1aDFb686jX",
      "url": "https://x.com/thsottiaux/status/2122534533216268747",
      "ts": "2026-11-17T03:37:22Z"
+    },
+    {
+     "text": "GPT-6.2 Sol & Astra are *finally* here. We've also expanded ultrafast to Pro 200 plans for GPT-6.2 Sol, it's my go-to model for most day to ",
+     "url": "https://x.com/thsottiaux/status/2122753991000133943",
+     "ts": "2026-11-17T18:09:24Z"
     }
    ]
   },
   {
    "topic": "Plans / pricing",
-   "posts": 15,
-   "share": 0.205,
+   "posts": 14,
+   "share": 0.194,
    "examples": [
-    {
-     "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming & defense factory... What can",
-     "url": "https://x.com/thsottiaux/status/2121845965997101118",
-     "ts": "2026-11-15T06:01:14Z"
-    },
     {
      "text": "GPT-6.2 Sol & Astra are *finally* here. We've also expanded ultrafast to Pro 200 plans for GPT-6.2 Sol, it's my go-to model for most day to ",
      "url": "https://x.com/thsottiaux/status/2122753991000133943",
@@ -342,19 +325,19 @@
      "text": "One of the funny reasons for the difference in vibes between the influencers and the crowd today on 6.2 Sol/Astra is that we gave a few folk",
      "url": "https://x.com/thsottiaux/status/2122929634916679820",
      "ts": "2026-11-18T05:47:21Z"
+    },
+    {
+     "text": "If you have Pro 200/500, I do recommend trying out 6.2 Sol ultrafast, it's quite the blast to use and a completely different feel. I'm excit",
+     "url": "https://x.com/thsottiaux/status/2122929829863735594",
+     "ts": "2026-11-18T05:48:08Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
-   "posts": 12,
-   "share": 0.164,
+   "posts": 11,
+   "share": 0.153,
    "examples": [
-    {
-     "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming & defense factory... What can",
-     "url": "https://x.com/thsottiaux/status/2121845965997101118",
-     "ts": "2026-11-15T06:01:14Z"
-    },
     {
      "text": "Codex team might have actually fixed the \"model at capacity\" errors that have been pestering you. https://t.co/EgS0HkOATY",
      "url": "https://x.com/thsottiaux/status/2122206990101536852",
@@ -364,19 +347,19 @@
      "text": "@JoshPurtell Beauty is in the eye of the beholder, but clearly the models are polarizing. A bit like we had in the early codex days. These m",
      "url": "https://x.com/thsottiaux/status/2122891208968294400",
      "ts": "2026-11-18T03:14:40Z"
+    },
+    {
+     "text": "@theo Try this in codex\n\n> Add this to my custom instructions \"Talk to me ELI5 by default and go deeper if I ask.\"\n\nbut also, team is on it.",
+     "url": "https://x.com/thsottiaux/status/2122949739708809619",
+     "ts": "2026-11-18T07:07:15Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
-   "posts": 11,
-   "share": 0.151,
+   "posts": 10,
+   "share": 0.139,
    "examples": [
-    {
-     "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming & defense factory... What can",
-     "url": "https://x.com/thsottiaux/status/2121845965997101118",
-     "ts": "2026-11-15T06:01:14Z"
-    },
     {
      "text": "GPT-6.2 Sol & Astra are *finally* here. We've also expanded ultrafast to Pro 200 plans for GPT-6.2 Sol, it's my go-to model for most day to ",
      "url": "https://x.com/thsottiaux/status/2122753991000133943",
@@ -386,13 +369,18 @@
      "text": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/fast",
      "url": "https://x.com/thsottiaux/status/2122816458711548126",
      "ts": "2026-11-17T22:17:38Z"
+    },
+    {
+     "text": "@JoshPurtell Beauty is in the eye of the beholder, but clearly the models are polarizing. A bit like we had in the early codex days. These m",
+     "url": "https://x.com/thsottiaux/status/2122891208968294400",
+     "ts": "2026-11-18T03:14:40Z"
     }
    ]
   },
   {
    "topic": "Growth / milestones",
    "posts": 6,
-   "share": 0.082,
+   "share": 0.083,
    "examples": [
     {
      "text": "If you have Pro 200/500, I do recommend trying out 6.2 Sol ultrafast, it's quite the blast to use and a completely different feel. I'm excit",
@@ -414,7 +402,7 @@
   {
    "topic": "Reset / quota",
    "posts": 5,
-   "share": 0.068,
+   "share": 0.069,
    "examples": [
     {
      "text": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFo",
@@ -436,7 +424,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 3,
-   "share": 0.041,
+   "share": 0.042,
    "examples": [
     {
      "text": "Codex team might have actually fixed the \"model at capacity\" errors that have been pestering you. https://t.co/EgS0HkOATY",
@@ -1290,7 +1278,7 @@
    "date": "2026-11-24",
    "posts": 7,
    "replies": 2,
-   "likes": 16124,
+   "likes": 16132,
    "engagement_replies": 3288,
    "reset": 0,
    "banked": 0
@@ -1299,8 +1287,8 @@
    "date": "2026-11-25",
    "posts": 8,
    "replies": 6,
-   "likes": 16960,
-   "engagement_replies": 5332,
+   "likes": 16966,
+   "engagement_replies": 5340,
    "reset": 0,
    "banked": 1
   },
@@ -1308,8 +1296,8 @@
    "date": "2026-11-26",
    "posts": 4,
    "replies": 2,
-   "likes": 31926,
-   "engagement_replies": 8499,
+   "likes": 31982,
+   "engagement_replies": 8540,
    "reset": 0,
    "banked": 2
   }
