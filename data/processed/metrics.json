@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T17:47:41.083970+00:00",
- "generated_at_local": "2026-11-30 01:47",
+ "generated_at": "2026-11-30T00:09:23.564314+00:00",
+ "generated_at_local": "2026-11-30 08:09",
  "timezone": "UTC+8",
  "posts": 960,
  "replies": 691,
@@ -10,14 +10,14 @@
  "resets_tracked": 38,
  "p_24h": 0.02,
  "p_48h": 0.0396,
- "modal_reset_at": "2026-11-30T06:47:41.083970+00:00",
+ "modal_reset_at": "2026-11-30T06:09:23.564314+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1283,
+  "brier": 0.128,
   "brier_baseline": 0.1338,
-  "logloss": 0.4029,
+  "logloss": 0.4022,
   "logloss_baseline": 0.4382,
-  "skill": 0.08,
+  "skill": 0.082,
   "base_rate": 0.1591
  },
  "top_terms": [
@@ -26,7 +26,7 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 4,
-   "lift": 2.41,
+   "lift": 2.4,
    "docs": 5,
    "share": 0.0192,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
@@ -160,7 +160,7 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 4,
-   "lift": 2.41,
+   "lift": 2.4,
    "docs": 5,
    "share": 0.0192,
    "sample": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tu",
@@ -1278,8 +1278,8 @@
    "date": "2026-11-24",
    "posts": 7,
    "replies": 2,
-   "likes": 16140,
-   "engagement_replies": 3292,
+   "likes": 16146,
+   "engagement_replies": 3293,
    "reset": 0,
    "banked": 0
   },
@@ -1287,8 +1287,8 @@
    "date": "2026-11-25",
    "posts": 8,
    "replies": 6,
-   "likes": 16972,
-   "engagement_replies": 5344,
+   "likes": 16987,
+   "engagement_replies": 5345,
    "reset": 0,
    "banked": 1
   },
@@ -1296,8 +1296,8 @@
    "date": "2026-11-26",
    "posts": 4,
    "replies": 2,
-   "likes": 32064,
-   "engagement_replies": 8626,
+   "likes": 32105,
+   "engagement_replies": 8661,
    "reset": 0,
    "banked": 2
   }
