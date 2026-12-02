@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-02T13:58:42.195153+00:00",
- "generated_local": "2026-12-02 21:58",
+ "generated_at": "2026-12-02T15:06:44.909352+00:00",
+ "generated_local": "2026-12-02 23:06",
  "forecast": {
-  "p_24h": 0.1798,
-  "p_48h": 0.4085,
-  "p_72h": 0.6009,
-  "p_7d": 0.8382,
+  "p_24h": 0.1691,
+  "p_48h": 0.3908,
+  "p_72h": 0.5909,
+  "p_7d": 0.8362,
   "last_reset": "2026-12-02T04:46:02+00:00",
   "last_reset_local": "2026-12-02 12:46",
-  "modal_reset_at": "2026-12-04T06:58:42.195153+00:00",
-  "modal_reset_local": "2026-12-04 14:58",
-  "hours_since_last_reset": 9.21,
+  "modal_reset_at": "2026-12-04T06:06:44.909352+00:00",
+  "modal_reset_local": "2026-12-04 14:06",
+  "hours_since_last_reset": 10.35,
   "reset_count": 39,
   "mean_gap_days": 4.4,
   "median_gap_days": 2.33,
@@ -27,47 +27,47 @@
   "weekly": [
    {
     "date": "2026-12-02",
-    "p": 0.0547
+    "p": 0.0517
    },
    {
     "date": "2026-12-03",
-    "p": 0.2028
+    "p": 0.1919
    },
    {
     "date": "2026-12-04",
-    "p": 0.2361
+    "p": 0.2302
    },
    {
     "date": "2026-12-05",
-    "p": 0.159
+    "p": 0.1673
    },
    {
     "date": "2026-12-06",
-    "p": 0.0831
+    "p": 0.0902
    },
    {
     "date": "2026-12-07",
-    "p": 0.0447
+    "p": 0.0479
    },
    {
     "date": "2026-12-08",
-    "p": 0.0331
+    "p": 0.0335
    },
    {
     "date": "2026-12-09",
-    "p": 0.0397
+    "p": 0.0379
    },
    {
     "date": "2026-12-10",
-    "p": 0.035
+    "p": 0.0353
    },
    {
     "date": "2026-12-11",
-    "p": 0.0278
+    "p": 0.0282
    },
    {
     "date": "2026-12-12",
-    "p": 0.0138
+    "p": 0.0145
    }
   ],
   "pending_promise": null
@@ -905,7 +905,7 @@
    "date": "2026-11-24",
    "posts": 7,
    "replies": 2,
-   "likes": 16157,
+   "likes": 16174,
    "engagement_replies": 3293,
    "reset": 0,
    "banked": 0
@@ -914,8 +914,8 @@
    "date": "2026-11-25",
    "posts": 8,
    "replies": 6,
-   "likes": 17025,
-   "engagement_replies": 5372,
+   "likes": 17060,
+   "engagement_replies": 5382,
    "reset": 0,
    "banked": 1
   },
@@ -923,7 +923,7 @@
    "date": "2026-11-26",
    "posts": 4,
    "replies": 2,
-   "likes": 32402,
+   "likes": 32489,
    "engagement_replies": 8985,
    "reset": 0,
    "banked": 2
@@ -932,8 +932,8 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 43167,
-   "engagement_replies": 9116,
+   "likes": 43318,
+   "engagement_replies": 9130,
    "reset": 0,
    "banked": 0
   },
@@ -941,8 +941,8 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 10790,
-   "engagement_replies": 2148,
+   "likes": 11172,
+   "engagement_replies": 2196,
    "reset": 1,
    "banked": 0
   }
@@ -1127,7 +1127,7 @@
   "count_72h": 1,
   "count_7d": 2,
   "since_last_reset": 0,
-  "baseline_per_day": 1.21,
+  "baseline_per_day": 1.18,
   "level": "quiet",
   "items": [
    {
@@ -1144,7 +1144,7 @@
     ],
     "forward": true,
     "after_last_reset": false,
-    "age_hours": 9.2
+    "age_hours": 10.4
    },
    {
     "id": "r-2125832350203148130",
@@ -1159,7 +1159,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 151.9
+    "age_hours": 153.1
    },
    {
     "id": "2125299467691987445",
@@ -1174,7 +1174,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 187.2
+    "age_hours": 188.4
    },
    {
     "id": "2125299436964479474",
@@ -1189,7 +1189,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 187.2
+    "age_hours": 188.4
    },
    {
     "id": "2124922313019953319",
@@ -1204,7 +1204,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 212.2
+    "age_hours": 213.4
    }
   ]
  },
@@ -1216,37 +1216,37 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-02T13:58:41+00:00",
+    "at": "2026-12-02T15:06:44+00:00",
     "ok": true,
-    "fetched": 2,
+    "fetched": 56,
     "cached": 0,
-    "empty": 0,
+    "empty": 5,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-02T13:58:41+00:00"
+    "last_ok": "2026-12-02T15:06:44+00:00"
    },
    "feed": {
-    "at": "2026-12-02T13:58:42+00:00",
+    "at": "2026-12-02T15:06:44+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 1,
+    "new": 0,
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-02T13:58:42+00:00"
+    "last_ok": "2026-12-02T15:06:44+00:00"
    },
    "pipeline": {
-    "at": "2026-12-02T13:58:40+00:00",
+    "at": "2026-12-02T15:05:44+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-02T13:58:40+00:00"
+    "last_ok": "2026-12-02T15:05:44+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-02T13:58:42+00:00",
+   "checked_at": "2026-12-02T15:06:44+00:00",
    "channels": [],
    "configured": false,
    "pending": 1,
@@ -1298,14 +1298,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-11-26T15:27:31+00:00",
-    "mode": "fast",
-    "seconds": 2.4,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-11-26T16:50:50+00:00",
     "mode": "full",
@@ -1422,6 +1414,14 @@
     "at": "2026-12-02T13:58:40+00:00",
     "mode": "fast",
     "seconds": 2.2,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-02T15:05:44+00:00",
+    "mode": "full",
+    "seconds": 60.6,
     "ok": true,
     "failed": [],
     "warnings": []
