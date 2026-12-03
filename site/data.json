@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-02T15:06:44.909352+00:00",
- "generated_local": "2026-12-02 23:06",
+ "generated_at": "2026-12-03T16:25:22.722233+00:00",
+ "generated_local": "2026-12-04 00:25",
  "forecast": {
-  "p_24h": 0.1691,
-  "p_48h": 0.3908,
-  "p_72h": 0.5909,
-  "p_7d": 0.8362,
-  "last_reset": "2026-12-02T04:46:02+00:00",
-  "last_reset_local": "2026-12-02 12:46",
-  "modal_reset_at": "2026-12-04T06:06:44.909352+00:00",
-  "modal_reset_local": "2026-12-04 14:06",
-  "hours_since_last_reset": 10.35,
-  "reset_count": 39,
-  "mean_gap_days": 4.4,
-  "median_gap_days": 2.33,
-  "recent_mean_gap_days": 7.15,
+  "p_24h": 0.1482,
+  "p_48h": 0.358,
+  "p_72h": 0.5776,
+  "p_7d": 0.8358,
+  "last_reset": "2026-12-03T07:27:55+00:00",
+  "last_reset_local": "2026-12-03 15:27",
+  "modal_reset_at": "2026-12-06T06:25:22.722233+00:00",
+  "modal_reset_local": "2026-12-06 14:25",
+  "hours_since_last_reset": 8.96,
+  "reset_count": 40,
+  "mean_gap_days": 4.32,
+  "median_gap_days": 2.17,
+  "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1161,
-   "brier_baseline": 0.1178,
-   "logloss": 0.3735,
-   "logloss_baseline": 0.3983,
-   "skill": 0.062,
-   "base_rate": 0.1364
+   "brier": 0.1376,
+   "brier_baseline": 0.1338,
+   "logloss": 0.4593,
+   "logloss_baseline": 0.4382,
+   "skill": -0.048,
+   "base_rate": 0.1591
   },
   "weekly": [
    {
-    "date": "2026-12-02",
-    "p": 0.0517
-   },
-   {
     "date": "2026-12-03",
-    "p": 0.1919
+    "p": 0.0502
    },
    {
     "date": "2026-12-04",
-    "p": 0.2302
+    "p": 0.1727
    },
    {
     "date": "2026-12-05",
-    "p": 0.1673
+    "p": 0.2189
    },
    {
     "date": "2026-12-06",
-    "p": 0.0902
+    "p": 0.1844
    },
    {
     "date": "2026-12-07",
-    "p": 0.0479
+    "p": 0.1033
    },
    {
     "date": "2026-12-08",
-    "p": 0.0335
+    "p": 0.0533
    },
    {
     "date": "2026-12-09",
-    "p": 0.0379
+    "p": 0.0333
    },
    {
     "date": "2026-12-10",
-    "p": 0.0353
+    "p": 0.0331
    },
    {
     "date": "2026-12-11",
-    "p": 0.0282
+    "p": 0.0351
    },
    {
     "date": "2026-12-12",
-    "p": 0.0145
+    "p": 0.0283
+   },
+   {
+    "date": "2026-12-13",
+    "p": 0.0153
    }
   ],
   "pending_promise": null
@@ -941,8 +941,17 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 11172,
-   "engagement_replies": 2196,
+   "likes": 13600,
+   "engagement_replies": 2846,
+   "reset": 1,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-03",
+   "posts": 7,
+   "replies": 5,
+   "likes": 19773,
+   "engagement_replies": 3184,
    "reset": 1,
    "banked": 0
   }
@@ -950,201 +959,110 @@
  "hot": {
   "top": [
    {
+    "term": "dear",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 0,
+    "lift": 2.81,
+    "docs": 2,
+    "share": 0.024,
+    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
+    "sample_ts": "2026-12-02T17:29:21Z"
+   },
+   {
     "term": "reset",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 6,
-    "lift": 2.03,
-    "docs": 4,
-    "share": 0.022,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "usage",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 10,
-    "lift": 1.58,
-    "docs": 1,
-    "share": 0.022,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "astra",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 1.96,
-    "docs": 1,
-    "share": 0.0165,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "sol",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 7,
-    "lift": 1.54,
-    "docs": 1,
-    "share": 0.0165,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "gpt",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 8,
-    "lift": 1.42,
-    "docs": 1,
-    "share": 0.0165,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
+    "lift": 1.74,
+    "docs": 3,
+    "share": 0.024,
+    "sample": "Global reset tomorrow around 4pm PST. We're so back",
+    "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "sample_ts": "2026-12-01T06:13:50Z"
    }
   ],
   "surge": [
    {
-    "term": "astra sol",
-    "kind": "phrase",
-    "count_7d": 2,
+    "term": "dear",
+    "kind": "word",
+    "count_7d": 3,
     "count_28d_before": 0,
-    "lift": 2.32,
-    "docs": 1,
-    "share": 0.011,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "sol usage",
-    "kind": "phrase",
-    "count_7d": 2,
-    "count_28d_before": 0,
-    "lift": 2.32,
-    "docs": 1,
-    "share": 0.011,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
+    "lift": 2.81,
+    "docs": 2,
+    "share": 0.024,
+    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
+    "sample_ts": "2026-12-02T17:29:21Z"
    },
    {
     "term": "reset",
     "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 6,
-    "lift": 2.03,
-    "docs": 4,
-    "share": 0.022,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "astra",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 1.96,
-    "docs": 1,
-    "share": 0.0165,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "gpt astra",
-    "kind": "phrase",
-    "count_7d": 2,
-    "count_28d_before": 2,
-    "lift": 1.83,
-    "docs": 1,
-    "share": 0.011,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "usage",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 10,
-    "lift": 1.58,
-    "docs": 1,
-    "share": 0.022,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "sol",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 7,
-    "lift": 1.54,
-    "docs": 1,
-    "share": 0.0165,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "banked reset",
-    "kind": "phrase",
-    "count_7d": 2,
-    "count_28d_before": 4,
-    "lift": 1.47,
-    "docs": 2,
-    "share": 0.011,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
-   },
-   {
-    "term": "gpt",
-    "kind": "word",
     "count_7d": 3,
     "count_28d_before": 8,
-    "lift": 1.42,
-    "docs": 1,
-    "share": 0.0165,
-    "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-    "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "sample_ts": "2026-11-26T02:50:10Z"
+    "lift": 1.74,
+    "docs": 3,
+    "share": 0.024,
+    "sample": "Global reset tomorrow around 4pm PST. We're so back",
+    "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "sample_ts": "2026-12-01T06:13:50Z"
    }
   ]
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 1,
-  "count_72h": 1,
-  "count_7d": 2,
-  "since_last_reset": 0,
-  "baseline_per_day": 1.18,
-  "level": "quiet",
+  "count_24h": 3,
+  "count_72h": 3,
+  "count_7d": 3,
+  "since_last_reset": 1,
+  "baseline_per_day": 1.11,
+  "level": "high",
   "items": [
    {
-    "id": "2127987172976529572",
-    "ts": "2026-12-02T04:44:12+00:00",
-    "ts_local": "2026-12-02 12:44",
-    "kind": "related",
-    "label": "相关",
-    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
-    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "id": "2128395632465576043",
+    "ts": "2026-12-03T07:47:17+00:00",
+    "ts_local": "2026-12-03 15:47",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
     "sources": [
-     "feed",
      "page"
     ],
-    "forward": true,
+    "forward": false,
+    "after_last_reset": true,
+    "age_hours": 8.6
+   },
+   {
+    "id": "2128238343527989714",
+    "ts": "2026-12-02T21:22:16+00:00",
+    "ts_local": "2026-12-03 05:22",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "At least we break things less",
+    "url": "https://x.com/thsottiaux/status/2128238343527989714",
+    "sources": [
+     "page"
+    ],
+    "forward": false,
     "after_last_reset": false,
-    "age_hours": 10.4
+    "age_hours": 19.1
+   },
+   {
+    "id": "2128186557094097294",
+    "ts": "2026-12-02T17:56:29+00:00",
+    "ts_local": "2026-12-03 01:56",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "👀",
+    "url": "https://x.com/thsottiaux/status/2128186557094097294",
+    "sources": [
+     "page"
+    ],
+    "forward": false,
+    "after_last_reset": false,
+    "age_hours": 22.5
    },
    {
     "id": "r-2125832350203148130",
@@ -1159,7 +1077,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 153.1
+    "age_hours": 178.4
    },
    {
     "id": "2125299467691987445",
@@ -1174,7 +1092,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 188.4
+    "age_hours": 213.7
    },
    {
     "id": "2125299436964479474",
@@ -1189,7 +1107,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 188.4
+    "age_hours": 213.7
    },
    {
     "id": "2124922313019953319",
@@ -1204,7 +1122,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 213.4
+    "age_hours": 238.7
    }
   ]
  },
@@ -1216,18 +1134,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-02T15:06:44+00:00",
+    "at": "2026-12-03T16:25:21+00:00",
     "ok": true,
-    "fetched": 56,
+    "fetched": 2,
     "cached": 0,
-    "empty": 5,
+    "empty": 0,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-02T15:06:44+00:00"
+    "last_ok": "2026-12-03T16:25:21+00:00"
    },
    "feed": {
-    "at": "2026-12-02T15:06:44+00:00",
+    "at": "2026-12-03T16:25:21+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1235,29 +1153,36 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-02T15:06:44+00:00"
+    "last_ok": "2026-12-03T16:25:21+00:00"
    },
    "pipeline": {
-    "at": "2026-12-02T15:05:44+00:00",
+    "at": "2026-12-03T16:25:18+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-02T15:05:44+00:00"
+    "last_ok": "2026-12-03T16:25:18+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-02T15:06:44+00:00",
+   "checked_at": "2026-12-03T16:25:22+00:00",
    "channels": [],
    "configured": false,
    "pending": 1,
-   "undelivered_7d": 5,
+   "undelivered_7d": 4,
    "last_sent": null,
    "recent": [
     {
      "title": "检测到全局重置",
      "kind": "reset",
-     "created_at": "2026-12-02T13:58:42+00:00",
+     "created_at": "2026-12-03T16:25:22+00:00",
      "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "检测到全局重置",
+     "kind": "reset",
+     "created_at": "2026-12-02T13:58:42+00:00",
+     "status": "expired",
      "reason": "no_channel"
     },
     {
@@ -1287,25 +1212,10 @@
      "created_at": "2026-11-26T03:33:23+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "检测到 banked 重置发放",
-     "kind": "banked",
-     "created_at": "2026-11-24T21:31:53+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-11-26T16:50:50+00:00",
-    "mode": "full",
-    "seconds": 47.5,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-11-27T01:43:19+00:00",
     "mode": "full",
@@ -1422,6 +1332,14 @@
     "at": "2026-12-02T15:05:44+00:00",
     "mode": "full",
     "seconds": 60.6,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-03T16:25:18+00:00",
+    "mode": "fast",
+    "seconds": 4.4,
     "ok": true,
     "failed": [],
     "warnings": []

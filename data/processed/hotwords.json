@@ -2,205 +2,63 @@
  "window_days": 7,
  "surge": [
   {
-   "term": "astra sol",
-   "kind": "phrase",
-   "count_7d": 2,
+   "term": "dear",
+   "kind": "word",
+   "count_7d": 3,
    "count_28d_before": 0,
-   "lift": 2.32,
-   "docs": 1,
-   "share": 0.011,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "sol usage",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 0,
-   "lift": 2.32,
-   "docs": 1,
-   "share": 0.011,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
+   "lift": 2.81,
+   "docs": 2,
+   "share": 0.024,
+   "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+   "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
+   "sample_ts": "2026-12-02T17:29:21Z"
   },
   {
    "term": "reset",
    "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 6,
-   "lift": 2.03,
-   "docs": 4,
-   "share": 0.022,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "astra",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 4,
-   "lift": 1.96,
-   "docs": 1,
-   "share": 0.0165,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "gpt astra",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 2,
-   "lift": 1.83,
-   "docs": 1,
-   "share": 0.011,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "usage",
-   "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 10,
-   "lift": 1.58,
-   "docs": 1,
-   "share": 0.022,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "sol",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 1.54,
-   "docs": 1,
-   "share": 0.0165,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "banked reset",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 4,
-   "lift": 1.47,
-   "docs": 2,
-   "share": 0.011,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "gpt",
-   "kind": "word",
    "count_7d": 3,
    "count_28d_before": 8,
-   "lift": 1.42,
-   "docs": 1,
-   "share": 0.0165,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
+   "lift": 1.74,
+   "docs": 3,
+   "share": 0.024,
+   "sample": "Global reset tomorrow around 4pm PST. We're so back",
+   "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
+   "sample_ts": "2026-12-01T06:13:50Z"
   }
  ],
  "top": [
   {
+   "term": "dear",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 0,
+   "lift": 2.81,
+   "docs": 2,
+   "share": 0.024,
+   "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+   "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
+   "sample_ts": "2026-12-02T17:29:21Z"
+  },
+  {
    "term": "reset",
-   "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 6,
-   "lift": 2.03,
-   "docs": 4,
-   "share": 0.022,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "usage",
-   "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 10,
-   "lift": 1.58,
-   "docs": 1,
-   "share": 0.022,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "astra",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 4,
-   "lift": 1.96,
-   "docs": 1,
-   "share": 0.0165,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "sol",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 1.54,
-   "docs": 1,
-   "share": 0.0165,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
-  },
-  {
-   "term": "gpt",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 8,
-   "lift": 1.42,
-   "docs": 1,
-   "share": 0.0165,
-   "sample": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of you",
-   "sample_url": "https://x.com/thsottiaux/status/2125784147889393806",
-   "sample_ts": "2026-11-26T02:50:10Z"
+   "lift": 1.74,
+   "docs": 3,
+   "share": 0.024,
+   "sample": "Global reset tomorrow around 4pm PST. We're so back",
+   "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
+   "sample_ts": "2026-12-01T06:13:50Z"
   }
  ],
- "tokens_recent": 182,
- "tokens_base": 1812,
+ "tokens_recent": 125,
+ "tokens_base": 1820,
  "topics": [
   {
-   "topic": "Models",
-   "posts": 14,
-   "share": 0.226,
-   "examples": [
-    {
-     "text": "How is 6.2 Sol treating you today?",
-     "url": "https://x.com/thsottiaux/status/2123113107048501273",
-     "ts": "2026-11-18T17:56:24Z"
-    },
-    {
-     "text": "GPT-6.2 Astra is pretty good at hard things. Here the team shared some results on AMD and Jalapeño chip optimizations.\n\nI do get the feedbac",
-     "url": "https://x.com/thsottiaux/status/2123175166519992652",
-     "ts": "2026-11-18T22:03:01Z"
-    },
-    {
-     "text": "New Sol being particularly popular.",
-     "url": "https://x.com/thsottiaux/status/2123505661741084830",
-     "ts": "2026-11-19T19:56:17Z"
-    }
-   ]
-  },
-  {
    "topic": "Plans / pricing",
-   "posts": 12,
-   "share": 0.194,
+   "posts": 13,
+   "share": 0.21,
    "examples": [
     {
      "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and ",
@@ -216,6 +74,28 @@
      "text": "Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place. Let's see if the strategy plays out.",
      "url": "https://x.com/thsottiaux/status/2123612889416339762",
      "ts": "2026-11-20T03:02:22Z"
+    }
+   ]
+  },
+  {
+   "topic": "Models",
+   "posts": 12,
+   "share": 0.194,
+   "examples": [
+    {
+     "text": "New Sol being particularly popular.",
+     "url": "https://x.com/thsottiaux/status/2123505661741084830",
+     "ts": "2026-11-19T19:56:17Z"
+    },
+    {
+     "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and ",
+     "url": "https://x.com/thsottiaux/status/2123556256392847657",
+     "ts": "2026-11-19T23:17:19Z"
+    },
+    {
+     "text": "We’re also working on a new mobile experience for ChatGPT! \n\nIt’s easier to get to your favorite features and discover what you can do in Ch",
+     "url": "https://x.com/thsottiaux/status/2123557171321561133",
+     "ts": "2026-11-19T23:20:58Z"
     }
    ]
   },
@@ -242,31 +122,9 @@
    ]
   },
   {
-   "topic": "Ship-or-reset series",
+   "topic": "Reset / quota",
    "posts": 7,
    "share": 0.113,
-   "examples": [
-    {
-     "text": "How is 6.2 Sol treating you today?",
-     "url": "https://x.com/thsottiaux/status/2123113107048501273",
-     "ts": "2026-11-18T17:56:24Z"
-    },
-    {
-     "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and ",
-     "url": "https://x.com/thsottiaux/status/2123556256392847657",
-     "ts": "2026-11-19T23:17:19Z"
-    },
-    {
-     "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
-     "url": "https://x.com/thsottiaux/status/2124322968499282388",
-     "ts": "2026-11-22T02:03:58Z"
-    }
-   ]
-  },
-  {
-   "topic": "Reset / quota",
-   "posts": 6,
-   "share": 0.097,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -287,8 +145,8 @@
   },
   {
    "topic": "Growth / milestones",
-   "posts": 5,
-   "share": 0.081,
+   "posts": 6,
+   "share": 0.097,
    "examples": [
     {
      "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and ",
@@ -304,6 +162,28 @@
      "text": "Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place. Let's see if the strategy plays out.",
      "url": "https://x.com/thsottiaux/status/2123612889416339762",
      "ts": "2026-11-20T03:02:22Z"
+    }
+   ]
+  },
+  {
+   "topic": "Ship-or-reset series",
+   "posts": 6,
+   "share": 0.097,
+   "examples": [
+    {
+     "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and ",
+     "url": "https://x.com/thsottiaux/status/2123556256392847657",
+     "ts": "2026-11-19T23:17:19Z"
+    },
+    {
+     "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
+     "url": "https://x.com/thsottiaux/status/2124322968499282388",
+     "ts": "2026-11-22T02:03:58Z"
+    },
+    {
+     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
+     "url": "https://x.com/thsottiaux/status/2124998553856844186",
+     "ts": "2026-11-23T22:48:30Z"
     }
    ]
   },
@@ -327,19 +207,31 @@
  ],
  "mentions": [
   {
+   "handle": "poteto",
+   "replies": 1,
+   "named": 2,
+   "total": 3
+  },
+  {
+   "handle": "Voelori",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LinusMixson",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "RuhanPonnada",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "rickyfm",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "laurensdp",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "MrTacticalX",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -357,7 +249,7 @@
    "total": 2
   },
   {
-   "handle": "charliermarsh",
+   "handle": "MrTacticalX",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -369,37 +261,43 @@
    "total": 2
   },
   {
-   "handle": "willdepue",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Voelori",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "local0ptimist",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "LinusMixson",
+   "handle": "nikitabier",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "trq212",
+   "handle": "laurensdp",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "mvanbeirendonck",
+   "handle": "willdepue",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "rezoundous",
+   "replies": 1,
+   "named": 0,
+   "total": 1
+  },
+  {
+   "handle": "AdamHoltererer",
+   "replies": 1,
+   "named": 0,
+   "total": 1
+  },
+  {
+   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -409,13 +307,25 @@
    "replies": 0,
    "named": 1,
    "total": 1
+  },
+  {
+   "handle": "mvanbeirendonck",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
+   "handle": "DoorDash",
+   "replies": 0,
+   "named": 1,
+   "total": 1
   }
  ],
  "reset_lexicon": [
   {
    "week": 0,
    "label": "最近7天",
-   "reset": 5,
+   "reset": 6,
    "resets": 0,
    "reseted": 0,
    "banked": 3,
@@ -449,18 +359,18 @@
   {
    "week": 2,
    "label": "14天前",
-   "reset": 9,
+   "reset": 8,
    "resets": 2,
    "reseted": 0,
    "banked": 4,
    "eod": 0,
    "propagate": 0,
    "propagated": 1,
-   "usage": 4,
+   "usage": 3,
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 12,
+   "day": 11,
    "series": 0
   },
   {
@@ -469,42 +379,63 @@
    "reset": 11,
    "resets": 2,
    "reseted": 0,
-   "banked": 1,
-   "eod": 4,
+   "banked": 0,
+   "eod": 3,
    "propagate": 0,
    "propagated": 1,
-   "usage": 6,
+   "usage": 7,
    "limit": 1,
    "limits": 2,
    "vote": 0,
-   "day": 20,
+   "day": 18,
    "series": 1
   },
   {
    "week": 4,
    "label": "28天前",
-   "reset": 2,
-   "resets": 1,
+   "reset": 1,
+   "resets": 0,
    "reseted": 0,
-   "banked": 0,
-   "eod": 0,
+   "banked": 1,
+   "eod": 1,
    "propagate": 0,
    "propagated": 0,
-   "usage": 1,
+   "usage": 0,
    "limit": 0,
    "limits": 0,
-   "vote": 3,
-   "day": 6,
+   "vote": 0,
+   "day": 3,
    "series": 0
   }
  ],
  "reset_posts": [
   {
+   "ts": "2026-12-03 15:47",
+   "text": "My dot just confirmed that the reset is done",
+   "url": "https://x.com/thsottiaux/status/2128395632465576043",
+   "likes": 9001,
+   "replies": 1656
+  },
+  {
+   "ts": "2026-12-03 05:22",
+   "text": "At least we break things less",
+   "url": "https://x.com/thsottiaux/status/2128238343527989714",
+   "likes": 1548,
+   "replies": 113
+  },
+  {
+   "ts": "2026-12-03 01:56",
+   "text": "👀",
+   "url": "https://x.com/thsottiaux/status/2128186557094097294",
+   "likes": 681,
+   "replies": 75
+  },
+  {
    "ts": "2026-12-02 12:44",
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-   "likes": 7467,
-   "replies": 1590
+   "likes": 9071,
+   "replies": 2166
   },
   {
    "ts": "2026-10-28 11:51",
@@ -561,27 +492,6 @@
    "url": "https://x.com/thsottiaux/status/2114228044072403055",
    "likes": 2186,
    "replies": 68
-  },
-  {
-   "ts": "2026-10-25 11:40",
-   "text": "By midnight PST",
-   "url": "https://x.com/thsottiaux/status/2114200291319124163",
-   "likes": 2193,
-   "replies": 358
-  },
-  {
-   "ts": "2026-10-25 11:39",
-   "text": "Day 20/ Rest and reset",
-   "url": "https://x.com/thsottiaux/status/2114200152701575656",
-   "likes": 11872,
-   "replies": 1236
-  },
-  {
-   "ts": "2026-10-25 00:53",
-   "text": "One day",
-   "url": "https://x.com/thsottiaux/status/2114037527598576003",
-   "likes": 594,
-   "replies": 69
   }
  ]
 }

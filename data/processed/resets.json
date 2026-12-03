@@ -884,19 +884,6 @@
   "first_seen": "2026-11-26T15:27:33+00:00"
  },
  {
-  "id": "2127987172976529572",
-  "ts": "2026-12-02T04:44:12Z",
-  "date": "2026-12-02",
-  "hour_utc": 4,
-  "minute_utc": 44,
-  "kind": "related",
-  "title": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by…",
-  "source": "x",
-  "url": "https://x.com/thsottiaux/status/2127987172976529572",
-  "mirror_url": "https://tiboreset.com/r/2127987172976529572",
-  "first_seen": "2026-12-02T13:58:42+00:00"
- },
- {
   "id": "2127647342405054646",
   "ts": "2026-12-02T04:46:02Z",
   "date": "2026-12-02",
@@ -908,5 +895,18 @@
   "url": "https://x.com/thsottiaux/status/2127647342405054646",
   "mirror_url": "https://tiboreset.com/r/2127647342405054646",
   "first_seen": "2026-12-01T16:01:05+00:00"
+ },
+ {
+  "id": "2127987172976529572",
+  "ts": "2026-12-03T07:27:55Z",
+  "date": "2026-12-03",
+  "hour_utc": 7,
+  "minute_utc": 27,
+  "kind": "reset",
+  "title": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by…",
+  "source": "x",
+  "url": "https://x.com/thsottiaux/status/2127987172976529572",
+  "mirror_url": "https://tiboreset.com/r/2127987172976529572",
+  "first_seen": "2026-12-02T13:58:42+00:00"
  }
 ]
