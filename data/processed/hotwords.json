@@ -17,8 +17,8 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 8,
-   "lift": 1.74,
+   "count_28d_before": 7,
+   "lift": 1.8,
    "docs": 3,
    "share": 0.024,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -43,8 +43,8 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 8,
-   "lift": 1.74,
+   "count_28d_before": 7,
+   "lift": 1.8,
    "docs": 3,
    "share": 0.024,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -53,7 +53,7 @@
   }
  ],
  "tokens_recent": 125,
- "tokens_base": 1820,
+ "tokens_base": 1732,
  "topics": [
   {
    "topic": "Plans / pricing",
@@ -213,25 +213,19 @@
    "total": 3
   },
   {
-   "handle": "Voelori",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "LinusMixson",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "RuhanPonnada",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "rickyfm",
+   "handle": "local0ptimist",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "willdepue",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -243,25 +237,13 @@
    "total": 2
   },
   {
-   "handle": "CtrlAltDwayne",
+   "handle": "LinusMixson",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
    "handle": "MrTacticalX",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "OfficialLoganK",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "local0ptimist",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -279,7 +261,25 @@
    "total": 2
   },
   {
-   "handle": "willdepue",
+   "handle": "CtrlAltDwayne",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Voelori",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "rickyfm",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "OfficialLoganK",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -297,12 +297,6 @@
    "total": 1
   },
   {
-   "handle": "AviSchiffmann",
-   "replies": 0,
-   "named": 1,
-   "total": 1
-  },
-  {
    "handle": "belfortlabs",
    "replies": 0,
    "named": 1,
@@ -316,6 +310,12 @@
   },
   {
    "handle": "DoorDash",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
+   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -413,28 +413,28 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 9001,
-   "replies": 1656
+   "likes": 9280,
+   "replies": 1687
   },
   {
    "ts": "2026-12-03 05:22",
    "text": "At least we break things less",
    "url": "https://x.com/thsottiaux/status/2128238343527989714",
-   "likes": 1548,
+   "likes": 1570,
    "replies": 113
   },
   {
    "ts": "2026-12-03 01:56",
    "text": "👀",
    "url": "https://x.com/thsottiaux/status/2128186557094097294",
-   "likes": 681,
-   "replies": 75
+   "likes": 687,
+   "replies": 76
   },
   {
    "ts": "2026-12-02 12:44",
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-   "likes": 9071,
+   "likes": 9075,
    "replies": 2166
   },
   {
