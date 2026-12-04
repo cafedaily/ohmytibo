@@ -331,7 +331,7 @@
    "body": "北京时间 12-03 15:27 · Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by…",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
    "created_at": "2026-12-03T16:25:22+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -410,10 +410,10 @@
   "reset:2127987172976529572"
  ],
  "summary": {
-  "checked_at": "2026-12-03T17:17:33+00:00",
+  "checked_at": "2026-12-04T08:58:21+00:00",
   "channels": [],
   "configured": false,
-  "pending": 1,
+  "pending": 0,
   "undelivered_7d": 4,
   "last_sent": null,
   "recent": [
@@ -421,7 +421,7 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2026-12-03T16:25:22+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
