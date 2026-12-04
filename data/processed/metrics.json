@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T09:40:32.826794+00:00",
- "generated_at_local": "2026-12-04 17:40",
+ "generated_at": "2026-12-04T20:47:15.930311+00:00",
+ "generated_at_local": "2026-12-05 04:47",
  "timezone": "UTC+8",
  "posts": 985,
  "replies": 709,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-04T07:01:12Z",
  "resets_tracked": 40,
- "p_24h": 0.2477,
- "p_48h": 0.5018,
- "modal_reset_at": "2026-12-06T06:40:32.826794+00:00",
+ "p_24h": 0.2694,
+ "p_48h": 0.5114,
+ "modal_reset_at": "2026-12-05T06:47:15.930311+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1401,
+  "brier": 0.1393,
   "brier_baseline": 0.1338,
-  "logloss": 0.4683,
+  "logloss": 0.4622,
   "logloss_baseline": 0.4382,
-  "skill": -0.069,
+  "skill": -0.055,
   "base_rate": 0.1591
  },
  "top_terms": [
@@ -61,8 +61,8 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 1.73,
+   "count_28d_before": 6,
+   "lift": 1.84,
    "docs": 3,
    "share": 0.0219,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -123,8 +123,8 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 1.73,
+   "count_28d_before": 6,
+   "lift": 1.84,
    "docs": 3,
    "share": 0.0219,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -136,7 +136,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 10,
-   "share": 0.189,
+   "share": 0.204,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -156,31 +156,9 @@
    ]
   },
   {
-   "topic": "Codex / dev tooling",
-   "posts": 8,
-   "share": 0.151,
-   "examples": [
-    {
-     "text": "@charliermarsh Actual engineering going on here.",
-     "url": "https://x.com/thsottiaux/status/2123859787079426435",
-     "ts": "2026-11-20T19:23:27Z"
-    },
-    {
-     "text": "Team is locked in, upgrade your desktop app. Faster, simpler and a lot more pleasant to use. https://t.co/1X8M5JwL77",
-     "url": "https://x.com/thsottiaux/status/2123861214644347122",
-     "ts": "2026-11-20T19:29:07Z"
-    },
-    {
-     "text": "Going to check out this threads thing",
-     "url": "https://x.com/thsottiaux/status/2124277855131664869",
-     "ts": "2026-11-21T23:04:42Z"
-    }
-   ]
-  },
-  {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.132,
+   "share": 0.143,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -202,7 +180,7 @@
   {
    "topic": "Models",
    "posts": 7,
-   "share": 0.132,
+   "share": 0.143,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -222,9 +200,31 @@
    ]
   },
   {
+   "topic": "Codex / dev tooling",
+   "posts": 6,
+   "share": 0.122,
+   "examples": [
+    {
+     "text": "Going to check out this threads thing",
+     "url": "https://x.com/thsottiaux/status/2124277855131664869",
+     "ts": "2026-11-21T23:04:42Z"
+    },
+    {
+     "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
+     "url": "https://x.com/thsottiaux/status/2124322968499282388",
+     "ts": "2026-11-22T02:03:58Z"
+    },
+    {
+     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
+     "url": "https://x.com/thsottiaux/status/2124998553856844186",
+     "ts": "2026-11-23T22:48:30Z"
+    }
+   ]
+  },
+  {
    "topic": "Ship-or-reset series",
    "posts": 5,
-   "share": 0.094,
+   "share": 0.102,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -246,7 +246,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.057,
+   "share": 0.061,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -268,7 +268,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.038,
+   "share": 0.041,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -1144,7 +1144,7 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44549,
+   "likes": 44578,
    "engagement_replies": 9240,
    "reset": 0,
    "banked": 0
@@ -1153,7 +1153,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13690,
+   "likes": 13710,
    "engagement_replies": 2849,
    "reset": 1,
    "banked": 0
@@ -1162,8 +1162,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 22283,
-   "engagement_replies": 3539,
+   "likes": 22894,
+   "engagement_replies": 3606,
    "reset": 1,
    "banked": 0
   },
@@ -1171,8 +1171,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 2279,
-   "engagement_replies": 367,
+   "likes": 4044,
+   "engagement_replies": 586,
    "reset": 0,
    "banked": 0
   }
