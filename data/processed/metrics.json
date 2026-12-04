@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T08:58:21.291562+00:00",
- "generated_at_local": "2026-12-04 16:58",
+ "generated_at": "2026-12-04T09:40:32.826794+00:00",
+ "generated_at_local": "2026-12-04 17:40",
  "timezone": "UTC+8",
  "posts": 985,
  "replies": 709,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-04T07:01:12Z",
  "resets_tracked": 40,
- "p_24h": 0.245,
- "p_48h": 0.5006,
- "modal_reset_at": "2026-12-06T06:58:21.291562+00:00",
+ "p_24h": 0.2477,
+ "p_48h": 0.5018,
+ "modal_reset_at": "2026-12-06T06:40:32.826794+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.1401,
@@ -1135,7 +1135,7 @@
    "date": "2026-11-26",
    "posts": 4,
    "replies": 2,
-   "likes": 32507,
+   "likes": 32517,
    "engagement_replies": 8985,
    "reset": 0,
    "banked": 2
@@ -1144,8 +1144,8 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44500,
-   "engagement_replies": 9237,
+   "likes": 44549,
+   "engagement_replies": 9240,
    "reset": 0,
    "banked": 0
   },
@@ -1153,8 +1153,8 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13617,
-   "engagement_replies": 2846,
+   "likes": 13690,
+   "engagement_replies": 2849,
    "reset": 1,
    "banked": 0
   },
@@ -1162,8 +1162,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 21720,
-   "engagement_replies": 3489,
+   "likes": 22283,
+   "engagement_replies": 3539,
    "reset": 1,
    "banked": 0
   },
@@ -1171,8 +1171,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 2131,
-   "engagement_replies": 346,
+   "likes": 2279,
+   "engagement_replies": 367,
    "reset": 0,
    "banked": 0
   }
