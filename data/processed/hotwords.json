@@ -8,7 +8,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
    "sample_ts": "2026-12-02T17:29:21Z"
@@ -20,7 +20,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -32,7 +32,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0146,
+   "share": 0.0142,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -42,9 +42,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 5,
-   "lift": 1.95,
+   "lift": 1.93,
    "docs": 3,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "My dot just confirmed that the reset is done",
    "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
    "sample_ts": "2026-12-03T07:47:17Z"
@@ -54,9 +54,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.83,
+   "lift": 1.81,
    "docs": 3,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
    "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
    "sample_ts": "2026-12-01T06:13:50Z"
@@ -70,7 +70,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
    "sample_ts": "2026-12-02T17:29:21Z"
@@ -82,7 +82,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -92,9 +92,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 5,
-   "lift": 1.95,
+   "lift": 1.93,
    "docs": 3,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "My dot just confirmed that the reset is done",
    "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
    "sample_ts": "2026-12-03T07:47:17Z"
@@ -104,21 +104,21 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.83,
+   "lift": 1.81,
    "docs": 3,
-   "share": 0.0219,
+   "share": 0.0213,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
    "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
    "sample_ts": "2026-12-01T06:13:50Z"
   }
  ],
- "tokens_recent": 137,
+ "tokens_recent": 141,
  "tokens_base": 1693,
  "topics": [
   {
    "topic": "Plans / pricing",
    "posts": 10,
-   "share": 0.217,
+   "share": 0.208,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -140,7 +140,7 @@
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.152,
+   "share": 0.146,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -162,7 +162,7 @@
   {
    "topic": "Models",
    "posts": 7,
-   "share": 0.152,
+   "share": 0.146,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -184,7 +184,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 6,
-   "share": 0.13,
+   "share": 0.125,
    "examples": [
     {
      "text": "Going to check out this threads thing",
@@ -206,7 +206,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 5,
-   "share": 0.109,
+   "share": 0.104,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -228,7 +228,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.065,
+   "share": 0.062,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -250,7 +250,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.043,
+   "share": 0.042,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -273,28 +273,16 @@
    "total": 4
   },
   {
-   "handle": "pwnies",
-   "replies": 1,
-   "named": 2,
-   "total": 3
-  },
-  {
    "handle": "poteto",
    "replies": 1,
    "named": 2,
    "total": 3
   },
   {
-   "handle": "MrTacticalX",
+   "handle": "pwnies",
    "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "laurensdp",
-   "replies": 1,
-   "named": 1,
-   "total": 2
+   "named": 2,
+   "total": 3
   },
   {
    "handle": "rickyfm",
@@ -303,19 +291,7 @@
    "total": 2
   },
   {
-   "handle": "Voelori",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "OfficialLoganK",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "CtrlAltDwayne",
+   "handle": "AnthropicAI",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -327,25 +303,7 @@
    "total": 2
   },
   {
-   "handle": "local0ptimist",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Techmadara",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "LinusMixson",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_samirism",
+   "handle": "nikitabier",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -357,7 +315,61 @@
    "total": 2
   },
   {
-   "handle": "nikitabier",
+   "handle": "CtrlAltDwayne",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Voelori",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LinusMixson",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Techmadara",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "laurensdp",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "OfficialLoganK",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "MrTacticalX",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "local0ptimist",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_aidan_clark_",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -381,19 +393,25 @@
    "total": 1
   },
   {
+   "handle": "merettm",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
    "handle": "belfortlabs",
    "replies": 0,
    "named": 1,
    "total": 1
   },
   {
-   "handle": "DoorDash",
+   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
   },
   {
-   "handle": "AviSchiffmann",
+   "handle": "DoorDash",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -491,28 +509,28 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 11317,
-   "replies": 2020
+   "likes": 11387,
+   "replies": 2042
   },
   {
    "ts": "2026-12-03 05:22",
    "text": "At least we break things less",
    "url": "https://x.com/thsottiaux/status/2128238343527989714",
-   "likes": 1808,
+   "likes": 1809,
    "replies": 124
   },
   {
    "ts": "2026-12-03 01:56",
    "text": "👀",
    "url": "https://x.com/thsottiaux/status/2128186557094097294",
-   "likes": 728,
+   "likes": 729,
    "replies": 78
   },
   {
    "ts": "2026-12-02 12:44",
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-   "likes": 9148,
+   "likes": 9154,
    "replies": 2168
   },
   {
