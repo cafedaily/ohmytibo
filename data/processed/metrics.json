@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T20:47:15.930311+00:00",
- "generated_at_local": "2026-12-05 04:47",
+ "generated_at": "2026-12-05T02:54:21.706385+00:00",
+ "generated_at_local": "2026-12-05 10:54",
  "timezone": "UTC+8",
  "posts": 985,
  "replies": 709,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-04T07:01:12Z",
  "resets_tracked": 40,
- "p_24h": 0.2694,
- "p_48h": 0.5114,
- "modal_reset_at": "2026-12-05T06:47:15.930311+00:00",
+ "p_24h": 0.2941,
+ "p_48h": 0.5225,
+ "modal_reset_at": "2026-12-05T06:54:21.706385+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.1393,
@@ -136,7 +136,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 10,
-   "share": 0.204,
+   "share": 0.208,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -158,7 +158,7 @@
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.143,
+   "share": 0.146,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -180,7 +180,7 @@
   {
    "topic": "Models",
    "posts": 7,
-   "share": 0.143,
+   "share": 0.146,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -202,7 +202,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 6,
-   "share": 0.122,
+   "share": 0.125,
    "examples": [
     {
      "text": "Going to check out this threads thing",
@@ -224,7 +224,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 5,
-   "share": 0.102,
+   "share": 0.104,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -246,7 +246,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.061,
+   "share": 0.062,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -268,7 +268,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.041,
+   "share": 0.042,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -1144,7 +1144,7 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44578,
+   "likes": 44588,
    "engagement_replies": 9240,
    "reset": 0,
    "banked": 0
@@ -1153,7 +1153,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13710,
+   "likes": 13715,
    "engagement_replies": 2849,
    "reset": 1,
    "banked": 0
@@ -1162,8 +1162,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 22894,
-   "engagement_replies": 3606,
+   "likes": 22986,
+   "engagement_replies": 3618,
    "reset": 1,
    "banked": 0
   },
@@ -1171,8 +1171,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4044,
-   "engagement_replies": 586,
+   "likes": 4302,
+   "engagement_replies": 630,
    "reset": 0,
    "banked": 0
   }

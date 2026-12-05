@@ -118,7 +118,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 10,
-   "share": 0.204,
+   "share": 0.208,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -140,7 +140,7 @@
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.143,
+   "share": 0.146,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -162,7 +162,7 @@
   {
    "topic": "Models",
    "posts": 7,
-   "share": 0.143,
+   "share": 0.146,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -184,7 +184,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 6,
-   "share": 0.122,
+   "share": 0.125,
    "examples": [
     {
      "text": "Going to check out this threads thing",
@@ -206,7 +206,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 5,
-   "share": 0.102,
+   "share": 0.104,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -228,7 +228,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.061,
+   "share": 0.062,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -250,7 +250,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.041,
+   "share": 0.042,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -285,31 +285,7 @@
    "total": 3
   },
   {
-   "handle": "Voelori",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Techmadara",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "rickyfm",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "laurensdp",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "local0ptimist",
+   "handle": "willdepue",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -321,13 +297,13 @@
    "total": 2
   },
   {
-   "handle": "_samirism",
+   "handle": "rickyfm",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "CtrlAltDwayne",
+   "handle": "Techmadara",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -345,7 +321,25 @@
    "total": 2
   },
   {
+   "handle": "CtrlAltDwayne",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "nikitabier",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "local0ptimist",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Voelori",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -357,10 +351,22 @@
    "total": 2
   },
   {
-   "handle": "willdepue",
+   "handle": "_samirism",
    "replies": 1,
    "named": 1,
    "total": 2
+  },
+  {
+   "handle": "laurensdp",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "AdamHoltererer",
+   "replies": 1,
+   "named": 0,
+   "total": 1
   },
   {
    "handle": "rezoundous",
@@ -369,9 +375,9 @@
    "total": 1
   },
   {
-   "handle": "AdamHoltererer",
-   "replies": 1,
-   "named": 0,
+   "handle": "mvanbeirendonck",
+   "replies": 0,
+   "named": 1,
    "total": 1
   },
   {
@@ -382,12 +388,6 @@
   },
   {
    "handle": "belfortlabs",
-   "replies": 0,
-   "named": 1,
-   "total": 1
-  },
-  {
-   "handle": "mvanbeirendonck",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -444,11 +444,11 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 1,
-   "usage": 3,
+   "usage": 2,
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 11,
+   "day": 10,
    "series": 0
   },
   {
@@ -461,11 +461,11 @@
    "eod": 3,
    "propagate": 0,
    "propagated": 1,
-   "usage": 6,
+   "usage": 7,
    "limit": 1,
    "limits": 2,
    "vote": 0,
-   "day": 16,
+   "day": 17,
    "series": 1
   },
   {
@@ -491,15 +491,15 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 11238,
-   "replies": 2010
+   "likes": 11317,
+   "replies": 2020
   },
   {
    "ts": "2026-12-03 05:22",
    "text": "At least we break things less",
    "url": "https://x.com/thsottiaux/status/2128238343527989714",
-   "likes": 1806,
-   "replies": 122
+   "likes": 1808,
+   "replies": 124
   },
   {
    "ts": "2026-12-03 01:56",
@@ -512,7 +512,7 @@
    "ts": "2026-12-02 12:44",
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-   "likes": 9143,
+   "likes": 9148,
    "replies": 2168
   },
   {
