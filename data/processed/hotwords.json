@@ -42,7 +42,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 5,
-   "lift": 1.96,
+   "lift": 1.95,
    "docs": 3,
    "share": 0.0219,
    "sample": "My dot just confirmed that the reset is done",
@@ -54,7 +54,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.84,
+   "lift": 1.83,
    "docs": 3,
    "share": 0.0219,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -92,7 +92,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 5,
-   "lift": 1.96,
+   "lift": 1.95,
    "docs": 3,
    "share": 0.0219,
    "sample": "My dot just confirmed that the reset is done",
@@ -104,7 +104,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.84,
+   "lift": 1.83,
    "docs": 3,
    "share": 0.0219,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -113,12 +113,12 @@
   }
  ],
  "tokens_recent": 137,
- "tokens_base": 1713,
+ "tokens_base": 1693,
  "topics": [
   {
    "topic": "Plans / pricing",
    "posts": 10,
-   "share": 0.208,
+   "share": 0.217,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -140,7 +140,7 @@
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.146,
+   "share": 0.152,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -162,7 +162,7 @@
   {
    "topic": "Models",
    "posts": 7,
-   "share": 0.146,
+   "share": 0.152,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -184,7 +184,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 6,
-   "share": 0.125,
+   "share": 0.13,
    "examples": [
     {
      "text": "Going to check out this threads thing",
@@ -206,7 +206,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 5,
-   "share": 0.104,
+   "share": 0.109,
    "examples": [
     {
      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
@@ -228,7 +228,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.062,
+   "share": 0.065,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -250,7 +250,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.042,
+   "share": 0.043,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -273,25 +273,25 @@
    "total": 4
   },
   {
-   "handle": "poteto",
-   "replies": 1,
-   "named": 2,
-   "total": 3
-  },
-  {
    "handle": "pwnies",
    "replies": 1,
    "named": 2,
    "total": 3
   },
   {
-   "handle": "willdepue",
+   "handle": "poteto",
+   "replies": 1,
+   "named": 2,
+   "total": 3
+  },
+  {
+   "handle": "MrTacticalX",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "LinusMixson",
+   "handle": "laurensdp",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -303,7 +303,7 @@
    "total": 2
   },
   {
-   "handle": "Techmadara",
+   "handle": "Voelori",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -315,19 +315,13 @@
    "total": 2
   },
   {
-   "handle": "RuhanPonnada",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "CtrlAltDwayne",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "nikitabier",
+   "handle": "willdepue",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -339,13 +333,13 @@
    "total": 2
   },
   {
-   "handle": "Voelori",
+   "handle": "Techmadara",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "MrTacticalX",
+   "handle": "LinusMixson",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -357,7 +351,13 @@
    "total": 2
   },
   {
-   "handle": "laurensdp",
+   "handle": "RuhanPonnada",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "nikitabier",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -381,12 +381,6 @@
    "total": 1
   },
   {
-   "handle": "AviSchiffmann",
-   "replies": 0,
-   "named": 1,
-   "total": 1
-  },
-  {
    "handle": "belfortlabs",
    "replies": 0,
    "named": 1,
@@ -394,6 +388,12 @@
   },
   {
    "handle": "DoorDash",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
+   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -461,7 +461,7 @@
    "eod": 3,
    "propagate": 0,
    "propagated": 1,
-   "usage": 7,
+   "usage": 6,
    "limit": 1,
    "limits": 2,
    "vote": 0,
@@ -478,7 +478,7 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 1,
+   "usage": 2,
    "limit": 0,
    "limits": 0,
    "vote": 0,
