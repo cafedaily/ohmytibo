@@ -343,7 +343,7 @@
    "body": "越过 30% 阈值 · 距上次重置 49 小时 · 峰值时点北京时间 12-06 14:58",
    "url": "",
    "created_at": "2026-12-05T07:58:17+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -423,10 +423,10 @@
   "p24:30:2026-12-03T07:27:55+00:00"
  ],
  "summary": {
-  "checked_at": "2026-12-05T11:53:33+00:00",
+  "checked_at": "2026-12-05T20:27:17+00:00",
   "channels": [],
   "configured": false,
-  "pending": 1,
+  "pending": 0,
   "undelivered_7d": 5,
   "last_sent": null,
   "recent": [
@@ -434,7 +434,7 @@
     "title": "24 小时重置概率升至 33%",
     "kind": "probability",
     "created_at": "2026-12-05T07:58:17+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {

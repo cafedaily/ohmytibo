@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-05T11:53:33.258312+00:00",
- "generated_local": "2026-12-05 19:53",
+ "generated_at": "2026-12-05T20:27:17.656554+00:00",
+ "generated_local": "2026-12-06 04:27",
  "forecast": {
-  "p_24h": 0.3318,
-  "p_48h": 0.5301,
-  "p_72h": 0.6315,
-  "p_7d": 0.8465,
+  "p_24h": 0.3276,
+  "p_48h": 0.5198,
+  "p_72h": 0.6192,
+  "p_7d": 0.8439,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-06T06:53:33.258312+00:00",
-  "modal_reset_local": "2026-12-06 14:53",
-  "hours_since_last_reset": 52.43,
+  "modal_reset_at": "2026-12-06T06:27:17.656554+00:00",
+  "modal_reset_local": "2026-12-06 14:27",
+  "hours_since_last_reset": 60.99,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1403,
+   "brier": 0.1395,
    "brier_baseline": 0.1338,
-   "logloss": 0.4689,
+   "logloss": 0.4628,
    "logloss_baseline": 0.4382,
-   "skill": -0.07,
+   "skill": -0.056,
    "base_rate": 0.1591
   },
   "weekly": [
    {
     "date": "2026-12-05",
-    "p": 0.1338
+    "p": 0.0593
    },
    {
     "date": "2026-12-06",
-    "p": 0.2781
+    "p": 0.3039
    },
    {
     "date": "2026-12-07",
-    "p": 0.1579
+    "p": 0.1743
    },
    {
     "date": "2026-12-08",
-    "p": 0.083
+    "p": 0.0912
    },
    {
     "date": "2026-12-09",
-    "p": 0.0531
+    "p": 0.057
    },
    {
     "date": "2026-12-10",
-    "p": 0.0544
+    "p": 0.0566
    },
    {
     "date": "2026-12-11",
-    "p": 0.0559
+    "p": 0.06
    },
    {
     "date": "2026-12-12",
-    "p": 0.045
+    "p": 0.0483
    },
    {
     "date": "2026-12-13",
-    "p": 0.0347
+    "p": 0.0374
    },
    {
     "date": "2026-12-14",
-    "p": 0.0224
+    "p": 0.0247
    },
    {
     "date": "2026-12-15",
-    "p": 0.0088
+    "p": 0.0116
    }
   ],
   "pending_promise": null
@@ -932,7 +932,7 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44595,
+   "likes": 44606,
    "engagement_replies": 9240,
    "reset": 0,
    "banked": 0
@@ -941,8 +941,8 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13722,
-   "engagement_replies": 2849,
+   "likes": 13724,
+   "engagement_replies": 2850,
    "reset": 1,
    "banked": 0
   },
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23077,
-   "engagement_replies": 3642,
+   "likes": 23120,
+   "engagement_replies": 3664,
    "reset": 1,
    "banked": 0
   },
@@ -959,8 +959,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4353,
-   "engagement_replies": 701,
+   "likes": 4451,
+   "engagement_replies": 746,
    "reset": 0,
    "banked": 0
   },
@@ -968,8 +968,8 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 544,
-   "engagement_replies": 82,
+   "likes": 1237,
+   "engagement_replies": 101,
    "reset": 0,
    "banked": 0
   }
@@ -1091,10 +1091,10 @@
  "signals": {
   "window_days": 14,
   "count_24h": 0,
-  "count_72h": 3,
+  "count_72h": 2,
   "count_7d": 3,
   "since_last_reset": 1,
-  "baseline_per_day": 1.04,
+  "baseline_per_day": 1.0,
   "level": "quiet",
   "items": [
    {
@@ -1110,7 +1110,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 52.1
+    "age_hours": 60.7
    },
    {
     "id": "2128238343527989714",
@@ -1125,7 +1125,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 62.5
+    "age_hours": 71.1
    },
    {
     "id": "2128186557094097294",
@@ -1140,7 +1140,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 66.0
+    "age_hours": 74.5
    },
    {
     "id": "r-2125832350203148130",
@@ -1155,7 +1155,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 221.9
+    "age_hours": 230.4
    },
    {
     "id": "2125299467691987445",
@@ -1170,7 +1170,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 257.2
+    "age_hours": 265.7
    },
    {
     "id": "2125299436964479474",
@@ -1185,7 +1185,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 257.2
+    "age_hours": 265.7
    },
    {
     "id": "2124922313019953319",
@@ -1200,7 +1200,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 282.1
+    "age_hours": 290.7
    }
   ]
  },
@@ -1212,7 +1212,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-05T11:53:33+00:00",
+    "at": "2026-12-05T20:27:17+00:00",
     "ok": true,
     "fetched": 56,
     "cached": 0,
@@ -1220,10 +1220,10 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-05T11:53:33+00:00"
+    "last_ok": "2026-12-05T20:27:17+00:00"
    },
    "feed": {
-    "at": "2026-12-05T11:53:33+00:00",
+    "at": "2026-12-05T20:27:17+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1231,21 +1231,21 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-05T11:53:33+00:00"
+    "last_ok": "2026-12-05T20:27:17+00:00"
    },
    "pipeline": {
-    "at": "2026-12-05T11:52:42+00:00",
+    "at": "2026-12-05T20:26:22+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-05T11:52:42+00:00"
+    "last_ok": "2026-12-05T20:26:22+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-05T11:53:33+00:00",
+   "checked_at": "2026-12-05T20:27:17+00:00",
    "channels": [],
    "configured": false,
-   "pending": 1,
+   "pending": 0,
    "undelivered_7d": 5,
    "last_sent": null,
    "recent": [
@@ -1253,7 +1253,7 @@
      "title": "24 小时重置概率升至 33%",
      "kind": "probability",
      "created_at": "2026-12-05T07:58:17+00:00",
-     "status": "pending",
+     "status": "expired",
      "reason": "no_channel"
     },
     {
@@ -1294,14 +1294,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-11-29T07:21:24+00:00",
-    "mode": "full",
-    "seconds": 56.2,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-11-29T17:46:44+00:00",
     "mode": "full",
@@ -1417,7 +1409,15 @@
    {
     "at": "2026-12-05T11:52:42+00:00",
     "mode": "full",
-    "seconds": 50.9,
+    "seconds": 51.0,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-05T20:26:22+00:00",
+    "mode": "full",
+    "seconds": 55.1,
     "ok": true,
     "failed": [],
     "warnings": []

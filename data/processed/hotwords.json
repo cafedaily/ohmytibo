@@ -285,19 +285,7 @@
    "total": 3
   },
   {
-   "handle": "rickyfm",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "AnthropicAI",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "willdepue",
+   "handle": "local0ptimist",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -309,13 +297,7 @@
    "total": 2
   },
   {
-   "handle": "RuhanPonnada",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "CtrlAltDwayne",
+   "handle": "OfficialLoganK",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -327,37 +309,25 @@
    "total": 2
   },
   {
+   "handle": "AnthropicAI",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "RuhanPonnada",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_aidan_clark_",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "LinusMixson",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Techmadara",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "laurensdp",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "OfficialLoganK",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "MrTacticalX",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "local0ptimist",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -369,7 +339,37 @@
    "total": 2
   },
   {
-   "handle": "_aidan_clark_",
+   "handle": "rickyfm",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "MrTacticalX",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "willdepue",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "CtrlAltDwayne",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "laurensdp",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Techmadara",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -393,6 +393,12 @@
    "total": 1
   },
   {
+   "handle": "AviSchiffmann",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
    "handle": "merettm",
    "replies": 0,
    "named": 1,
@@ -400,12 +406,6 @@
   },
   {
    "handle": "belfortlabs",
-   "replies": 0,
-   "named": 1,
-   "total": 1
-  },
-  {
-   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -466,7 +466,7 @@
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 10,
+   "day": 9,
    "series": 0
   },
   {
@@ -483,7 +483,7 @@
    "limit": 1,
    "limits": 2,
    "vote": 0,
-   "day": 17,
+   "day": 18,
    "series": 1
   },
   {
@@ -496,11 +496,11 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 2,
+   "usage": 1,
    "limit": 0,
    "limits": 0,
    "vote": 0,
-   "day": 2,
+   "day": 0,
    "series": 0
   }
  ],
@@ -509,8 +509,8 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 11387,
-   "replies": 2042
+   "likes": 11417,
+   "replies": 2063
   },
   {
    "ts": "2026-12-03 05:22",
@@ -531,7 +531,7 @@
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
    "likes": 9154,
-   "replies": 2168
+   "replies": 2169
   },
   {
    "ts": "2026-10-28 11:51",
