@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T20:27:17.656554+00:00",
- "generated_at_local": "2026-12-06 04:27",
+ "generated_at": "2026-12-06T02:20:07.065329+00:00",
+ "generated_at_local": "2026-12-06 10:20",
  "timezone": "UTC+8",
  "posts": 987,
  "replies": 711,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-05T08:14:47Z",
  "resets_tracked": 40,
- "p_24h": 0.3276,
- "p_48h": 0.5198,
- "modal_reset_at": "2026-12-06T06:27:17.656554+00:00",
+ "p_24h": 0.3204,
+ "p_48h": 0.5016,
+ "modal_reset_at": "2026-12-06T06:20:07.065329+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.1395,
@@ -136,7 +136,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 10,
-   "share": 0.208,
+   "share": 0.217,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -158,7 +158,7 @@
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.146,
+   "share": 0.152,
    "examples": [
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
@@ -179,14 +179,9 @@
   },
   {
    "topic": "Models",
-   "posts": 7,
-   "share": 0.146,
+   "posts": 6,
+   "share": 0.13,
    "examples": [
-    {
-     "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
-     "url": "https://x.com/thsottiaux/status/2124322968499282388",
-     "ts": "2026-11-22T02:03:58Z"
-    },
     {
      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
      "url": "https://x.com/thsottiaux/status/2124922313019953319",
@@ -196,23 +191,6 @@
      "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
      "url": "https://x.com/thsottiaux/status/2124922412219486443",
      "ts": "2026-11-23T17:45:56Z"
-    }
-   ]
-  },
-  {
-   "topic": "Codex / dev tooling",
-   "posts": 6,
-   "share": 0.125,
-   "examples": [
-    {
-     "text": "Going to check out this threads thing",
-     "url": "https://x.com/thsottiaux/status/2124277855131664869",
-     "ts": "2026-11-21T23:04:42Z"
-    },
-    {
-     "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
-     "url": "https://x.com/thsottiaux/status/2124322968499282388",
-     "ts": "2026-11-22T02:03:58Z"
     },
     {
      "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
@@ -222,15 +200,32 @@
    ]
   },
   {
-   "topic": "Ship-or-reset series",
-   "posts": 5,
-   "share": 0.104,
+   "topic": "Codex / dev tooling",
+   "posts": 4,
+   "share": 0.087,
    "examples": [
     {
-     "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requi",
-     "url": "https://x.com/thsottiaux/status/2124322968499282388",
-     "ts": "2026-11-22T02:03:58Z"
+     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
+     "url": "https://x.com/thsottiaux/status/2124998553856844186",
+     "ts": "2026-11-23T22:48:30Z"
     },
+    {
+     "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
+     "url": "https://x.com/thsottiaux/status/2125141302501417232",
+     "ts": "2026-11-24T08:15:44Z"
+    },
+    {
+     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
+     "url": "https://x.com/thsottiaux/status/2127630384460668973",
+     "ts": "2026-12-01T05:06:27Z"
+    }
+   ]
+  },
+  {
+   "topic": "Ship-or-reset series",
+   "posts": 4,
+   "share": 0.087,
+   "examples": [
     {
      "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
      "url": "https://x.com/thsottiaux/status/2124998553856844186",
@@ -240,13 +235,18 @@
      "text": "@AzianMike Team is shipping",
      "url": "https://x.com/thsottiaux/status/2125353693474365742",
      "ts": "2026-11-24T22:19:42Z"
+    },
+    {
+     "text": "@danshipper @every 👀",
+     "url": "https://x.com/thsottiaux/status/2125387147633189101",
+     "ts": "2026-11-25T00:32:38Z"
     }
    ]
   },
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.062,
+   "share": 0.065,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -268,7 +268,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.042,
+   "share": 0.043,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -1144,8 +1144,8 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44606,
-   "engagement_replies": 9240,
+   "likes": 44609,
+   "engagement_replies": 9241,
    "reset": 0,
    "banked": 0
   },
@@ -1153,8 +1153,8 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13724,
-   "engagement_replies": 2850,
+   "likes": 13727,
+   "engagement_replies": 2852,
    "reset": 1,
    "banked": 0
   },
@@ -1162,8 +1162,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23120,
-   "engagement_replies": 3664,
+   "likes": 23139,
+   "engagement_replies": 3670,
    "reset": 1,
    "banked": 0
   },
@@ -1171,8 +1171,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4451,
-   "engagement_replies": 746,
+   "likes": 4477,
+   "engagement_replies": 772,
    "reset": 0,
    "banked": 0
   },
@@ -1180,8 +1180,8 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 1237,
-   "engagement_replies": 101,
+   "likes": 1638,
+   "engagement_replies": 105,
    "reset": 0,
    "banked": 0
   }
