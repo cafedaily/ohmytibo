@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-06T02:20:07.065329+00:00",
- "generated_local": "2026-12-06 10:20",
+ "generated_at": "2026-12-06T11:50:57.071843+00:00",
+ "generated_local": "2026-12-06 19:50",
  "forecast": {
-  "p_24h": 0.3204,
-  "p_48h": 0.5016,
-  "p_72h": 0.597,
-  "p_7d": 0.8394,
+  "p_24h": 0.2891,
+  "p_48h": 0.4398,
+  "p_72h": 0.5267,
+  "p_7d": 0.825,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-06T06:20:07.065329+00:00",
-  "modal_reset_local": "2026-12-06 14:20",
-  "hours_since_last_reset": 66.87,
+  "modal_reset_at": "2026-12-07T06:50:57.071843+00:00",
+  "modal_reset_local": "2026-12-07 14:50",
+  "hours_since_last_reset": 76.38,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1395,
+   "brier": 0.1406,
    "brier_baseline": 0.1338,
-   "logloss": 0.4628,
+   "logloss": 0.4698,
    "logloss_baseline": 0.4382,
-   "skill": -0.056,
+   "skill": -0.072,
    "base_rate": 0.1591
   },
   "weekly": [
    {
     "date": "2026-12-06",
-    "p": 0.2985
+    "p": 0.1164
    },
    {
     "date": "2026-12-07",
-    "p": 0.192
+    "p": 0.2316
    },
    {
     "date": "2026-12-08",
-    "p": 0.1005
+    "p": 0.1243
    },
    {
     "date": "2026-12-09",
-    "p": 0.0628
+    "p": 0.0808
    },
    {
     "date": "2026-12-10",
-    "p": 0.0623
+    "p": 0.0827
    },
    {
     "date": "2026-12-11",
-    "p": 0.066
+    "p": 0.085
    },
    {
     "date": "2026-12-12",
-    "p": 0.0532
+    "p": 0.0684
    },
    {
     "date": "2026-12-13",
-    "p": 0.0412
+    "p": 0.0527
    },
    {
     "date": "2026-12-14",
-    "p": 0.0272
+    "p": 0.034
    },
    {
     "date": "2026-12-15",
-    "p": 0.0142
+    "p": 0.0178
    },
    {
     "date": "2026-12-16",
-    "p": 0.0008
+    "p": 0.0085
    }
   ],
   "pending_promise": null
@@ -932,7 +932,7 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44609,
+   "likes": 44611,
    "engagement_replies": 9241,
    "reset": 0,
    "banked": 0
@@ -941,7 +941,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13727,
+   "likes": 13729,
    "engagement_replies": 2852,
    "reset": 1,
    "banked": 0
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23139,
-   "engagement_replies": 3670,
+   "likes": 23192,
+   "engagement_replies": 3700,
    "reset": 1,
    "banked": 0
   },
@@ -959,8 +959,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4477,
-   "engagement_replies": 772,
+   "likes": 4527,
+   "engagement_replies": 817,
    "reset": 0,
    "banked": 0
   },
@@ -968,8 +968,17 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 1638,
-   "engagement_replies": 105,
+   "likes": 1974,
+   "engagement_replies": 118,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-06",
+   "posts": 4,
+   "replies": 4,
+   "likes": 3437,
+   "engagement_replies": 378,
    "reset": 0,
    "banked": 0
   }
@@ -983,7 +992,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
     "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
     "sample_ts": "2026-12-02T17:29:21Z"
@@ -995,7 +1004,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1005,9 +1014,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 1.93,
+    "lift": 1.91,
     "docs": 3,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "My dot just confirmed that the reset is done",
     "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
     "sample_ts": "2026-12-03T07:47:17Z"
@@ -1017,9 +1026,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 6,
-    "lift": 1.81,
+    "lift": 1.79,
     "docs": 3,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "Global reset tomorrow around 4pm PST. We're so back",
     "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
     "sample_ts": "2026-12-01T06:13:50Z"
@@ -1033,7 +1042,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
     "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
     "sample_ts": "2026-12-02T17:29:21Z"
@@ -1045,7 +1054,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1057,7 +1066,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0142,
+    "share": 0.0138,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1067,9 +1076,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 1.93,
+    "lift": 1.91,
     "docs": 3,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "My dot just confirmed that the reset is done",
     "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
     "sample_ts": "2026-12-03T07:47:17Z"
@@ -1079,9 +1088,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 6,
-    "lift": 1.81,
+    "lift": 1.79,
     "docs": 3,
-    "share": 0.0213,
+    "share": 0.0207,
     "sample": "Global reset tomorrow around 4pm PST. We're so back",
     "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
     "sample_ts": "2026-12-01T06:13:50Z"
@@ -1091,10 +1100,10 @@
  "signals": {
   "window_days": 14,
   "count_24h": 0,
-  "count_72h": 1,
+  "count_72h": 0,
   "count_7d": 3,
   "since_last_reset": 1,
-  "baseline_per_day": 1.0,
+  "baseline_per_day": 0.89,
   "level": "quiet",
   "items": [
    {
@@ -1110,7 +1119,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 66.5
+    "age_hours": 76.1
    },
    {
     "id": "2128238343527989714",
@@ -1125,7 +1134,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 77.0
+    "age_hours": 86.5
    },
    {
     "id": "2128186557094097294",
@@ -1140,7 +1149,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 80.4
+    "age_hours": 89.9
    },
    {
     "id": "r-2125832350203148130",
@@ -1155,7 +1164,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 236.3
+    "age_hours": 245.8
    },
    {
     "id": "2125299467691987445",
@@ -1170,7 +1179,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 271.6
+    "age_hours": 281.1
    },
    {
     "id": "2125299436964479474",
@@ -1185,7 +1194,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 271.6
+    "age_hours": 281.1
    },
    {
     "id": "2124922313019953319",
@@ -1200,7 +1209,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 296.6
+    "age_hours": 306.1
    }
   ]
  },
@@ -1212,18 +1221,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-06T02:20:06+00:00",
+    "at": "2026-12-06T11:50:56+00:00",
     "ok": true,
-    "fetched": 55,
+    "fetched": 56,
     "cached": 0,
-    "empty": 6,
+    "empty": 5,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-06T02:20:06+00:00"
+    "last_ok": "2026-12-06T11:50:56+00:00"
    },
    "feed": {
-    "at": "2026-12-06T02:20:06+00:00",
+    "at": "2026-12-06T11:50:56+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1231,18 +1240,18 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-06T02:20:06+00:00"
+    "last_ok": "2026-12-06T11:50:56+00:00"
    },
    "pipeline": {
-    "at": "2026-12-06T02:19:09+00:00",
+    "at": "2026-12-06T11:50:01+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-06T02:19:09+00:00"
+    "last_ok": "2026-12-06T11:50:01+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-06T02:20:07+00:00",
+   "checked_at": "2026-12-06T11:50:57+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1294,14 +1303,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-11-30T00:08:35+00:00",
-    "mode": "full",
-    "seconds": 48.3,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-11-30T08:13:27+00:00",
     "mode": "full",
@@ -1418,6 +1419,14 @@
     "at": "2026-12-06T02:19:09+00:00",
     "mode": "full",
     "seconds": 58.1,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-06T11:50:01+00:00",
+    "mode": "full",
+    "seconds": 56.0,
     "ok": true,
     "failed": [],
     "warnings": []
