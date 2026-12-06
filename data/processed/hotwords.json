@@ -41,8 +41,8 @@
    "term": "dot",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 5,
-   "lift": 1.91,
+   "count_28d_before": 4,
+   "lift": 2.04,
    "docs": 3,
    "share": 0.0207,
    "sample": "My dot just confirmed that the reset is done",
@@ -53,8 +53,8 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 6,
-   "lift": 1.79,
+   "count_28d_before": 5,
+   "lift": 1.9,
    "docs": 3,
    "share": 0.0207,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -91,8 +91,8 @@
    "term": "dot",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 5,
-   "lift": 1.91,
+   "count_28d_before": 4,
+   "lift": 2.04,
    "docs": 3,
    "share": 0.0207,
    "sample": "My dot just confirmed that the reset is done",
@@ -103,8 +103,8 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 6,
-   "lift": 1.79,
+   "count_28d_before": 5,
+   "lift": 1.9,
    "docs": 3,
    "share": 0.0207,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -113,7 +113,7 @@
   }
  ],
  "tokens_recent": 145,
- "tokens_base": 1691,
+ "tokens_base": 1644,
  "topics": [
   {
    "topic": "Plans / pricing",
@@ -273,61 +273,19 @@
    "total": 4
   },
   {
-   "handle": "pwnies",
-   "replies": 1,
-   "named": 2,
-   "total": 3
-  },
-  {
    "handle": "poteto",
    "replies": 1,
    "named": 2,
    "total": 3
   },
   {
-   "handle": "MrTacticalX",
+   "handle": "pwnies",
    "replies": 1,
-   "named": 1,
-   "total": 2
+   "named": 2,
+   "total": 3
   },
   {
-   "handle": "LinusMixson",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "aymanemsi",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "RuhanPonnada",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Voelori",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "OfficialLoganK",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "local0ptimist",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_aidan_clark_",
+   "handle": "AnthropicAI",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -339,25 +297,13 @@
    "total": 2
   },
   {
-   "handle": "rickyfm",
+   "handle": "Voelori",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "AnthropicAI",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_samirism",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "mark_k",
+   "handle": "MrTacticalX",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -369,7 +315,25 @@
    "total": 2
   },
   {
-   "handle": "nikitabier",
+   "handle": "mark_k",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "OfficialLoganK",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "RuhanPonnada",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LinusMixson",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -381,7 +345,37 @@
    "total": 2
   },
   {
-   "handle": "athyuttamre",
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "nikitabier",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Techmadara",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "local0ptimist",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "aymanemsi",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_aidan_clark_",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -393,7 +387,13 @@
    "total": 2
   },
   {
-   "handle": "Techmadara",
+   "handle": "athyuttamre",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "rickyfm",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -411,7 +411,7 @@
    "total": 1
   },
   {
-   "handle": "OpenAI",
+   "handle": "belfortlabs",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -509,14 +509,14 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 11472,
-   "replies": 2099
+   "likes": 11496,
+   "replies": 2124
   },
   {
    "ts": "2026-12-03 05:22",
    "text": "At least we break things less",
    "url": "https://x.com/thsottiaux/status/2128238343527989714",
-   "likes": 1810,
+   "likes": 1811,
    "replies": 124
   },
   {
@@ -530,7 +530,7 @@
    "ts": "2026-12-02 12:44",
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-   "likes": 9158,
+   "likes": 9164,
    "replies": 2171
   },
   {
