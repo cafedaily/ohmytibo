@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-06T20:28:42.457659+00:00",
- "generated_local": "2026-12-07 04:28",
+ "generated_at": "2026-12-07T02:32:35.772384+00:00",
+ "generated_local": "2026-12-07 10:32",
  "forecast": {
-  "p_24h": 0.2737,
-  "p_48h": 0.4188,
-  "p_72h": 0.5083,
-  "p_7d": 0.8227,
+  "p_24h": 0.2552,
+  "p_48h": 0.3932,
+  "p_72h": 0.4857,
+  "p_7d": 0.8201,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-07T06:28:42.457659+00:00",
-  "modal_reset_local": "2026-12-07 14:28",
-  "hours_since_last_reset": 85.01,
+  "modal_reset_at": "2026-12-07T06:32:35.772384+00:00",
+  "modal_reset_local": "2026-12-07 14:32",
+  "hours_since_last_reset": 91.08,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
@@ -26,48 +26,48 @@
   },
   "weekly": [
    {
-    "date": "2026-12-06",
-    "p": 0.0513
-   },
-   {
     "date": "2026-12-07",
-    "p": 0.2487
+    "p": 0.2391
    },
    {
     "date": "2026-12-08",
-    "p": 0.1334
+    "p": 0.145
    },
    {
     "date": "2026-12-09",
-    "p": 0.0867
+    "p": 0.0943
    },
    {
     "date": "2026-12-10",
-    "p": 0.0888
+    "p": 0.0965
    },
    {
     "date": "2026-12-11",
-    "p": 0.0913
+    "p": 0.0992
    },
    {
     "date": "2026-12-12",
-    "p": 0.0734
+    "p": 0.0798
    },
    {
     "date": "2026-12-13",
-    "p": 0.0566
+    "p": 0.0615
    },
    {
     "date": "2026-12-14",
-    "p": 0.0365
+    "p": 0.0397
    },
    {
     "date": "2026-12-15",
-    "p": 0.0192
+    "p": 0.0208
    },
    {
     "date": "2026-12-16",
-    "p": 0.0133
+    "p": 0.0177
+   },
+   {
+    "date": "2026-12-17",
+    "p": 0.0018
    }
   ],
   "pending_promise": null
@@ -941,7 +941,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13736,
+   "likes": 13742,
    "engagement_replies": 2852,
    "reset": 1,
    "banked": 0
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23237,
-   "engagement_replies": 3725,
+   "likes": 23266,
+   "engagement_replies": 3737,
    "reset": 1,
    "banked": 0
   },
@@ -959,8 +959,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4551,
-   "engagement_replies": 858,
+   "likes": 4567,
+   "engagement_replies": 876,
    "reset": 0,
    "banked": 0
   },
@@ -968,8 +968,8 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2141,
-   "engagement_replies": 121,
+   "likes": 2180,
+   "engagement_replies": 122,
    "reset": 0,
    "banked": 0
   },
@@ -977,8 +977,8 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 5532,
-   "engagement_replies": 559,
+   "likes": 5957,
+   "engagement_replies": 599,
    "reset": 0,
    "banked": 0
   }
@@ -1014,7 +1014,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 4,
-    "lift": 2.04,
+    "lift": 2.03,
     "docs": 3,
     "share": 0.0207,
     "sample": "My dot just confirmed that the reset is done",
@@ -1026,7 +1026,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 1.9,
+    "lift": 1.89,
     "docs": 3,
     "share": 0.0207,
     "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -1076,7 +1076,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 4,
-    "lift": 2.04,
+    "lift": 2.03,
     "docs": 3,
     "share": 0.0207,
     "sample": "My dot just confirmed that the reset is done",
@@ -1088,7 +1088,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 1.9,
+    "lift": 1.89,
     "docs": 3,
     "share": 0.0207,
     "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -1119,7 +1119,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 84.7
+    "age_hours": 90.8
    },
    {
     "id": "2128238343527989714",
@@ -1134,7 +1134,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 95.1
+    "age_hours": 101.2
    },
    {
     "id": "2128186557094097294",
@@ -1149,7 +1149,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 98.5
+    "age_hours": 104.6
    },
    {
     "id": "r-2125832350203148130",
@@ -1164,7 +1164,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 254.4
+    "age_hours": 260.5
    },
    {
     "id": "2125299467691987445",
@@ -1179,7 +1179,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 289.7
+    "age_hours": 295.8
    },
    {
     "id": "2125299436964479474",
@@ -1194,7 +1194,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 289.7
+    "age_hours": 295.8
    },
    {
     "id": "2124922313019953319",
@@ -1209,7 +1209,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 314.7
+    "age_hours": 320.8
    }
   ]
  },
@@ -1221,18 +1221,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-06T20:28:42+00:00",
+    "at": "2026-12-07T02:32:35+00:00",
     "ok": true,
-    "fetched": 56,
+    "fetched": 55,
     "cached": 0,
-    "empty": 5,
+    "empty": 6,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-06T20:28:42+00:00"
+    "last_ok": "2026-12-07T02:32:35+00:00"
    },
    "feed": {
-    "at": "2026-12-06T20:28:42+00:00",
+    "at": "2026-12-07T02:32:35+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1240,18 +1240,18 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-06T20:28:42+00:00"
+    "last_ok": "2026-12-07T02:32:35+00:00"
    },
    "pipeline": {
-    "at": "2026-12-06T20:27:43+00:00",
+    "at": "2026-12-07T02:31:36+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-06T20:27:43+00:00"
+    "last_ok": "2026-12-07T02:31:36+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-06T20:28:42+00:00",
+   "checked_at": "2026-12-07T02:32:35+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1303,14 +1303,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-11-30T22:29:44+00:00",
-    "mode": "full",
-    "seconds": 69.4,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-01T16:00:06+00:00",
     "mode": "full",
@@ -1427,6 +1419,14 @@
     "at": "2026-12-06T20:27:43+00:00",
     "mode": "full",
     "seconds": 58.9,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-07T02:31:36+00:00",
+    "mode": "full",
+    "seconds": 59.2,
     "ok": true,
     "failed": [],
     "warnings": []
