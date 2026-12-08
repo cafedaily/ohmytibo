@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-08T04:22:33.147472+00:00",
- "generated_at_local": "2026-12-08 12:22",
+ "generated_at": "2026-12-08T11:22:09.927562+00:00",
+ "generated_at_local": "2026-12-08 19:22",
  "timezone": "UTC+8",
- "posts": 991,
- "replies": 715,
- "days_covered": 102,
+ "posts": 993,
+ "replies": 716,
+ "days_covered": 103,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-06T07:42:19Z",
+ "last_post": "2026-12-08T07:53:36Z",
  "resets_tracked": 40,
- "p_24h": 0.1776,
- "p_48h": 0.3016,
- "modal_reset_at": "2026-12-08T06:22:33.147472+00:00",
+ "p_24h": 0.1454,
+ "p_48h": 0.2718,
+ "modal_reset_at": "2026-12-11T06:22:09.927562+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1114,
+  "brier": 0.1166,
   "brier_baseline": 0.1007,
-  "logloss": 0.394,
+  "logloss": 0.4118,
   "logloss_baseline": 0.3541,
-  "skill": -0.113,
+  "skill": -0.163,
   "base_rate": 0.1136
  },
  "top_terms": [
@@ -28,7 +28,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0207,
+   "share": 0.0294,
    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
    "sample_ts": "2026-12-02T17:29:21Z"
@@ -40,7 +40,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0207,
+   "share": 0.0294,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -50,24 +50,12 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 2.16,
+   "lift": 2.33,
    "docs": 3,
-   "share": 0.0207,
+   "share": 0.0294,
    "sample": "My dot just confirmed that the reset is done",
    "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
    "sample_ts": "2026-12-03T07:47:17Z"
-  },
-  {
-   "term": "reset",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 5,
-   "lift": 1.85,
-   "docs": 3,
-   "share": 0.0207,
-   "sample": "Global reset tomorrow around 4pm PST. We're so back",
-   "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
-   "sample_ts": "2026-12-01T06:13:50Z"
   }
  ],
  "surge_terms": [
@@ -78,7 +66,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0207,
+   "share": 0.0294,
    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
    "sample_ts": "2026-12-02T17:29:21Z"
@@ -90,19 +78,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0207,
-   "sample": "@pwnies @ajambrosino Could you send this to your dot?",
-   "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
-   "sample_ts": "2026-12-04T05:12:39Z"
-  },
-  {
-   "term": "send dot",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 0,
-   "lift": 2.32,
-   "docs": 2,
-   "share": 0.0138,
+   "share": 0.0294,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -112,31 +88,31 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 2.16,
+   "lift": 2.33,
    "docs": 3,
-   "share": 0.0207,
+   "share": 0.0294,
    "sample": "My dot just confirmed that the reset is done",
    "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
    "sample_ts": "2026-12-03T07:47:17Z"
   },
   {
-   "term": "reset",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 5,
-   "lift": 1.85,
-   "docs": 3,
-   "share": 0.0207,
-   "sample": "Global reset tomorrow around 4pm PST. We're so back",
-   "sample_url": "https://x.com/thsottiaux/status/2127647342405054646",
-   "sample_ts": "2026-12-01T06:13:50Z"
+   "term": "send dot",
+   "kind": "phrase",
+   "count_7d": 2,
+   "count_28d_before": 0,
+   "lift": 2.32,
+   "docs": 2,
+   "share": 0.0196,
+   "sample": "@pwnies @ajambrosino Could you send this to your dot?",
+   "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
+   "sample_ts": "2026-12-04T05:12:39Z"
   }
  ],
  "topics": [
   {
    "topic": "Plans / pricing",
    "posts": 7,
-   "share": 0.159,
+   "share": 0.156,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -158,7 +134,7 @@
   {
    "topic": "Reset / quota",
    "posts": 6,
-   "share": 0.136,
+   "share": 0.133,
    "examples": [
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
@@ -178,31 +154,9 @@
    ]
   },
   {
-   "topic": "Codex / dev tooling",
-   "posts": 4,
-   "share": 0.091,
-   "examples": [
-    {
-     "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
-     "url": "https://x.com/thsottiaux/status/2125141302501417232",
-     "ts": "2026-11-24T08:15:44Z"
-    },
-    {
-     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
-     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-     "ts": "2026-12-01T05:06:27Z"
-    },
-    {
-     "text": "Should we rebrand Codex to Cursor",
-     "url": "https://x.com/thsottiaux/status/2127632122823549130",
-     "ts": "2026-12-01T05:13:22Z"
-    }
-   ]
-  },
-  {
    "topic": "Models",
    "posts": 3,
-   "share": 0.068,
+   "share": 0.067,
    "examples": [
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
@@ -222,9 +176,31 @@
    ]
   },
   {
+   "topic": "Codex / dev tooling",
+   "posts": 3,
+   "share": 0.067,
+   "examples": [
+    {
+     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
+     "url": "https://x.com/thsottiaux/status/2127630384460668973",
+     "ts": "2026-12-01T05:06:27Z"
+    },
+    {
+     "text": "Should we rebrand Codex to Cursor",
+     "url": "https://x.com/thsottiaux/status/2127632122823549130",
+     "ts": "2026-12-01T05:13:22Z"
+    },
+    {
+     "text": "@N1njaCodex ?",
+     "url": "https://x.com/thsottiaux/status/2129471889466957865",
+     "ts": "2026-12-06T07:03:56Z"
+    }
+   ]
+  },
+  {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.068,
+   "share": 0.067,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -246,7 +222,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 3,
-   "share": 0.068,
+   "share": 0.067,
    "examples": [
     {
      "text": "@AzianMike Team is shipping",
@@ -267,14 +243,9 @@
   },
   {
    "topic": "Reliability / incidents",
-   "posts": 2,
-   "share": 0.045,
+   "posts": 1,
+   "share": 0.022,
    "examples": [
-    {
-     "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
-     "url": "https://x.com/thsottiaux/status/2125141302501417232",
-     "ts": "2026-11-24T08:15:44Z"
-    },
     {
      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
      "url": "https://x.com/thsottiaux/status/2125784147889393806",
@@ -1191,6 +1162,15 @@
    "replies": 4,
    "likes": 6659,
    "engagement_replies": 674,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-08",
+   "posts": 2,
+   "replies": 1,
+   "likes": 4339,
+   "engagement_replies": 1051,
    "reset": 0,
    "banked": 0
   }
