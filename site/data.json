@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-07T13:17:12.661953+00:00",
- "generated_local": "2026-12-07 21:17",
+ "generated_at": "2026-12-08T04:22:33.147472+00:00",
+ "generated_local": "2026-12-08 12:22",
  "forecast": {
-  "p_24h": 0.208,
-  "p_48h": 0.3284,
-  "p_72h": 0.4303,
-  "p_7d": 0.8118,
+  "p_24h": 0.1776,
+  "p_48h": 0.3016,
+  "p_72h": 0.4374,
+  "p_7d": 0.8066,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-08T06:17:12.661953+00:00",
-  "modal_reset_local": "2026-12-08 14:17",
-  "hours_since_last_reset": 101.82,
+  "modal_reset_at": "2026-12-08T06:22:33.147472+00:00",
+  "modal_reset_local": "2026-12-08 14:22",
+  "hours_since_last_reset": 116.91,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1322,
-   "brier_baseline": 0.1178,
-   "logloss": 0.4523,
-   "logloss_baseline": 0.3983,
-   "skill": -0.135,
-   "base_rate": 0.1364
+   "brier": 0.1114,
+   "brier_baseline": 0.1007,
+   "logloss": 0.394,
+   "logloss_baseline": 0.3541,
+   "skill": -0.113,
+   "base_rate": 0.1136
   },
   "weekly": [
    {
-    "date": "2026-12-07",
-    "p": 0.0795
-   },
-   {
     "date": "2026-12-08",
-    "p": 0.1732
+    "p": 0.1521
    },
    {
     "date": "2026-12-09",
-    "p": 0.113
+    "p": 0.1282
    },
    {
     "date": "2026-12-10",
-    "p": 0.1142
+    "p": 0.1295
    },
    {
     "date": "2026-12-11",
-    "p": 0.121
+    "p": 0.1373
    },
    {
     "date": "2026-12-12",
-    "p": 0.0975
+    "p": 0.1107
    },
    {
     "date": "2026-12-13",
-    "p": 0.0754
+    "p": 0.0856
    },
    {
     "date": "2026-12-14",
-    "p": 0.0498
+    "p": 0.0565
    },
    {
     "date": "2026-12-15",
-    "p": 0.026
+    "p": 0.0295
    },
    {
     "date": "2026-12-16",
-    "p": 0.0208
+    "p": 0.0235
    },
    {
     "date": "2026-12-17",
-    "p": 0.016
+    "p": 0.0316
+   },
+   {
+    "date": "2026-12-18",
+    "p": 0.0065
    }
   ],
   "pending_promise": null
@@ -942,7 +942,7 @@
    "posts": 5,
    "replies": 4,
    "likes": 13745,
-   "engagement_replies": 2853,
+   "engagement_replies": 2856,
    "reset": 1,
    "banked": 0
   },
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23295,
-   "engagement_replies": 3775,
+   "likes": 23323,
+   "engagement_replies": 3819,
    "reset": 1,
    "banked": 0
   },
@@ -959,8 +959,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4589,
-   "engagement_replies": 957,
+   "likes": 4612,
+   "engagement_replies": 1034,
    "reset": 0,
    "banked": 0
   },
@@ -968,7 +968,7 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2233,
+   "likes": 2253,
    "engagement_replies": 124,
    "reset": 0,
    "banked": 0
@@ -977,8 +977,8 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6432,
-   "engagement_replies": 641,
+   "likes": 6659,
+   "engagement_replies": 674,
    "reset": 0,
    "banked": 0
   }
@@ -1013,8 +1013,8 @@
     "term": "dot",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 2.03,
+    "count_28d_before": 3,
+    "lift": 2.16,
     "docs": 3,
     "share": 0.0207,
     "sample": "My dot just confirmed that the reset is done",
@@ -1026,7 +1026,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 1.88,
+    "lift": 1.85,
     "docs": 3,
     "share": 0.0207,
     "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -1075,8 +1075,8 @@
     "term": "dot",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 2.03,
+    "count_28d_before": 3,
+    "lift": 2.16,
     "docs": 3,
     "share": 0.0207,
     "sample": "My dot just confirmed that the reset is done",
@@ -1088,7 +1088,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 1.88,
+    "lift": 1.85,
     "docs": 3,
     "share": 0.0207,
     "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -1119,7 +1119,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 101.5
+    "age_hours": 116.6
    },
    {
     "id": "2128238343527989714",
@@ -1134,7 +1134,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 111.9
+    "age_hours": 127.0
    },
    {
     "id": "2128186557094097294",
@@ -1149,7 +1149,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 115.3
+    "age_hours": 130.4
    },
    {
     "id": "r-2125832350203148130",
@@ -1164,7 +1164,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 271.3
+    "age_hours": 286.3
    },
    {
     "id": "2125299467691987445",
@@ -1179,7 +1179,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 306.5
+    "age_hours": 321.6
    },
    {
     "id": "2125299436964479474",
@@ -1194,22 +1194,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 306.6
-   },
-   {
-    "id": "2124922313019953319",
-    "ts": "2026-11-23T17:45:33+00:00",
-    "ts_local": "2026-11-24 01:45",
-    "kind": "talk",
-    "label": "重置话题",
-    "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-    "url": "https://x.com/thsottiaux/status/2124922313019953319",
-    "sources": [
-     "page"
-    ],
-    "forward": false,
-    "after_last_reset": false,
-    "age_hours": 331.5
+    "age_hours": 321.6
    }
   ]
  },
@@ -1221,18 +1206,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-07T13:17:12+00:00",
+    "at": "2026-12-08T04:22:32+00:00",
     "ok": true,
-    "fetched": 55,
+    "fetched": 54,
     "cached": 0,
-    "empty": 6,
+    "empty": 7,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-07T13:17:12+00:00"
+    "last_ok": "2026-12-08T04:22:32+00:00"
    },
    "feed": {
-    "at": "2026-12-07T13:17:12+00:00",
+    "at": "2026-12-08T04:22:32+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1240,18 +1225,18 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-07T13:17:12+00:00"
+    "last_ok": "2026-12-08T04:22:32+00:00"
    },
    "pipeline": {
-    "at": "2026-12-07T13:16:20+00:00",
+    "at": "2026-12-08T04:21:35+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-07T13:16:20+00:00"
+    "last_ok": "2026-12-08T04:21:35+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-07T13:17:12+00:00",
+   "checked_at": "2026-12-08T04:22:33+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1303,14 +1288,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-02T13:58:40+00:00",
-    "mode": "fast",
-    "seconds": 2.2,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-02T15:05:44+00:00",
     "mode": "full",
@@ -1427,6 +1404,14 @@
     "at": "2026-12-07T13:16:20+00:00",
     "mode": "full",
     "seconds": 52.3,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-08T04:21:35+00:00",
+    "mode": "full",
+    "seconds": 58.0,
     "ok": true,
     "failed": [],
     "warnings": []

@@ -41,8 +41,8 @@
    "term": "dot",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 4,
-   "lift": 2.03,
+   "count_28d_before": 3,
+   "lift": 2.16,
    "docs": 3,
    "share": 0.0207,
    "sample": "My dot just confirmed that the reset is done",
@@ -54,7 +54,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 5,
-   "lift": 1.88,
+   "lift": 1.85,
    "docs": 3,
    "share": 0.0207,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -91,8 +91,8 @@
    "term": "dot",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 4,
-   "lift": 2.03,
+   "count_28d_before": 3,
+   "lift": 2.16,
    "docs": 3,
    "share": 0.0207,
    "sample": "My dot just confirmed that the reset is done",
@@ -104,7 +104,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 5,
-   "lift": 1.88,
+   "lift": 1.85,
    "docs": 3,
    "share": 0.0207,
    "sample": "Global reset tomorrow around 4pm PST. We're so back",
@@ -113,40 +113,35 @@
   }
  ],
  "tokens_recent": 145,
- "tokens_base": 1612,
+ "tokens_base": 1532,
  "topics": [
   {
    "topic": "Plans / pricing",
-   "posts": 10,
-   "share": 0.2,
+   "posts": 7,
+   "share": 0.159,
    "examples": [
     {
-     "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
-     "url": "https://x.com/thsottiaux/status/2124922313019953319",
-     "ts": "2026-11-23T17:45:33Z"
+     "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
+     "url": "https://x.com/thsottiaux/status/2125284868414394550",
+     "ts": "2026-11-24T17:46:13Z"
+    },
+    {
+     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
+     "url": "https://x.com/thsottiaux/status/2125299248782778588",
+     "ts": "2026-11-24T18:43:21Z"
     },
     {
      "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-     "url": "https://x.com/thsottiaux/status/2124922412219486443",
-     "ts": "2026-11-23T17:45:56Z"
-    },
-    {
-     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
-     "url": "https://x.com/thsottiaux/status/2124998553856844186",
-     "ts": "2026-11-23T22:48:30Z"
+     "url": "https://x.com/thsottiaux/status/2125299467691987445",
+     "ts": "2026-11-24T18:44:13Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
-   "posts": 7,
-   "share": 0.14,
+   "posts": 6,
+   "share": 0.136,
    "examples": [
-    {
-     "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
-     "url": "https://x.com/thsottiaux/status/2124922313019953319",
-     "ts": "2026-11-23T17:45:33Z"
-    },
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
      "url": "https://x.com/thsottiaux/status/2125299248782778588",
@@ -156,41 +151,19 @@
      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
      "url": "https://x.com/thsottiaux/status/2125784147889393806",
      "ts": "2026-11-26T02:50:10Z"
-    }
-   ]
-  },
-  {
-   "topic": "Models",
-   "posts": 6,
-   "share": 0.12,
-   "examples": [
-    {
-     "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? W",
-     "url": "https://x.com/thsottiaux/status/2124922313019953319",
-     "ts": "2026-11-23T17:45:33Z"
     },
     {
-     "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-     "url": "https://x.com/thsottiaux/status/2124922412219486443",
-     "ts": "2026-11-23T17:45:56Z"
-    },
-    {
-     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
-     "url": "https://x.com/thsottiaux/status/2124998553856844186",
-     "ts": "2026-11-23T22:48:30Z"
+     "text": "Banked reset is online",
+     "url": "https://x.com/thsottiaux/status/2125853628250599730",
+     "ts": "2026-11-26T07:26:16Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
-   "posts": 5,
-   "share": 0.1,
+   "posts": 4,
+   "share": 0.091,
    "examples": [
-    {
-     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
-     "url": "https://x.com/thsottiaux/status/2124998553856844186",
-     "ts": "2026-11-23T22:48:30Z"
-    },
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
      "url": "https://x.com/thsottiaux/status/2125141302501417232",
@@ -200,35 +173,40 @@
      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
      "url": "https://x.com/thsottiaux/status/2127630384460668973",
      "ts": "2026-12-01T05:06:27Z"
+    },
+    {
+     "text": "Should we rebrand Codex to Cursor",
+     "url": "https://x.com/thsottiaux/status/2127632122823549130",
+     "ts": "2026-12-01T05:13:22Z"
     }
    ]
   },
   {
-   "topic": "Ship-or-reset series",
-   "posts": 4,
-   "share": 0.08,
+   "topic": "Models",
+   "posts": 3,
+   "share": 0.068,
    "examples": [
     {
-     "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making",
-     "url": "https://x.com/thsottiaux/status/2124998553856844186",
-     "ts": "2026-11-23T22:48:30Z"
+     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
+     "url": "https://x.com/thsottiaux/status/2125299248782778588",
+     "ts": "2026-11-24T18:43:21Z"
     },
     {
-     "text": "@AzianMike Team is shipping",
-     "url": "https://x.com/thsottiaux/status/2125353693474365742",
-     "ts": "2026-11-24T22:19:42Z"
+     "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
+     "url": "https://x.com/thsottiaux/status/2125299467691987445",
+     "ts": "2026-11-24T18:44:13Z"
     },
     {
-     "text": "@danshipper @every 👀",
-     "url": "https://x.com/thsottiaux/status/2125387147633189101",
-     "ts": "2026-11-25T00:32:38Z"
+     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806",
+     "ts": "2026-11-26T02:50:10Z"
     }
    ]
   },
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.06,
+   "share": 0.068,
    "examples": [
     {
      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
@@ -248,9 +226,31 @@
    ]
   },
   {
+   "topic": "Ship-or-reset series",
+   "posts": 3,
+   "share": 0.068,
+   "examples": [
+    {
+     "text": "@AzianMike Team is shipping",
+     "url": "https://x.com/thsottiaux/status/2125353693474365742",
+     "ts": "2026-11-24T22:19:42Z"
+    },
+    {
+     "text": "@danshipper @every 👀",
+     "url": "https://x.com/thsottiaux/status/2125387147633189101",
+     "ts": "2026-11-25T00:32:38Z"
+    },
+    {
+     "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
+     "url": "https://x.com/thsottiaux/status/2127979299307430090",
+     "ts": "2026-12-02T04:12:55Z"
+    }
+   ]
+  },
+  {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.04,
+   "share": 0.045,
    "examples": [
     {
      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs ",
@@ -285,25 +285,7 @@
    "total": 3
   },
   {
-   "handle": "nikitabier",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "laurensdp",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "MrTacticalX",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "OfficialLoganK",
+   "handle": "aymanemsi",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -315,7 +297,13 @@
    "total": 2
   },
   {
-   "handle": "Voelori",
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "local0ptimist",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -333,31 +321,7 @@
    "total": 2
   },
   {
-   "handle": "rickyfm",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "CtrlAltDwayne",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "local0ptimist",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "RuhanPonnada",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "athyuttamre",
+   "handle": "willdepue",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -369,25 +333,49 @@
    "total": 2
   },
   {
+   "handle": "rickyfm",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "OfficialLoganK",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "laurensdp",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "mark_k",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "aymanemsi",
+   "handle": "nikitabier",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "_samirism",
+   "handle": "CtrlAltDwayne",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "willdepue",
+   "handle": "MrTacticalX",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "RuhanPonnada",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -399,10 +387,16 @@
    "total": 2
   },
   {
-   "handle": "AdamHoltererer",
+   "handle": "athyuttamre",
    "replies": 1,
-   "named": 0,
-   "total": 1
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Voelori",
+   "replies": 1,
+   "named": 1,
+   "total": 2
   },
   {
    "handle": "rezoundous",
@@ -411,7 +405,13 @@
    "total": 1
   },
   {
-   "handle": "merettm",
+   "handle": "AdamHoltererer",
+   "replies": 1,
+   "named": 0,
+   "total": 1
+  },
+  {
+   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -428,11 +428,11 @@
    "eod": 1,
    "propagate": 1,
    "propagated": 0,
-   "usage": 2,
+   "usage": 1,
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 1,
+   "day": 0,
    "series": 0
   },
   {
@@ -445,11 +445,11 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 1,
+   "usage": 2,
    "limit": 0,
    "limits": 0,
    "vote": 0,
-   "day": 2,
+   "day": 3,
    "series": 0
   },
   {
@@ -462,24 +462,24 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 4,
+   "usage": 3,
    "limit": 0,
    "limits": 2,
    "vote": 0,
-   "day": 7,
+   "day": 6,
    "series": 0
   },
   {
    "week": 3,
    "label": "21天前",
-   "reset": 12,
+   "reset": 10,
    "resets": 2,
    "reseted": 0,
    "banked": 0,
-   "eod": 2,
+   "eod": 1,
    "propagate": 0,
    "propagated": 1,
-   "usage": 5,
+   "usage": 6,
    "limit": 1,
    "limits": 1,
    "vote": 0,
@@ -489,16 +489,16 @@
   {
    "week": 4,
    "label": "28天前",
-   "reset": 0,
+   "reset": 2,
    "resets": 0,
    "reseted": 0,
    "banked": 0,
-   "eod": 0,
+   "eod": 1,
    "propagate": 0,
    "propagated": 0,
-   "usage": 1,
+   "usage": 0,
    "limit": 0,
-   "limits": 1,
+   "limits": 0,
    "vote": 0,
    "day": 1,
    "series": 0
@@ -509,8 +509,8 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 11544,
-   "replies": 2172
+   "likes": 11569,
+   "replies": 2213
   },
   {
    "ts": "2026-12-03 05:22",
@@ -531,7 +531,7 @@
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
    "likes": 9172,
-   "replies": 2172
+   "replies": 2175
   },
   {
    "ts": "2026-10-28 11:51",
