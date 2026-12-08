@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T11:22:09.927562+00:00",
- "generated_at_local": "2026-12-08 19:22",
+ "generated_at": "2026-12-08T18:18:25.507509+00:00",
+ "generated_at_local": "2026-12-09 02:18",
  "timezone": "UTC+8",
  "posts": 993,
  "replies": 716,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-08T07:53:36Z",
  "resets_tracked": 40,
- "p_24h": 0.1454,
- "p_48h": 0.2718,
- "modal_reset_at": "2026-12-11T06:22:09.927562+00:00",
+ "p_24h": 0.1455,
+ "p_48h": 0.2825,
+ "modal_reset_at": "2026-12-11T06:18:25.507509+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1166,
+  "brier": 0.113,
   "brier_baseline": 0.1007,
-  "logloss": 0.4118,
+  "logloss": 0.399,
   "logloss_baseline": 0.3541,
-  "skill": -0.163,
+  "skill": -0.127,
   "base_rate": 0.1136
  },
  "top_terms": [
@@ -110,31 +110,9 @@
  ],
  "topics": [
   {
-   "topic": "Plans / pricing",
-   "posts": 7,
-   "share": 0.156,
-   "examples": [
-    {
-     "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
-     "url": "https://x.com/thsottiaux/status/2125284868414394550",
-     "ts": "2026-11-24T17:46:13Z"
-    },
-    {
-     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
-     "url": "https://x.com/thsottiaux/status/2125299248782778588",
-     "ts": "2026-11-24T18:43:21Z"
-    },
-    {
-     "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-     "url": "https://x.com/thsottiaux/status/2125299467691987445",
-     "ts": "2026-11-24T18:44:13Z"
-    }
-   ]
-  },
-  {
    "topic": "Reset / quota",
    "posts": 6,
-   "share": 0.133,
+   "share": 0.136,
    "examples": [
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
@@ -154,9 +132,31 @@
    ]
   },
   {
+   "topic": "Plans / pricing",
+   "posts": 6,
+   "share": 0.136,
+   "examples": [
+    {
+     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
+     "url": "https://x.com/thsottiaux/status/2125299248782778588",
+     "ts": "2026-11-24T18:43:21Z"
+    },
+    {
+     "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
+     "url": "https://x.com/thsottiaux/status/2125299467691987445",
+     "ts": "2026-11-24T18:44:13Z"
+    },
+    {
+     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806",
+     "ts": "2026-11-26T02:50:10Z"
+    }
+   ]
+  },
+  {
    "topic": "Models",
    "posts": 3,
-   "share": 0.067,
+   "share": 0.068,
    "examples": [
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
@@ -178,7 +178,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 3,
-   "share": 0.067,
+   "share": 0.068,
    "examples": [
     {
      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
@@ -198,31 +198,9 @@
    ]
   },
   {
-   "topic": "Growth / milestones",
-   "posts": 3,
-   "share": 0.067,
-   "examples": [
-    {
-     "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
-     "url": "https://x.com/thsottiaux/status/2125284868414394550",
-     "ts": "2026-11-24T17:46:13Z"
-    },
-    {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
-    },
-    {
-     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
-     "url": "https://x.com/thsottiaux/status/2128180097371021400",
-     "ts": "2026-12-02T17:30:49Z"
-    }
-   ]
-  },
-  {
    "topic": "Ship-or-reset series",
    "posts": 3,
-   "share": 0.067,
+   "share": 0.068,
    "examples": [
     {
      "text": "@AzianMike Team is shipping",
@@ -242,9 +220,26 @@
    ]
   },
   {
+   "topic": "Growth / milestones",
+   "posts": 2,
+   "share": 0.045,
+   "examples": [
+    {
+     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806",
+     "ts": "2026-11-26T02:50:10Z"
+    },
+    {
+     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
+     "url": "https://x.com/thsottiaux/status/2128180097371021400",
+     "ts": "2026-12-02T17:30:49Z"
+    }
+   ]
+  },
+  {
    "topic": "Reliability / incidents",
    "posts": 1,
-   "share": 0.022,
+   "share": 0.023,
    "examples": [
     {
      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
@@ -1124,7 +1119,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13745,
+   "likes": 13752,
    "engagement_replies": 2856,
    "reset": 1,
    "banked": 0
@@ -1133,8 +1128,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23323,
-   "engagement_replies": 3819,
+   "likes": 23383,
+   "engagement_replies": 3843,
    "reset": 1,
    "banked": 0
   },
@@ -1142,8 +1137,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4612,
-   "engagement_replies": 1034,
+   "likes": 4671,
+   "engagement_replies": 1081,
    "reset": 0,
    "banked": 0
   },
@@ -1151,8 +1146,8 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2253,
-   "engagement_replies": 124,
+   "likes": 2262,
+   "engagement_replies": 126,
    "reset": 0,
    "banked": 0
   },
@@ -1160,8 +1155,8 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6659,
-   "engagement_replies": 674,
+   "likes": 6710,
+   "engagement_replies": 681,
    "reset": 0,
    "banked": 0
   },
@@ -1169,8 +1164,8 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 4339,
-   "engagement_replies": 1051,
+   "likes": 7559,
+   "engagement_replies": 1508,
    "reset": 0,
    "banked": 0
   }

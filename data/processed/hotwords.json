@@ -92,31 +92,9 @@
  "tokens_base": 1577,
  "topics": [
   {
-   "topic": "Plans / pricing",
-   "posts": 7,
-   "share": 0.156,
-   "examples": [
-    {
-     "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
-     "url": "https://x.com/thsottiaux/status/2125284868414394550",
-     "ts": "2026-11-24T17:46:13Z"
-    },
-    {
-     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
-     "url": "https://x.com/thsottiaux/status/2125299248782778588",
-     "ts": "2026-11-24T18:43:21Z"
-    },
-    {
-     "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-     "url": "https://x.com/thsottiaux/status/2125299467691987445",
-     "ts": "2026-11-24T18:44:13Z"
-    }
-   ]
-  },
-  {
    "topic": "Reset / quota",
    "posts": 6,
-   "share": 0.133,
+   "share": 0.136,
    "examples": [
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
@@ -136,9 +114,31 @@
    ]
   },
   {
+   "topic": "Plans / pricing",
+   "posts": 6,
+   "share": 0.136,
+   "examples": [
+    {
+     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
+     "url": "https://x.com/thsottiaux/status/2125299248782778588",
+     "ts": "2026-11-24T18:43:21Z"
+    },
+    {
+     "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
+     "url": "https://x.com/thsottiaux/status/2125299467691987445",
+     "ts": "2026-11-24T18:44:13Z"
+    },
+    {
+     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806",
+     "ts": "2026-11-26T02:50:10Z"
+    }
+   ]
+  },
+  {
    "topic": "Models",
    "posts": 3,
-   "share": 0.067,
+   "share": 0.068,
    "examples": [
     {
      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 3",
@@ -160,7 +160,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 3,
-   "share": 0.067,
+   "share": 0.068,
    "examples": [
     {
      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
@@ -180,31 +180,9 @@
    ]
   },
   {
-   "topic": "Growth / milestones",
-   "posts": 3,
-   "share": 0.067,
-   "examples": [
-    {
-     "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll ou",
-     "url": "https://x.com/thsottiaux/status/2125284868414394550",
-     "ts": "2026-11-24T17:46:13Z"
-    },
-    {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
-    },
-    {
-     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
-     "url": "https://x.com/thsottiaux/status/2128180097371021400",
-     "ts": "2026-12-02T17:30:49Z"
-    }
-   ]
-  },
-  {
    "topic": "Ship-or-reset series",
    "posts": 3,
-   "share": 0.067,
+   "share": 0.068,
    "examples": [
     {
      "text": "@AzianMike Team is shipping",
@@ -224,9 +202,26 @@
    ]
   },
   {
+   "topic": "Growth / milestones",
+   "posts": 2,
+   "share": 0.045,
+   "examples": [
+    {
+     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806",
+     "ts": "2026-11-26T02:50:10Z"
+    },
+    {
+     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
+     "url": "https://x.com/thsottiaux/status/2128180097371021400",
+     "ts": "2026-12-02T17:30:49Z"
+    }
+   ]
+  },
+  {
    "topic": "Reliability / incidents",
    "posts": 1,
-   "share": 0.022,
+   "share": 0.023,
    "examples": [
     {
      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
@@ -250,67 +245,25 @@
    "total": 3
   },
   {
-   "handle": "poteto",
-   "replies": 1,
-   "named": 2,
-   "total": 3
-  },
-  {
    "handle": "pwnies",
    "replies": 1,
    "named": 2,
    "total": 3
   },
   {
-   "handle": "athyuttamre",
+   "handle": "poteto",
+   "replies": 1,
+   "named": 2,
+   "total": 3
+  },
+  {
+   "handle": "AnthropicAI",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "_aidan_clark_",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "LinusMixson",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_samirism",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "CtrlAltDwayne",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "RuhanPonnada",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "OfficialLoganK",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "nikitabier",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Techmadara",
+   "handle": "N1njaCodex",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -328,13 +281,55 @@
    "total": 2
   },
   {
-   "handle": "N1njaCodex",
+   "handle": "OfficialLoganK",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "AnthropicAI",
+   "handle": "CtrlAltDwayne",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_aidan_clark_",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "athyuttamre",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "RuhanPonnada",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "nikitabier",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LinusMixson",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Techmadara",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -346,25 +341,25 @@
    "total": 1
   },
   {
-   "handle": "OpenAI",
-   "replies": 0,
-   "named": 1,
-   "total": 1
-  },
-  {
-   "handle": "AviSchiffmann",
-   "replies": 0,
-   "named": 1,
-   "total": 1
-  },
-  {
    "handle": "DoorDash",
    "replies": 0,
    "named": 1,
    "total": 1
   },
   {
+   "handle": "OpenAI",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
    "handle": "merettm",
+   "replies": 0,
+   "named": 1,
+   "total": 1
+  },
+  {
+   "handle": "AviSchiffmann",
    "replies": 0,
    "named": 1,
    "total": 1
@@ -462,15 +457,15 @@
    "ts": "2026-12-03 15:47",
    "text": "My dot just confirmed that the reset is done",
    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "likes": 11569,
-   "replies": 2213
+   "likes": 11612,
+   "replies": 2233
   },
   {
    "ts": "2026-12-03 05:22",
    "text": "At least we break things less",
    "url": "https://x.com/thsottiaux/status/2128238343527989714",
    "likes": 1811,
-   "replies": 124
+   "replies": 125
   },
   {
    "ts": "2026-12-03 01:56",
@@ -483,7 +478,7 @@
    "ts": "2026-12-02 12:44",
    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-   "likes": 9172,
+   "likes": 9179,
    "replies": 2175
   },
   {

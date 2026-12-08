@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-08T11:22:09.927562+00:00",
- "generated_local": "2026-12-08 19:22",
+ "generated_at": "2026-12-08T18:18:25.507509+00:00",
+ "generated_local": "2026-12-09 02:18",
  "forecast": {
-  "p_24h": 0.1454,
-  "p_48h": 0.2718,
-  "p_72h": 0.4378,
-  "p_7d": 0.7997,
+  "p_24h": 0.1455,
+  "p_48h": 0.2825,
+  "p_72h": 0.4474,
+  "p_7d": 0.7985,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-11T06:22:09.927562+00:00",
-  "modal_reset_local": "2026-12-11 14:22",
-  "hours_since_last_reset": 123.9,
+  "modal_reset_at": "2026-12-11T06:18:25.507509+00:00",
+  "modal_reset_local": "2026-12-11 14:18",
+  "hours_since_last_reset": 130.84,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1166,
+   "brier": 0.113,
    "brier_baseline": 0.1007,
-   "logloss": 0.4118,
+   "logloss": 0.399,
    "logloss_baseline": 0.3541,
-   "skill": -0.163,
+   "skill": -0.127,
    "base_rate": 0.1136
   },
   "weekly": [
    {
     "date": "2026-12-08",
-    "p": 0.0539
+    "p": 0.0319
    },
    {
     "date": "2026-12-09",
-    "p": 0.1377
+    "p": 0.1409
    },
    {
     "date": "2026-12-10",
-    "p": 0.1436
+    "p": 0.147
    },
    {
     "date": "2026-12-11",
-    "p": 0.1546
+    "p": 0.1582
    },
    {
     "date": "2026-12-12",
-    "p": 0.1246
+    "p": 0.1275
    },
    {
     "date": "2026-12-13",
-    "p": 0.0964
+    "p": 0.0986
    },
    {
     "date": "2026-12-14",
-    "p": 0.0637
+    "p": 0.0652
    },
    {
     "date": "2026-12-15",
-    "p": 0.0332
+    "p": 0.034
    },
    {
     "date": "2026-12-16",
-    "p": 0.0265
+    "p": 0.0271
    },
    {
     "date": "2026-12-17",
-    "p": 0.0356
+    "p": 0.0364
    },
    {
     "date": "2026-12-18",
-    "p": 0.0237
+    "p": 0.0283
    }
   ],
   "pending_promise": null
@@ -941,7 +941,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13745,
+   "likes": 13752,
    "engagement_replies": 2856,
    "reset": 1,
    "banked": 0
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23323,
-   "engagement_replies": 3819,
+   "likes": 23383,
+   "engagement_replies": 3843,
    "reset": 1,
    "banked": 0
   },
@@ -959,8 +959,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4612,
-   "engagement_replies": 1034,
+   "likes": 4671,
+   "engagement_replies": 1081,
    "reset": 0,
    "banked": 0
   },
@@ -968,8 +968,8 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2253,
-   "engagement_replies": 124,
+   "likes": 2262,
+   "engagement_replies": 126,
    "reset": 0,
    "banked": 0
   },
@@ -977,8 +977,8 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6659,
-   "engagement_replies": 674,
+   "likes": 6710,
+   "engagement_replies": 681,
    "reset": 0,
    "banked": 0
   },
@@ -986,8 +986,8 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 4339,
-   "engagement_replies": 1051,
+   "likes": 7559,
+   "engagement_replies": 1508,
    "reset": 0,
    "banked": 0
   }
@@ -1104,7 +1104,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 123.6
+    "age_hours": 130.5
    },
    {
     "id": "2128238343527989714",
@@ -1119,7 +1119,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 134.0
+    "age_hours": 140.9
    },
    {
     "id": "2128186557094097294",
@@ -1134,7 +1134,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 137.4
+    "age_hours": 144.4
    },
    {
     "id": "r-2125832350203148130",
@@ -1149,7 +1149,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 293.3
+    "age_hours": 300.3
    },
    {
     "id": "2125299467691987445",
@@ -1164,7 +1164,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 328.6
+    "age_hours": 335.6
    },
    {
     "id": "2125299436964479474",
@@ -1179,7 +1179,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 328.6
+    "age_hours": 335.6
    }
   ]
  },
@@ -1191,18 +1191,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-08T11:22:09+00:00",
+    "at": "2026-12-08T18:18:25+00:00",
     "ok": true,
-    "fetched": 1,
+    "fetched": 55,
     "cached": 0,
-    "empty": 1,
+    "empty": 6,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-08T11:22:09+00:00"
+    "last_ok": "2026-12-08T18:18:25+00:00"
    },
    "feed": {
-    "at": "2026-12-08T11:22:09+00:00",
+    "at": "2026-12-08T18:18:25+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1210,22 +1210,22 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-08T11:22:09+00:00"
+    "last_ok": "2026-12-08T18:18:25+00:00"
    },
    "pipeline": {
-    "at": "2026-12-08T11:22:07+00:00",
+    "at": "2026-12-08T18:17:26+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-08T11:22:07+00:00"
+    "last_ok": "2026-12-08T18:17:26+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-08T11:22:10+00:00",
+   "checked_at": "2026-12-08T18:18:25+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
-   "undelivered_7d": 5,
+   "undelivered_7d": 3,
    "last_sent": null,
    "recent": [
     {
@@ -1273,14 +1273,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-03T16:25:18+00:00",
-    "mode": "fast",
-    "seconds": 4.4,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-03T17:16:11+00:00",
     "mode": "full",
@@ -1397,6 +1389,14 @@
     "at": "2026-12-08T11:22:07+00:00",
     "mode": "fast",
     "seconds": 2.4,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-08T18:17:26+00:00",
+    "mode": "full",
+    "seconds": 59.4,
     "ok": true,
     "failed": [],
     "warnings": []
