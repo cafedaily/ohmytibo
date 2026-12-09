@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-09T05:41:23.725253+00:00",
- "generated_local": "2026-12-09 13:41",
+ "generated_at": "2026-12-09T20:52:59.039204+00:00",
+ "generated_local": "2026-12-10 04:52",
  "forecast": {
-  "p_24h": 0.1457,
-  "p_48h": 0.3235,
-  "p_72h": 0.4842,
-  "p_7d": 0.7939,
+  "p_24h": 0.1635,
+  "p_48h": 0.3532,
+  "p_72h": 0.5107,
+  "p_7d": 0.7913,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-10T06:41:23.725253+00:00",
-  "modal_reset_local": "2026-12-10 14:41",
-  "hours_since_last_reset": 142.22,
+  "modal_reset_at": "2026-12-11T06:52:59.039204+00:00",
+  "modal_reset_local": "2026-12-11 14:52",
+  "hours_since_last_reset": 157.42,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1101,
-   "brier_baseline": 0.1007,
-   "logloss": 0.3905,
-   "logloss_baseline": 0.3541,
-   "skill": -0.103,
-   "base_rate": 0.1136
+   "brier": 0.1001,
+   "brier_baseline": 0.0826,
+   "logloss": 0.3698,
+   "logloss_baseline": 0.3046,
+   "skill": -0.214,
+   "base_rate": 0.0909
   },
   "weekly": [
    {
     "date": "2026-12-09",
-    "p": 0.1028
+    "p": 0.0222
    },
    {
     "date": "2026-12-10",
-    "p": 0.1641
+    "p": 0.1721
    },
    {
     "date": "2026-12-11",
-    "p": 0.1711
+    "p": 0.1852
    },
    {
     "date": "2026-12-12",
-    "p": 0.1376
+    "p": 0.152
    },
    {
     "date": "2026-12-13",
-    "p": 0.1061
+    "p": 0.1171
    },
    {
     "date": "2026-12-14",
-    "p": 0.0685
+    "p": 0.0756
    },
    {
     "date": "2026-12-15",
-    "p": 0.0359
+    "p": 0.0397
    },
    {
     "date": "2026-12-16",
-    "p": 0.0305
+    "p": 0.0337
    },
    {
     "date": "2026-12-17",
-    "p": 0.0405
+    "p": 0.0447
    },
    {
     "date": "2026-12-18",
-    "p": 0.0359
+    "p": 0.0396
    },
    {
     "date": "2026-12-19",
-    "p": 0.0083
+    "p": 0.0208
    }
   ],
   "pending_promise": null
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23405,
-   "engagement_replies": 3849,
+   "likes": 23430,
+   "engagement_replies": 3857,
    "reset": 1,
    "banked": 0
   },
@@ -959,8 +959,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4682,
-   "engagement_replies": 1081,
+   "likes": 4692,
+   "engagement_replies": 1085,
    "reset": 0,
    "banked": 0
   },
@@ -968,7 +968,7 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2265,
+   "likes": 2272,
    "engagement_replies": 126,
    "reset": 0,
    "banked": 0
@@ -977,8 +977,8 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6714,
-   "engagement_replies": 684,
+   "likes": 6730,
+   "engagement_replies": 687,
    "reset": 0,
    "banked": 0
   },
@@ -986,8 +986,8 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 8578,
-   "engagement_replies": 1717,
+   "likes": 9155,
+   "engagement_replies": 1927,
    "reset": 0,
    "banked": 0
   },
@@ -1004,25 +1004,13 @@
  "hot": {
   "top": [
    {
-    "term": "dear",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 0,
-    "lift": 2.81,
-    "docs": 2,
-    "share": 0.0411,
-    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
-    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
-    "sample_ts": "2026-12-02T17:29:21Z"
-   },
-   {
     "term": "send",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0411,
+    "share": 0.0714,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1032,9 +1020,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 2.45,
+    "lift": 2.59,
     "docs": 3,
-    "share": 0.0411,
+    "share": 0.0714,
     "sample": "My dot just confirmed that the reset is done",
     "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
     "sample_ts": "2026-12-03T07:47:17Z"
@@ -1042,25 +1030,13 @@
   ],
   "surge": [
    {
-    "term": "dear",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 0,
-    "lift": 2.81,
-    "docs": 2,
-    "share": 0.0411,
-    "sample": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
-    "sample_url": "https://x.com/thsottiaux/status/2128179727626359204",
-    "sample_ts": "2026-12-02T17:29:21Z"
-   },
-   {
     "term": "send",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0411,
+    "share": 0.0714,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1070,9 +1046,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 2.45,
+    "lift": 2.59,
     "docs": 3,
-    "share": 0.0411,
+    "share": 0.0714,
     "sample": "My dot just confirmed that the reset is done",
     "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
     "sample_ts": "2026-12-03T07:47:17Z"
@@ -1084,7 +1060,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0274,
+    "share": 0.0476,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1095,7 +1071,7 @@
   "window_days": 14,
   "count_24h": 0,
   "count_72h": 0,
-  "count_7d": 3,
+  "count_7d": 2,
   "since_last_reset": 1,
   "baseline_per_day": 0.82,
   "level": "quiet",
@@ -1113,7 +1089,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 141.9
+    "age_hours": 157.1
    },
    {
     "id": "2128238343527989714",
@@ -1128,7 +1104,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 152.3
+    "age_hours": 167.5
    },
    {
     "id": "2128186557094097294",
@@ -1143,7 +1119,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 155.7
+    "age_hours": 170.9
    },
    {
     "id": "r-2125832350203148130",
@@ -1158,7 +1134,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 311.7
+    "age_hours": 326.9
    }
   ]
  },
@@ -1170,7 +1146,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-09T05:41:23+00:00",
+    "at": "2026-12-09T20:52:58+00:00",
     "ok": true,
     "fetched": 54,
     "cached": 0,
@@ -1178,10 +1154,10 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-09T05:41:23+00:00"
+    "last_ok": "2026-12-09T20:52:58+00:00"
    },
    "feed": {
-    "at": "2026-12-09T05:41:23+00:00",
+    "at": "2026-12-09T20:52:58+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1189,22 +1165,22 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-09T05:41:23+00:00"
+    "last_ok": "2026-12-09T20:52:58+00:00"
    },
    "pipeline": {
-    "at": "2026-12-09T05:40:35+00:00",
+    "at": "2026-12-09T20:52:10+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-09T05:40:35+00:00"
+    "last_ok": "2026-12-09T20:52:10+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-09T05:41:23+00:00",
+   "checked_at": "2026-12-09T20:52:59+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
-   "undelivered_7d": 3,
+   "undelivered_7d": 2,
    "last_sent": null,
    "recent": [
     {
@@ -1252,14 +1228,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-04T08:58:19+00:00",
-    "mode": "fast",
-    "seconds": 2.3,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-04T09:39:37+00:00",
     "mode": "full",
@@ -1376,6 +1344,14 @@
     "at": "2026-12-09T05:40:35+00:00",
     "mode": "full",
     "seconds": 48.5,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-09T20:52:10+00:00",
+    "mode": "full",
+    "seconds": 48.2,
     "ok": true,
     "failed": [],
     "warnings": []
