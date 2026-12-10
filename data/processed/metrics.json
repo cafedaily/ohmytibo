@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-09T20:52:59.039204+00:00",
- "generated_at_local": "2026-12-10 04:52",
+ "generated_at": "2026-12-10T09:33:02.415027+00:00",
+ "generated_at_local": "2026-12-10 17:33",
  "timezone": "UTC+8",
- "posts": 994,
- "replies": 716,
- "days_covered": 103,
+ "posts": 995,
+ "replies": 717,
+ "days_covered": 104,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-08T22:48:21Z",
+ "last_post": "2026-12-10T05:01:15Z",
  "resets_tracked": 40,
- "p_24h": 0.1635,
- "p_48h": 0.3532,
- "modal_reset_at": "2026-12-11T06:52:59.039204+00:00",
+ "p_24h": 0.2109,
+ "p_48h": 0.3956,
+ "modal_reset_at": "2026-12-11T06:33:02.415027+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1001,
-  "brier_baseline": 0.0826,
-  "logloss": 0.3698,
-  "logloss_baseline": 0.3046,
-  "skill": -0.214,
-  "base_rate": 0.0909
+  "brier": 0.0834,
+  "brier_baseline": 0.0635,
+  "logloss": 0.3271,
+  "logloss_baseline": 0.2489,
+  "skill": -0.314,
+  "base_rate": 0.0682
  },
  "top_terms": [
   {
@@ -28,22 +28,10 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0714,
+   "share": 0.1071,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
-  },
-  {
-   "term": "dot",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 3,
-   "lift": 2.59,
-   "docs": 3,
-   "share": 0.0714,
-   "sample": "My dot just confirmed that the reset is done",
-   "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "sample_ts": "2026-12-03T07:47:17Z"
   }
  ],
  "surge_terms": [
@@ -54,22 +42,10 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.0714,
+   "share": 0.1071,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
-  },
-  {
-   "term": "dot",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 3,
-   "lift": 2.59,
-   "docs": 3,
-   "share": 0.0714,
-   "sample": "My dot just confirmed that the reset is done",
-   "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
-   "sample_ts": "2026-12-03T07:47:17Z"
   },
   {
    "term": "send dot",
@@ -78,7 +54,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0476,
+   "share": 0.0714,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -87,52 +63,30 @@
  "topics": [
   {
    "topic": "Reset / quota",
-   "posts": 5,
-   "share": 0.139,
+   "posts": 3,
+   "share": 0.086,
    "examples": [
-    {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
-    },
-    {
-     "text": "Banked reset is online",
-     "url": "https://x.com/thsottiaux/status/2125853628250599730",
-     "ts": "2026-11-26T07:26:16Z"
-    },
     {
      "text": "Global reset tomorrow around 4pm PST. We're so back",
      "url": "https://x.com/thsottiaux/status/2127647342405054646",
      "ts": "2026-12-01T06:13:50Z"
-    }
-   ]
-  },
-  {
-   "topic": "Plans / pricing",
-   "posts": 4,
-   "share": 0.111,
-   "examples": [
-    {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
-    },
-    {
-     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
-     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-     "ts": "2026-12-01T05:06:27Z"
     },
     {
      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to gi",
      "url": "https://x.com/thsottiaux/status/2127987172976529572",
      "ts": "2026-12-02T04:44:12Z"
+    },
+    {
+     "text": "My dot just confirmed that the reset is done",
+     "url": "https://x.com/thsottiaux/status/2128395632465576043",
+     "ts": "2026-12-03T07:47:17Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
    "posts": 3,
-   "share": 0.083,
+   "share": 0.086,
    "examples": [
     {
      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
@@ -152,14 +106,19 @@
    ]
   },
   {
-   "topic": "Growth / milestones",
-   "posts": 2,
-   "share": 0.056,
+   "topic": "Plans / pricing",
+   "posts": 3,
+   "share": 0.086,
    "examples": [
     {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
+     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
+     "url": "https://x.com/thsottiaux/status/2127630384460668973",
+     "ts": "2026-12-01T05:06:27Z"
+    },
+    {
+     "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to gi",
+     "url": "https://x.com/thsottiaux/status/2127987172976529572",
+     "ts": "2026-12-02T04:44:12Z"
     },
     {
      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
@@ -169,33 +128,21 @@
    ]
   },
   {
-   "topic": "Models",
+   "topic": "Growth / milestones",
    "posts": 1,
-   "share": 0.028,
+   "share": 0.029,
    "examples": [
     {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
-    }
-   ]
-  },
-  {
-   "topic": "Reliability / incidents",
-   "posts": 1,
-   "share": 0.028,
-   "examples": [
-    {
-     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this no",
-     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-     "ts": "2026-11-26T02:50:10Z"
+     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
+     "url": "https://x.com/thsottiaux/status/2128180097371021400",
+     "ts": "2026-12-02T17:30:49Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 1,
-   "share": 0.028,
+   "share": 0.029,
    "examples": [
     {
      "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
@@ -203,6 +150,18 @@
      "ts": "2026-12-02T04:12:55Z"
     }
    ]
+  },
+  {
+   "topic": "Models",
+   "posts": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  {
+   "topic": "Reliability / incidents",
+   "posts": 0,
+   "share": 0.0,
+   "examples": []
   }
  ],
  "banked_tracked": 14,
@@ -1066,7 +1025,7 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44611,
+   "likes": 44612,
    "engagement_replies": 9241,
    "reset": 0,
    "banked": 0
@@ -1075,8 +1034,8 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13756,
-   "engagement_replies": 2857,
+   "likes": 13757,
+   "engagement_replies": 2858,
    "reset": 1,
    "banked": 0
   },
@@ -1084,8 +1043,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23430,
-   "engagement_replies": 3857,
+   "likes": 23440,
+   "engagement_replies": 3861,
    "reset": 1,
    "banked": 0
   },
@@ -1093,7 +1052,7 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4692,
+   "likes": 4706,
    "engagement_replies": 1085,
    "reset": 0,
    "banked": 0
@@ -1102,7 +1061,7 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2272,
+   "likes": 2279,
    "engagement_replies": 126,
    "reset": 0,
    "banked": 0
@@ -1111,7 +1070,7 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6730,
+   "likes": 6732,
    "engagement_replies": 687,
    "reset": 0,
    "banked": 0
@@ -1120,8 +1079,8 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 9155,
-   "engagement_replies": 1927,
+   "likes": 9381,
+   "engagement_replies": 2050,
    "reset": 0,
    "banked": 0
   },
@@ -1131,6 +1090,15 @@
    "replies": 0,
    "likes": 1861,
    "engagement_replies": 375,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-10",
+   "posts": 1,
+   "replies": 1,
+   "likes": 247,
+   "engagement_replies": 74,
    "reset": 0,
    "banked": 0
   }

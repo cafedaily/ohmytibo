@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-09T20:52:59.039204+00:00",
- "generated_local": "2026-12-10 04:52",
+ "generated_at": "2026-12-10T09:33:02.415027+00:00",
+ "generated_local": "2026-12-10 17:33",
  "forecast": {
-  "p_24h": 0.1635,
-  "p_48h": 0.3532,
-  "p_72h": 0.5107,
-  "p_7d": 0.7913,
+  "p_24h": 0.2109,
+  "p_48h": 0.3956,
+  "p_72h": 0.5467,
+  "p_7d": 0.7946,
   "last_reset": "2026-12-03T07:27:55+00:00",
   "last_reset_local": "2026-12-03 15:27",
-  "modal_reset_at": "2026-12-11T06:52:59.039204+00:00",
-  "modal_reset_local": "2026-12-11 14:52",
-  "hours_since_last_reset": 157.42,
+  "modal_reset_at": "2026-12-11T06:33:02.415027+00:00",
+  "modal_reset_local": "2026-12-11 14:33",
+  "hours_since_last_reset": 170.09,
   "reset_count": 40,
   "mean_gap_days": 4.32,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 6.93,
   "backtest": {
    "days": 44,
-   "brier": 0.1001,
-   "brier_baseline": 0.0826,
-   "logloss": 0.3698,
-   "logloss_baseline": 0.3046,
-   "skill": -0.214,
-   "base_rate": 0.0909
+   "brier": 0.0834,
+   "brier_baseline": 0.0635,
+   "logloss": 0.3271,
+   "logloss_baseline": 0.2489,
+   "skill": -0.314,
+   "base_rate": 0.0682
   },
   "weekly": [
    {
-    "date": "2026-12-09",
-    "p": 0.0222
-   },
-   {
     "date": "2026-12-10",
-    "p": 0.1721
+    "p": 0.0793
    },
    {
     "date": "2026-12-11",
-    "p": 0.1852
+    "p": 0.2019
    },
    {
     "date": "2026-12-12",
-    "p": 0.152
+    "p": 0.1727
    },
    {
     "date": "2026-12-13",
-    "p": 0.1171
+    "p": 0.1365
    },
    {
     "date": "2026-12-14",
-    "p": 0.0756
+    "p": 0.0881
    },
    {
     "date": "2026-12-15",
-    "p": 0.0397
+    "p": 0.0462
    },
    {
     "date": "2026-12-16",
-    "p": 0.0337
+    "p": 0.0392
    },
    {
     "date": "2026-12-17",
-    "p": 0.0447
+    "p": 0.0521
    },
    {
     "date": "2026-12-18",
-    "p": 0.0396
+    "p": 0.0462
    },
    {
     "date": "2026-12-19",
-    "p": 0.0208
+    "p": 0.027
+   },
+   {
+    "date": "2026-12-20",
+    "p": 0.0113
    }
   ],
   "pending_promise": null
@@ -932,7 +932,7 @@
    "date": "2026-12-01",
    "posts": 9,
    "replies": 6,
-   "likes": 44611,
+   "likes": 44612,
    "engagement_replies": 9241,
    "reset": 0,
    "banked": 0
@@ -941,8 +941,8 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13756,
-   "engagement_replies": 2857,
+   "likes": 13757,
+   "engagement_replies": 2858,
    "reset": 1,
    "banked": 0
   },
@@ -950,8 +950,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23430,
-   "engagement_replies": 3857,
+   "likes": 23440,
+   "engagement_replies": 3861,
    "reset": 1,
    "banked": 0
   },
@@ -959,7 +959,7 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4692,
+   "likes": 4706,
    "engagement_replies": 1085,
    "reset": 0,
    "banked": 0
@@ -968,7 +968,7 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2272,
+   "likes": 2279,
    "engagement_replies": 126,
    "reset": 0,
    "banked": 0
@@ -977,7 +977,7 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6730,
+   "likes": 6732,
    "engagement_replies": 687,
    "reset": 0,
    "banked": 0
@@ -986,8 +986,8 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 9155,
-   "engagement_replies": 1927,
+   "likes": 9381,
+   "engagement_replies": 2050,
    "reset": 0,
    "banked": 0
   },
@@ -997,6 +997,15 @@
    "replies": 0,
    "likes": 1861,
    "engagement_replies": 375,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-10",
+   "posts": 1,
+   "replies": 1,
+   "likes": 247,
+   "engagement_replies": 74,
    "reset": 0,
    "banked": 0
   }
@@ -1010,22 +1019,10 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0714,
+    "share": 0.1071,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
-   },
-   {
-    "term": "dot",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 2.59,
-    "docs": 3,
-    "share": 0.0714,
-    "sample": "My dot just confirmed that the reset is done",
-    "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
-    "sample_ts": "2026-12-03T07:47:17Z"
    }
   ],
   "surge": [
@@ -1036,22 +1033,10 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0714,
+    "share": 0.1071,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
-   },
-   {
-    "term": "dot",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 2.59,
-    "docs": 3,
-    "share": 0.0714,
-    "sample": "My dot just confirmed that the reset is done",
-    "sample_url": "https://x.com/thsottiaux/status/2128395632465576043",
-    "sample_ts": "2026-12-03T07:47:17Z"
    },
    {
     "term": "send dot",
@@ -1060,7 +1045,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0476,
+    "share": 0.0714,
     "sample": "@pwnies @ajambrosino Could you send this to your dot?",
     "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
     "sample_ts": "2026-12-04T05:12:39Z"
@@ -1071,9 +1056,9 @@
   "window_days": 14,
   "count_24h": 0,
   "count_72h": 0,
-  "count_7d": 2,
+  "count_7d": 0,
   "since_last_reset": 1,
-  "baseline_per_day": 0.82,
+  "baseline_per_day": 0.86,
   "level": "quiet",
   "items": [
    {
@@ -1089,7 +1074,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 157.1
+    "age_hours": 169.8
    },
    {
     "id": "2128238343527989714",
@@ -1104,7 +1089,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 167.5
+    "age_hours": 180.2
    },
    {
     "id": "2128186557094097294",
@@ -1119,22 +1104,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 170.9
-   },
-   {
-    "id": "r-2125832350203148130",
-    "ts": "2026-11-26T06:01:43+00:00",
-    "ts_local": "2026-11-26 14:01",
-    "kind": "note",
-    "label": "镜像备注",
-    "text": "The banked reset Tibo announced landed on our monitoring accounts.",
-    "url": "https://tiboreset.com/r/2125832350203148130",
-    "sources": [
-     "feed"
-    ],
-    "forward": false,
-    "after_last_reset": false,
-    "age_hours": 326.9
+    "age_hours": 183.6
    }
   ]
  },
@@ -1146,7 +1116,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-09T20:52:58+00:00",
+    "at": "2026-12-10T09:33:01+00:00",
     "ok": true,
     "fetched": 54,
     "cached": 0,
@@ -1154,10 +1124,10 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-09T20:52:58+00:00"
+    "last_ok": "2026-12-10T09:33:01+00:00"
    },
    "feed": {
-    "at": "2026-12-09T20:52:58+00:00",
+    "at": "2026-12-10T09:33:02+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1165,18 +1135,18 @@
     "error": null,
     "total": 70,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-09T20:52:58+00:00"
+    "last_ok": "2026-12-10T09:33:02+00:00"
    },
    "pipeline": {
-    "at": "2026-12-09T20:52:10+00:00",
+    "at": "2026-12-10T09:32:00+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-09T20:52:10+00:00"
+    "last_ok": "2026-12-10T09:32:00+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-09T20:52:59+00:00",
+   "checked_at": "2026-12-10T09:33:02+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1228,14 +1198,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-04T09:39:37+00:00",
-    "mode": "full",
-    "seconds": 55.8,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-04T20:46:13+00:00",
     "mode": "full",
@@ -1351,7 +1313,15 @@
    {
     "at": "2026-12-09T20:52:10+00:00",
     "mode": "full",
-    "seconds": 48.2,
+    "seconds": 48.3,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-10T09:32:00+00:00",
+    "mode": "full",
+    "seconds": 62.5,
     "ok": true,
     "failed": [],
     "warnings": []
