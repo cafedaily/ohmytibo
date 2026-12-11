@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T03:47:10.136029+00:00",
- "generated_at_local": "2026-12-11 11:47",
+ "generated_at": "2026-12-11T05:51:07.399902+00:00",
+ "generated_at_local": "2026-12-11 13:51",
  "timezone": "UTC+8",
  "posts": 997,
  "replies": 717,
@@ -8,58 +8,20 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-10T22:40:23Z",
  "resets_tracked": 40,
- "p_24h": 0.2219,
- "p_48h": 0.4103,
- "modal_reset_at": "2026-12-11T06:47:10.136029+00:00",
+ "p_24h": 0.2266,
+ "p_48h": 0.4166,
+ "modal_reset_at": "2026-12-11T06:51:07.399902+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0834,
+  "brier": 0.0805,
   "brier_baseline": 0.0635,
-  "logloss": 0.3271,
+  "logloss": 0.3187,
   "logloss_baseline": 0.2489,
-  "skill": -0.314,
+  "skill": -0.28,
   "base_rate": 0.0682
  },
- "top_terms": [
-  {
-   "term": "send",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 0,
-   "lift": 2.81,
-   "docs": 2,
-   "share": 0.0811,
-   "sample": "@pwnies @ajambrosino Could you send this to your dot?",
-   "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
-   "sample_ts": "2026-12-04T05:12:39Z"
-  }
- ],
- "surge_terms": [
-  {
-   "term": "send",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 0,
-   "lift": 2.81,
-   "docs": 2,
-   "share": 0.0811,
-   "sample": "@pwnies @ajambrosino Could you send this to your dot?",
-   "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
-   "sample_ts": "2026-12-04T05:12:39Z"
-  },
-  {
-   "term": "send dot",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 0,
-   "lift": 2.32,
-   "docs": 2,
-   "share": 0.0541,
-   "sample": "@pwnies @ajambrosino Could you send this to your dot?",
-   "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
-   "sample_ts": "2026-12-04T05:12:39Z"
-  }
- ],
+ "top_terms": [],
+ "surge_terms": [],
  "topics": [
   {
    "topic": "Plans / pricing",
@@ -1034,7 +996,7 @@
    "date": "2026-12-02",
    "posts": 5,
    "replies": 4,
-   "likes": 13757,
+   "likes": 13758,
    "engagement_replies": 2858,
    "reset": 1,
    "banked": 0
@@ -1043,8 +1005,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23440,
-   "engagement_replies": 3861,
+   "likes": 23470,
+   "engagement_replies": 3872,
    "reset": 1,
    "banked": 0
   },
@@ -1052,8 +1014,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4706,
-   "engagement_replies": 1085,
+   "likes": 4725,
+   "engagement_replies": 1088,
    "reset": 0,
    "banked": 0
   },
@@ -1061,7 +1023,7 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2279,
+   "likes": 2284,
    "engagement_replies": 126,
    "reset": 0,
    "banked": 0
@@ -1070,8 +1032,8 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6732,
-   "engagement_replies": 687,
+   "likes": 6737,
+   "engagement_replies": 688,
    "reset": 0,
    "banked": 0
   },
@@ -1079,8 +1041,8 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 9381,
-   "engagement_replies": 2050,
+   "likes": 9535,
+   "engagement_replies": 2191,
    "reset": 0,
    "banked": 0
   },
@@ -1097,7 +1059,7 @@
    "date": "2026-12-10",
    "posts": 1,
    "replies": 1,
-   "likes": 344,
+   "likes": 345,
    "engagement_replies": 98,
    "reset": 0,
    "banked": 0
@@ -1106,8 +1068,8 @@
    "date": "2026-12-11",
    "posts": 2,
    "replies": 0,
-   "likes": 3758,
-   "engagement_replies": 1897,
+   "likes": 4428,
+   "engagement_replies": 2137,
    "reset": 0,
    "banked": 0
   }
