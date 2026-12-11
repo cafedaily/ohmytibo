@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-10T09:33:02.415027+00:00",
- "generated_at_local": "2026-12-10 17:33",
+ "generated_at": "2026-12-11T03:47:10.136029+00:00",
+ "generated_at_local": "2026-12-11 11:47",
  "timezone": "UTC+8",
- "posts": 995,
+ "posts": 997,
  "replies": 717,
  "days_covered": 104,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-10T05:01:15Z",
+ "last_post": "2026-12-10T22:40:23Z",
  "resets_tracked": 40,
- "p_24h": 0.2109,
- "p_48h": 0.3956,
- "modal_reset_at": "2026-12-11T06:33:02.415027+00:00",
+ "p_24h": 0.2219,
+ "p_48h": 0.4103,
+ "modal_reset_at": "2026-12-11T06:47:10.136029+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.0834,
@@ -28,7 +28,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.1071,
+   "share": 0.0811,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -42,7 +42,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 2,
-   "share": 0.1071,
+   "share": 0.0811,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -54,7 +54,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0714,
+   "share": 0.0541,
    "sample": "@pwnies @ajambrosino Could you send this to your dot?",
    "sample_url": "https://x.com/thsottiaux/status/2128719107432559029",
    "sample_ts": "2026-12-04T05:12:39Z"
@@ -62,9 +62,31 @@
  ],
  "topics": [
   {
+   "topic": "Plans / pricing",
+   "posts": 4,
+   "share": 0.108,
+   "examples": [
+    {
+     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
+     "url": "https://x.com/thsottiaux/status/2127630384460668973",
+     "ts": "2026-12-01T05:06:27Z"
+    },
+    {
+     "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to gi",
+     "url": "https://x.com/thsottiaux/status/2127987172976529572",
+     "ts": "2026-12-02T04:44:12Z"
+    },
+    {
+     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
+     "url": "https://x.com/thsottiaux/status/2128180097371021400",
+     "ts": "2026-12-02T17:30:49Z"
+    }
+   ]
+  },
+  {
    "topic": "Reset / quota",
    "posts": 3,
-   "share": 0.086,
+   "share": 0.081,
    "examples": [
     {
      "text": "Global reset tomorrow around 4pm PST. We're so back",
@@ -86,7 +108,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 3,
-   "share": 0.086,
+   "share": 0.081,
    "examples": [
     {
      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
@@ -106,31 +128,9 @@
    ]
   },
   {
-   "topic": "Plans / pricing",
-   "posts": 3,
-   "share": 0.086,
-   "examples": [
-    {
-     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
-     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-     "ts": "2026-12-01T05:06:27Z"
-    },
-    {
-     "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to gi",
-     "url": "https://x.com/thsottiaux/status/2127987172976529572",
-     "ts": "2026-12-02T04:44:12Z"
-    },
-    {
-     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
-     "url": "https://x.com/thsottiaux/status/2128180097371021400",
-     "ts": "2026-12-02T17:30:49Z"
-    }
-   ]
-  },
-  {
    "topic": "Growth / milestones",
    "posts": 1,
-   "share": 0.029,
+   "share": 0.027,
    "examples": [
     {
      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
@@ -142,7 +142,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 1,
-   "share": 0.029,
+   "share": 0.027,
    "examples": [
     {
      "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
@@ -1097,8 +1097,17 @@
    "date": "2026-12-10",
    "posts": 1,
    "replies": 1,
-   "likes": 247,
-   "engagement_replies": 74,
+   "likes": 344,
+   "engagement_replies": 98,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-11",
+   "posts": 2,
+   "replies": 0,
+   "likes": 3758,
+   "engagement_replies": 1897,
    "reset": 0,
    "banked": 0
   }
