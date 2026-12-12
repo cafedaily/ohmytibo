@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T10:33:14.188026+00:00",
- "generated_at_local": "2026-12-12 18:33",
+ "generated_at": "2026-12-12T14:45:56.844922+00:00",
+ "generated_at_local": "2026-12-12 22:45",
  "timezone": "UTC+8",
  "posts": 1021,
  "replies": 735,
@@ -10,7 +10,7 @@
  "resets_tracked": 41,
  "p_24h": 0.1886,
  "p_48h": 0.4195,
- "modal_reset_at": "2026-12-14T04:33:14.188026+00:00",
+ "modal_reset_at": "2026-12-14T04:45:56.844922+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.0711,
@@ -1273,8 +1273,8 @@
    "date": "2026-12-03",
    "posts": 7,
    "replies": 5,
-   "likes": 23470,
-   "engagement_replies": 3872,
+   "likes": 23487,
+   "engagement_replies": 3877,
    "reset": 1,
    "banked": 0
   },
@@ -1282,8 +1282,8 @@
    "date": "2026-12-04",
    "posts": 4,
    "replies": 3,
-   "likes": 4725,
-   "engagement_replies": 1088,
+   "likes": 4738,
+   "engagement_replies": 1089,
    "reset": 0,
    "banked": 0
   },
@@ -1291,7 +1291,7 @@
    "date": "2026-12-05",
    "posts": 2,
    "replies": 2,
-   "likes": 2286,
+   "likes": 2290,
    "engagement_replies": 126,
    "reset": 0,
    "banked": 0
@@ -1300,7 +1300,7 @@
    "date": "2026-12-06",
    "posts": 4,
    "replies": 4,
-   "likes": 6738,
+   "likes": 6742,
    "engagement_replies": 689,
    "reset": 0,
    "banked": 0
@@ -1309,7 +1309,7 @@
    "date": "2026-12-08",
    "posts": 2,
    "replies": 1,
-   "likes": 9578,
+   "likes": 9588,
    "engagement_replies": 2194,
    "reset": 0,
    "banked": 0
@@ -1327,8 +1327,8 @@
    "date": "2026-12-10",
    "posts": 1,
    "replies": 1,
-   "likes": 373,
-   "engagement_replies": 100,
+   "likes": 0,
+   "engagement_replies": 0,
    "reset": 0,
    "banked": 0
   },
@@ -1336,8 +1336,8 @@
    "date": "2026-12-11",
    "posts": 2,
    "replies": 0,
-   "likes": 6873,
-   "engagement_replies": 2961,
+   "likes": 7065,
+   "engagement_replies": 3002,
    "reset": 0,
    "banked": 0
   },
@@ -1345,8 +1345,8 @@
    "date": "2026-12-12",
    "posts": 24,
    "replies": 18,
-   "likes": 98002,
-   "engagement_replies": 7841,
+   "likes": 110826,
+   "engagement_replies": 8397,
    "reset": 1,
    "banked": 0
   }
