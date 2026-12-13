@@ -367,7 +367,7 @@
    "body": "北京时间 12-12 12:00 · Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is…",
    "url": "https://x.com/thsottiaux/status/2131494304573215049",
    "created_at": "2026-12-12T10:33:14+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -379,7 +379,7 @@
    "body": "北京时间 12-12 12:09 · Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
    "url": "https://x.com/thsottiaux/status/2131602423676641488",
    "created_at": "2026-12-12T10:33:14+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -462,10 +462,10 @@
   "signal:2131602423676641488"
  ],
  "summary": {
-  "checked_at": "2026-12-12T14:45:56+00:00",
+  "checked_at": "2026-12-13T02:15:07+00:00",
   "channels": [],
   "configured": false,
-  "pending": 2,
+  "pending": 0,
   "undelivered_7d": 3,
   "last_sent": null,
   "recent": [
@@ -473,14 +473,14 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2026-12-12T10:33:14+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-12T10:33:14+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
