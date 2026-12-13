@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-13T02:15:06.962002+00:00",
- "generated_local": "2026-12-13 10:15",
+ "generated_at": "2026-12-13T05:57:46.471844+00:00",
+ "generated_local": "2026-12-13 13:57",
  "forecast": {
-  "p_24h": 0.2266,
-  "p_48h": 0.4766,
-  "p_72h": 0.6314,
-  "p_7d": 0.834,
+  "p_24h": 0.2504,
+  "p_48h": 0.4918,
+  "p_72h": 0.6325,
+  "p_7d": 0.8364,
   "last_reset": "2026-12-12T04:00:02+00:00",
   "last_reset_local": "2026-12-12 12:00",
-  "modal_reset_at": "2026-12-14T04:15:06.962002+00:00",
-  "modal_reset_local": "2026-12-14 12:15",
-  "hours_since_last_reset": 22.25,
+  "modal_reset_at": "2026-12-14T04:57:46.471844+00:00",
+  "modal_reset_local": "2026-12-14 12:57",
+  "hours_since_last_reset": 25.96,
   "reset_count": 41,
   "mean_gap_days": 4.43,
   "median_gap_days": 2.33,
   "recent_mean_gap_days": 8.24,
   "backtest": {
    "days": 44,
-   "brier": 0.0711,
-   "brier_baseline": 0.0434,
-   "logloss": 0.2993,
-   "logloss_baseline": 0.1849,
-   "skill": -0.619,
-   "base_rate": 0.0455
+   "brier": 0.0814,
+   "brier_baseline": 0.0635,
+   "logloss": 0.3212,
+   "logloss_baseline": 0.2489,
+   "skill": -0.29,
+   "base_rate": 0.0682
   },
   "weekly": [
    {
     "date": "2026-12-13",
-    "p": 0.2095
+    "p": 0.1559
    },
    {
     "date": "2026-12-14",
-    "p": 0.2496
+    "p": 0.264
    },
    {
     "date": "2026-12-15",
-    "p": 0.1617
+    "p": 0.1731
    },
    {
     "date": "2026-12-16",
-    "p": 0.0839
+    "p": 0.0901
    },
    {
     "date": "2026-12-17",
-    "p": 0.0453
+    "p": 0.0487
    },
    {
     "date": "2026-12-18",
-    "p": 0.0341
+    "p": 0.0366
    },
    {
     "date": "2026-12-19",
-    "p": 0.0463
+    "p": 0.0496
    },
    {
     "date": "2026-12-20",
-    "p": 0.0465
+    "p": 0.0499
    },
    {
     "date": "2026-12-21",
-    "p": 0.0347
+    "p": 0.0373
    },
    {
     "date": "2026-12-22",
-    "p": 0.0226
+    "p": 0.0242
    },
    {
     "date": "2026-12-23",
-    "p": 0.0015
+    "p": 0.0057
    }
   ],
   "pending_promise": null
@@ -1013,8 +1013,8 @@
    "date": "2026-12-11",
    "posts": 2,
    "replies": 0,
-   "likes": 7065,
-   "engagement_replies": 3002,
+   "likes": 7071,
+   "engagement_replies": 3009,
    "reset": 0,
    "banked": 0
   },
@@ -1022,17 +1022,17 @@
    "date": "2026-12-12",
    "posts": 24,
    "replies": 18,
-   "likes": 121510,
-   "engagement_replies": 8729,
+   "likes": 125064,
+   "engagement_replies": 8854,
    "reset": 1,
    "banked": 0
   },
   {
    "date": "2026-12-13",
-   "posts": 20,
-   "replies": 15,
-   "likes": 38756,
-   "engagement_replies": 3512,
+   "posts": 24,
+   "replies": 17,
+   "likes": 52769,
+   "engagement_replies": 6769,
    "reset": 0,
    "banked": 0
   }
@@ -1042,11 +1042,11 @@
    {
     "term": "astra",
     "kind": "word",
-    "count_7d": 14,
+    "count_7d": 17,
     "count_28d_before": 6,
-    "lift": 2.45,
-    "docs": 11,
-    "share": 0.0297,
+    "lift": 2.5,
+    "docs": 14,
+    "share": 0.0315,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1054,11 +1054,23 @@
    {
     "term": "gpt",
     "kind": "word",
-    "count_7d": 13,
-    "count_28d_before": 8,
-    "lift": 2.0,
-    "docs": 12,
-    "share": 0.0275,
+    "count_7d": 15,
+    "count_28d_before": 7,
+    "lift": 2.13,
+    "docs": 14,
+    "share": 0.0278,
+    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
+    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
+    "sample_ts": "2026-12-11T19:13:38Z"
+   },
+   {
+    "term": "plans",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 1,
+    "lift": 2.27,
+    "docs": 4,
+    "share": 0.0074,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1068,33 +1080,21 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.39,
+    "lift": 2.27,
     "docs": 2,
-    "share": 0.0085,
+    "share": 0.0074,
     "sample": "@Tuteth_ Model did pretty much everything for this release",
     "sample_url": "https://x.com/thsottiaux/status/2131497046062571568",
     "sample_ts": "2026-12-11T21:11:11Z"
    },
    {
-    "term": "plans",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 2,
-    "lift": 1.88,
-    "docs": 4,
-    "share": 0.0085,
-    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
-    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
-    "sample_ts": "2026-12-11T19:13:38Z"
-   },
-   {
     "term": "model",
     "kind": "word",
     "count_7d": 4,
-    "count_28d_before": 4,
-    "lift": 1.21,
+    "count_28d_before": 3,
+    "lift": 1.32,
     "docs": 4,
-    "share": 0.0085,
+    "share": 0.0074,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1103,10 +1103,10 @@
     "term": "usage",
     "kind": "word",
     "count_7d": 4,
-    "count_28d_before": 7,
-    "lift": 0.57,
+    "count_28d_before": 6,
+    "lift": 0.54,
     "docs": 4,
-    "share": 0.0085,
+    "share": 0.0074,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1118,7 +1118,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 1,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools",
     "sample_url": "https://x.com/thsottiaux/status/2131575519003165157",
     "sample_ts": "2026-12-12T02:23:01Z"
@@ -1130,7 +1130,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "@SimonHoiberg Gentlemen, run your benchmarks.",
     "sample_url": "https://x.com/thsottiaux/status/2131633993280053410",
     "sample_ts": "2026-12-12T06:15:22Z"
@@ -1140,9 +1140,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.02,
+    "lift": 1.91,
     "docs": 2,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
     "sample_url": "https://x.com/thsottiaux/status/2131814510151516209",
     "sample_ts": "2026-12-12T18:12:41Z"
@@ -1151,10 +1151,10 @@
     "term": "access",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 1.15,
+    "count_28d_before": 2,
+    "lift": 1.36,
     "docs": 3,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, wh",
     "sample_url": "https://x.com/thsottiaux/status/2131473806346813510",
     "sample_ts": "2026-12-11T19:38:50Z"
@@ -1163,10 +1163,10 @@
     "term": "fun",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 0.85,
+    "count_28d_before": 3,
+    "lift": 0.96,
     "docs": 2,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone int",
     "sample_url": "https://x.com/thsottiaux/status/2131491903376175315",
     "sample_ts": "2026-12-11T20:50:45Z"
@@ -1176,11 +1176,11 @@
    {
     "term": "gpt astra",
     "kind": "phrase",
-    "count_7d": 12,
+    "count_7d": 14,
     "count_28d_before": 3,
-    "lift": 2.98,
-    "docs": 11,
-    "share": 0.0254,
+    "lift": 3.01,
+    "docs": 13,
+    "share": 0.026,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1192,7 +1192,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 1,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools",
     "sample_url": "https://x.com/thsottiaux/status/2131575519003165157",
     "sample_ts": "2026-12-12T02:23:01Z"
@@ -1204,7 +1204,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "@SimonHoiberg Gentlemen, run your benchmarks.",
     "sample_url": "https://x.com/thsottiaux/status/2131633993280053410",
     "sample_ts": "2026-12-12T06:15:22Z"
@@ -1212,26 +1212,14 @@
    {
     "term": "astra",
     "kind": "word",
-    "count_7d": 14,
+    "count_7d": 17,
     "count_28d_before": 6,
-    "lift": 2.45,
-    "docs": 11,
-    "share": 0.0297,
+    "lift": 2.5,
+    "docs": 14,
+    "share": 0.0315,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
-   },
-   {
-    "term": "everything",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 1,
-    "lift": 2.39,
-    "docs": 2,
-    "share": 0.0085,
-    "sample": "@Tuteth_ Model did pretty much everything for this release",
-    "sample_url": "https://x.com/thsottiaux/status/2131497046062571568",
-    "sample_ts": "2026-12-11T21:11:11Z"
    },
    {
     "term": "usage paid",
@@ -1240,7 +1228,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0042,
+    "share": 0.0037,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1252,7 +1240,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0042,
+    "share": 0.0037,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1264,7 +1252,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0042,
+    "share": 0.0037,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1276,7 +1264,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0042,
+    "share": 0.0037,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1288,7 +1276,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 1,
-    "share": 0.0042,
+    "share": 0.0037,
     "sample": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reas",
     "sample_url": "https://x.com/thsottiaux/status/2131494304573215049",
     "sample_ts": "2026-12-11T21:00:18Z"
@@ -1300,79 +1288,91 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 1,
-    "share": 0.0042,
+    "share": 0.0037,
     "sample": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools",
     "sample_url": "https://x.com/thsottiaux/status/2131575519003165157",
     "sample_ts": "2026-12-12T02:23:01Z"
+   },
+   {
+    "term": "plans",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 1,
+    "lift": 2.27,
+    "docs": 4,
+    "share": 0.0074,
+    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
+    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
+    "sample_ts": "2026-12-11T19:13:38Z"
+   },
+   {
+    "term": "everything",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 1,
+    "lift": 2.27,
+    "docs": 2,
+    "share": 0.0074,
+    "sample": "@Tuteth_ Model did pretty much everything for this release",
+    "sample_url": "https://x.com/thsottiaux/status/2131497046062571568",
+    "sample_ts": "2026-12-11T21:11:11Z"
+   },
+   {
+    "term": "gpt",
+    "kind": "word",
+    "count_7d": 15,
+    "count_28d_before": 7,
+    "lift": 2.13,
+    "docs": 14,
+    "share": 0.0278,
+    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
+    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
+    "sample_ts": "2026-12-11T19:13:38Z"
    },
    {
     "term": "fast",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.02,
+    "lift": 1.91,
     "docs": 2,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
     "sample_url": "https://x.com/thsottiaux/status/2131814510151516209",
     "sample_ts": "2026-12-12T18:12:41Z"
    },
    {
-    "term": "gpt",
-    "kind": "word",
-    "count_7d": 13,
-    "count_28d_before": 8,
-    "lift": 2.0,
-    "docs": 12,
-    "share": 0.0275,
-    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
-    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
-    "sample_ts": "2026-12-11T19:13:38Z"
-   },
-   {
-    "term": "plans",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 2,
-    "lift": 1.88,
-    "docs": 4,
-    "share": 0.0085,
-    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
-    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
-    "sample_ts": "2026-12-11T19:13:38Z"
-   },
-   {
-    "term": "model",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 4,
-    "lift": 1.21,
-    "docs": 4,
-    "share": 0.0085,
-    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
-    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
-    "sample_ts": "2026-12-11T19:13:38Z"
-   },
-   {
     "term": "access",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 1.15,
+    "count_28d_before": 2,
+    "lift": 1.36,
     "docs": 3,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, wh",
     "sample_url": "https://x.com/thsottiaux/status/2131473806346813510",
     "sample_ts": "2026-12-11T19:38:50Z"
    },
    {
+    "term": "model",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 3,
+    "lift": 1.32,
+    "docs": 4,
+    "share": 0.0074,
+    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
+    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
+    "sample_ts": "2026-12-11T19:13:38Z"
+   },
+   {
     "term": "fun",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 0.85,
+    "count_28d_before": 3,
+    "lift": 0.96,
     "docs": 2,
-    "share": 0.0064,
+    "share": 0.0056,
     "sample": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone int",
     "sample_url": "https://x.com/thsottiaux/status/2131491903376175315",
     "sample_ts": "2026-12-11T20:50:45Z"
@@ -1381,10 +1381,10 @@
     "term": "usage",
     "kind": "word",
     "count_7d": 4,
-    "count_28d_before": 7,
-    "lift": 0.57,
+    "count_28d_before": 6,
+    "lift": 0.54,
     "docs": 4,
-    "share": 0.0085,
+    "share": 0.0074,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1393,12 +1393,12 @@
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 3,
+  "count_24h": 2,
   "count_72h": 6,
   "count_7d": 6,
   "since_last_reset": 3,
   "baseline_per_day": 0.64,
-  "level": "high",
+  "level": "elevated",
   "items": [
    {
     "id": "2131850404975788448",
@@ -1413,7 +1413,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 5.7
+    "age_hours": 9.4
    },
    {
     "id": "2131631435949961222",
@@ -1428,7 +1428,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 20.2
+    "age_hours": 23.9
    },
    {
     "id": "2131602423676641488",
@@ -1444,7 +1444,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 22.1
+    "age_hours": 25.8
    },
    {
     "id": "2131498097675243777",
@@ -1459,7 +1459,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 29.0
+    "age_hours": 32.7
    },
    {
     "id": "2131473806346813510",
@@ -1474,7 +1474,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 30.6
+    "age_hours": 34.3
    },
    {
     "id": "2131467464085262744",
@@ -1489,7 +1489,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 31.0
+    "age_hours": 34.7
    },
    {
     "id": "2128395632465576043",
@@ -1504,7 +1504,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 234.5
+    "age_hours": 238.2
    },
    {
     "id": "2128238343527989714",
@@ -1519,7 +1519,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 244.9
+    "age_hours": 248.6
    },
    {
     "id": "2128186557094097294",
@@ -1534,7 +1534,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 248.3
+    "age_hours": 252.0
    }
   ]
  },
@@ -1546,18 +1546,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-13T02:15:06+00:00",
+    "at": "2026-12-13T05:57:46+00:00",
     "ok": true,
-    "fetched": 1,
+    "fetched": 54,
     "cached": 0,
-    "empty": 1,
+    "empty": 7,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-13T02:15:06+00:00"
+    "last_ok": "2026-12-13T05:57:46+00:00"
    },
    "feed": {
-    "at": "2026-12-13T02:15:06+00:00",
+    "at": "2026-12-13T05:57:46+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1565,18 +1565,18 @@
     "error": null,
     "total": 72,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-13T02:15:06+00:00"
+    "last_ok": "2026-12-13T05:57:46+00:00"
    },
    "pipeline": {
-    "at": "2026-12-13T02:15:04+00:00",
+    "at": "2026-12-13T05:56:46+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-13T02:15:04+00:00"
+    "last_ok": "2026-12-13T05:56:46+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-13T02:15:07+00:00",
+   "checked_at": "2026-12-13T05:57:46+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1628,14 +1628,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-06T20:27:43+00:00",
-    "mode": "full",
-    "seconds": 58.9,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-07T02:31:36+00:00",
     "mode": "full",
@@ -1752,6 +1744,14 @@
     "at": "2026-12-13T02:15:04+00:00",
     "mode": "fast",
     "seconds": 2.3,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-13T05:56:46+00:00",
+    "mode": "full",
+    "seconds": 59.8,
     "ok": true,
     "failed": [],
     "warnings": []
