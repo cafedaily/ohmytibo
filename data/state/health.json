@@ -1,17 +1,17 @@
 {
  "corpus": {
-  "at": "2026-12-15T12:00:12+00:00",
+  "at": "2026-12-15T21:58:05+00:00",
   "ok": true,
-  "fetched": 53,
+  "fetched": 2,
   "cached": 0,
-  "empty": 8,
+  "empty": 0,
   "failed": 0,
   "failed_days": [],
   "consecutive_failures": 0,
-  "last_ok": "2026-12-15T12:00:12+00:00"
+  "last_ok": "2026-12-15T21:58:05+00:00"
  },
  "feed": {
-  "at": "2026-12-15T12:00:13+00:00",
+  "at": "2026-12-15T21:58:05+00:00",
   "ok": true,
   "source": "network",
   "entries": 50,
@@ -19,13 +19,13 @@
   "error": null,
   "total": 72,
   "consecutive_failures": 0,
-  "last_ok": "2026-12-15T12:00:13+00:00"
+  "last_ok": "2026-12-15T21:58:05+00:00"
  },
  "pipeline": {
-  "at": "2026-12-15T11:59:21+00:00",
+  "at": "2026-12-15T21:58:03+00:00",
   "ok": true,
   "failed": [],
   "consecutive_failures": 0,
-  "last_ok": "2026-12-15T11:59:21+00:00"
+  "last_ok": "2026-12-15T21:58:03+00:00"
  }
 }
