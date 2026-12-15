@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-15T02:24:51.514671+00:00",
- "generated_local": "2026-12-15 10:24",
+ "generated_at": "2026-12-15T12:00:13.118133+00:00",
+ "generated_local": "2026-12-15 20:00",
  "forecast": {
-  "p_24h": 0.2915,
-  "p_48h": 0.4428,
-  "p_72h": 0.5254,
-  "p_7d": 0.8346,
+  "p_24h": 0.2428,
+  "p_48h": 0.3737,
+  "p_72h": 0.4606,
+  "p_7d": 0.8277,
   "last_reset": "2026-12-12T04:00:02+00:00",
   "last_reset_local": "2026-12-12 12:00",
-  "modal_reset_at": "2026-12-15T04:24:51.514671+00:00",
-  "modal_reset_local": "2026-12-15 12:24",
-  "hours_since_last_reset": 70.41,
+  "modal_reset_at": "2026-12-16T04:00:13.118133+00:00",
+  "modal_reset_local": "2026-12-16 12:00",
+  "hours_since_last_reset": 80.0,
   "reset_count": 41,
   "mean_gap_days": 4.43,
   "median_gap_days": 2.33,
   "recent_mean_gap_days": 8.24,
   "backtest": {
    "days": 44,
-   "brier": 0.0837,
+   "brier": 0.0823,
    "brier_baseline": 0.0635,
-   "logloss": 0.3279,
+   "logloss": 0.3244,
    "logloss_baseline": 0.2489,
-   "skill": -0.317,
+   "skill": -0.303,
    "base_rate": 0.0682
   },
   "weekly": [
    {
     "date": "2026-12-15",
-    "p": 0.2715
+    "p": 0.103
    },
    {
     "date": "2026-12-16",
-    "p": 0.1607
+    "p": 0.1941
    },
    {
     "date": "2026-12-17",
-    "p": 0.0872
+    "p": 0.1075
    },
    {
     "date": "2026-12-18",
-    "p": 0.0656
+    "p": 0.0813
    },
    {
     "date": "2026-12-19",
-    "p": 0.0889
+    "p": 0.1102
    },
    {
     "date": "2026-12-20",
-    "p": 0.0893
+    "p": 0.1107
    },
    {
     "date": "2026-12-21",
-    "p": 0.0668
+    "p": 0.0828
    },
    {
     "date": "2026-12-22",
-    "p": 0.0434
+    "p": 0.0538
    },
    {
     "date": "2026-12-23",
-    "p": 0.0232
+    "p": 0.0287
    },
    {
     "date": "2026-12-24",
-    "p": 0.0125
+    "p": 0.0155
    },
    {
     "date": "2026-12-25",
-    "p": 0.0009
+    "p": 0.0127
    }
   ],
   "pending_promise": null
@@ -1031,8 +1031,8 @@
    "date": "2026-12-13",
    "posts": 24,
    "replies": 17,
-   "likes": 108704,
-   "engagement_replies": 20698,
+   "likes": 109502,
+   "engagement_replies": 20835,
    "reset": 0,
    "banked": 0
   },
@@ -1040,8 +1040,8 @@
    "date": "2026-12-14",
    "posts": 18,
    "replies": 15,
-   "likes": 91144,
-   "engagement_replies": 15203,
+   "likes": 93390,
+   "engagement_replies": 15488,
    "reset": 0,
    "banked": 0
   },
@@ -1049,8 +1049,8 @@
    "date": "2026-12-15",
    "posts": 20,
    "replies": 15,
-   "likes": 32973,
-   "engagement_replies": 6331,
+   "likes": 44076,
+   "engagement_replies": 7770,
    "reset": 0,
    "banked": 0
   }
@@ -1064,7 +1064,7 @@
     "count_28d_before": 6,
     "lift": 2.16,
     "docs": 18,
-    "share": 0.024,
+    "share": 0.0241,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1076,7 +1076,7 @@
     "count_28d_before": 7,
     "lift": 1.74,
     "docs": 17,
-    "share": 0.0205,
+    "share": 0.0207,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1100,7 +1100,7 @@
     "count_28d_before": 6,
     "lift": 0.43,
     "docs": 6,
-    "share": 0.0068,
+    "share": 0.0069,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1146,7 +1146,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.89,
+    "lift": 1.88,
     "docs": 2,
     "share": 0.0046,
     "sample": "@Tuteth_ Model did pretty much everything for this release",
@@ -1158,7 +1158,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.89,
+    "lift": 1.88,
     "docs": 3,
     "share": 0.0046,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1206,7 +1206,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 4,
-    "lift": 0.42,
+    "lift": 0.41,
     "docs": 4,
     "share": 0.0046,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1366,7 +1366,7 @@
     "count_28d_before": 3,
     "lift": 2.72,
     "docs": 16,
-    "share": 0.0194,
+    "share": 0.0195,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1498,7 +1498,7 @@
     "count_28d_before": 6,
     "lift": 2.16,
     "docs": 18,
-    "share": 0.024,
+    "share": 0.0241,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1508,7 +1508,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.89,
+    "lift": 1.88,
     "docs": 2,
     "share": 0.0046,
     "sample": "@Tuteth_ Model did pretty much everything for this release",
@@ -1520,7 +1520,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.89,
+    "lift": 1.88,
     "docs": 3,
     "share": 0.0046,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1534,7 +1534,7 @@
     "count_28d_before": 7,
     "lift": 1.74,
     "docs": 17,
-    "share": 0.0205,
+    "share": 0.0207,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
     "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
     "sample_ts": "2026-12-11T19:13:38Z"
@@ -1543,12 +1543,12 @@
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 1,
-  "count_72h": 6,
+  "count_24h": 0,
+  "count_72h": 4,
   "count_7d": 9,
   "since_last_reset": 6,
   "baseline_per_day": 0.54,
-  "level": "elevated",
+  "level": "quiet",
   "items": [
    {
     "id": "2132328102026199477",
@@ -1563,7 +1563,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 22.2
+    "age_hours": 31.8
    },
    {
     "id": "2132228712339001574",
@@ -1578,7 +1578,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 28.8
+    "age_hours": 38.4
    },
    {
     "id": "2132177882277662828",
@@ -1593,7 +1593,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 32.1
+    "age_hours": 41.7
    },
    {
     "id": "2131850404975788448",
@@ -1608,7 +1608,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 53.8
+    "age_hours": 63.4
    },
    {
     "id": "2131631435949961222",
@@ -1623,7 +1623,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 68.3
+    "age_hours": 77.9
    },
    {
     "id": "2131602423676641488",
@@ -1639,7 +1639,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 70.2
+    "age_hours": 79.8
    },
    {
     "id": "2131498097675243777",
@@ -1654,7 +1654,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 77.2
+    "age_hours": 86.7
    },
    {
     "id": "2131473806346813510",
@@ -1669,7 +1669,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 78.8
+    "age_hours": 88.4
    },
    {
     "id": "2131467464085262744",
@@ -1684,7 +1684,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 79.2
+    "age_hours": 88.8
    },
    {
     "id": "2128395632465576043",
@@ -1699,7 +1699,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 282.6
+    "age_hours": 292.2
    },
    {
     "id": "2128238343527989714",
@@ -1714,7 +1714,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 293.0
+    "age_hours": 302.6
    },
    {
     "id": "2128186557094097294",
@@ -1729,7 +1729,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 296.5
+    "age_hours": 306.1
    }
   ]
  },
@@ -1741,18 +1741,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-15T02:24:51+00:00",
+    "at": "2026-12-15T12:00:12+00:00",
     "ok": true,
-    "fetched": 1,
+    "fetched": 53,
     "cached": 0,
-    "empty": 1,
+    "empty": 8,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-15T02:24:51+00:00"
+    "last_ok": "2026-12-15T12:00:12+00:00"
    },
    "feed": {
-    "at": "2026-12-15T02:24:51+00:00",
+    "at": "2026-12-15T12:00:13+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1760,18 +1760,18 @@
     "error": null,
     "total": 72,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-15T02:24:51+00:00"
+    "last_ok": "2026-12-15T12:00:13+00:00"
    },
    "pipeline": {
-    "at": "2026-12-15T02:24:49+00:00",
+    "at": "2026-12-15T11:59:21+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-15T02:24:49+00:00"
+    "last_ok": "2026-12-15T11:59:21+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-15T02:24:51+00:00",
+   "checked_at": "2026-12-15T12:00:13+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1823,14 +1823,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-08T18:17:26+00:00",
-    "mode": "full",
-    "seconds": 59.5,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-09T05:40:35+00:00",
     "mode": "full",
@@ -1947,6 +1939,14 @@
     "at": "2026-12-15T02:24:49+00:00",
     "mode": "fast",
     "seconds": 2.2,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-15T11:59:21+00:00",
+    "mode": "full",
+    "seconds": 51.5,
     "ok": true,
     "failed": [],
     "warnings": []

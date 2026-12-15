@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T02:24:51.514671+00:00",
- "generated_at_local": "2026-12-15 10:24",
+ "generated_at": "2026-12-15T12:00:13.118133+00:00",
+ "generated_at_local": "2026-12-15 20:00",
  "timezone": "UTC+8",
  "posts": 1083,
  "replies": 782,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-14T22:01:37Z",
  "resets_tracked": 41,
- "p_24h": 0.2915,
- "p_48h": 0.4428,
- "modal_reset_at": "2026-12-15T04:24:51.514671+00:00",
+ "p_24h": 0.2428,
+ "p_48h": 0.3737,
+ "modal_reset_at": "2026-12-16T04:00:13.118133+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0837,
+  "brier": 0.0823,
   "brier_baseline": 0.0635,
-  "logloss": 0.3279,
+  "logloss": 0.3244,
   "logloss_baseline": 0.2489,
-  "skill": -0.317,
+  "skill": -0.303,
   "base_rate": 0.0682
  },
  "top_terms": [
@@ -28,7 +28,7 @@
    "count_28d_before": 6,
    "lift": 2.16,
    "docs": 18,
-   "share": 0.024,
+   "share": 0.0241,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -40,7 +40,7 @@
    "count_28d_before": 7,
    "lift": 1.74,
    "docs": 17,
-   "share": 0.0205,
+   "share": 0.0207,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -64,7 +64,7 @@
    "count_28d_before": 6,
    "lift": 0.43,
    "docs": 6,
-   "share": 0.0068,
+   "share": 0.0069,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -110,7 +110,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 1.89,
+   "lift": 1.88,
    "docs": 2,
    "share": 0.0046,
    "sample": "@Tuteth_ Model did pretty much everything for this release",
@@ -122,7 +122,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 1.89,
+   "lift": 1.88,
    "docs": 3,
    "share": 0.0046,
    "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -234,7 +234,7 @@
    "count_28d_before": 3,
    "lift": 2.72,
    "docs": 16,
-   "share": 0.0194,
+   "share": 0.0195,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -316,7 +316,7 @@
   {
    "topic": "Models",
    "posts": 25,
-   "share": 0.203,
+   "share": 0.219,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -337,14 +337,9 @@
   },
   {
    "topic": "Plans / pricing",
-   "posts": 17,
-   "share": 0.138,
+   "posts": 16,
+   "share": 0.14,
    "examples": [
-    {
-     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
-     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-     "ts": "2026-12-01T05:06:27Z"
-    },
     {
      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to gi",
      "url": "https://x.com/thsottiaux/status/2127987172976529572",
@@ -354,19 +349,19 @@
      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
      "url": "https://x.com/thsottiaux/status/2128180097371021400",
      "ts": "2026-12-02T17:30:49Z"
+    },
+    {
+     "text": "What else should we improvel? https://t.co/KntPA2mMe7",
+     "url": "https://x.com/thsottiaux/status/2131157105940038072",
+     "ts": "2026-12-10T22:40:23Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
-   "posts": 15,
-   "share": 0.122,
+   "posts": 14,
+   "share": 0.123,
    "examples": [
-    {
-     "text": "Global reset tomorrow around 4pm PST. We're so back",
-     "url": "https://x.com/thsottiaux/status/2127647342405054646",
-     "ts": "2026-12-01T06:13:50Z"
-    },
     {
      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to gi",
      "url": "https://x.com/thsottiaux/status/2127987172976529572",
@@ -376,35 +371,18 @@
      "text": "My dot just confirmed that the reset is done",
      "url": "https://x.com/thsottiaux/status/2128395632465576043",
      "ts": "2026-12-03T07:47:17Z"
-    }
-   ]
-  },
-  {
-   "topic": "Codex / dev tooling",
-   "posts": 13,
-   "share": 0.106,
-   "examples": [
-    {
-     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing l",
-     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-     "ts": "2026-12-01T05:06:27Z"
     },
     {
-     "text": "Should we rebrand Codex to Cursor",
-     "url": "https://x.com/thsottiaux/status/2127632122823549130",
-     "ts": "2026-12-01T05:13:22Z"
-    },
-    {
-     "text": "@N1njaCodex ?",
-     "url": "https://x.com/thsottiaux/status/2129471889466957865",
-     "ts": "2026-12-06T07:03:56Z"
+     "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
+     "url": "https://x.com/thsottiaux/status/2131467464085262744",
+     "ts": "2026-12-11T19:13:38Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 12,
-   "share": 0.098,
+   "share": 0.105,
    "examples": [
     {
      "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
@@ -424,9 +402,31 @@
    ]
   },
   {
+   "topic": "Codex / dev tooling",
+   "posts": 11,
+   "share": 0.096,
+   "examples": [
+    {
+     "text": "@N1njaCodex ?",
+     "url": "https://x.com/thsottiaux/status/2129471889466957865",
+     "ts": "2026-12-06T07:03:56Z"
+    },
+    {
+     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
+     "url": "https://x.com/thsottiaux/status/2131473806346813510",
+     "ts": "2026-12-11T19:38:50Z"
+    },
+    {
+     "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+     "url": "https://x.com/thsottiaux/status/2131602423676641488",
+     "ts": "2026-12-12T04:09:55Z"
+    }
+   ]
+  },
+  {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.024,
+   "share": 0.026,
    "examples": [
     {
      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
@@ -448,7 +448,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.016,
+   "share": 0.018,
    "examples": [
     {
      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
@@ -1423,8 +1423,8 @@
    "date": "2026-12-13",
    "posts": 24,
    "replies": 17,
-   "likes": 108704,
-   "engagement_replies": 20698,
+   "likes": 109502,
+   "engagement_replies": 20835,
    "reset": 0,
    "banked": 0
   },
@@ -1432,8 +1432,8 @@
    "date": "2026-12-14",
    "posts": 18,
    "replies": 15,
-   "likes": 91144,
-   "engagement_replies": 15203,
+   "likes": 93390,
+   "engagement_replies": 15488,
    "reset": 0,
    "banked": 0
   },
@@ -1441,8 +1441,8 @@
    "date": "2026-12-15",
    "posts": 20,
    "replies": 15,
-   "likes": 32973,
-   "engagement_replies": 6331,
+   "likes": 44076,
+   "engagement_replies": 7770,
    "reset": 0,
    "banked": 0
   }
