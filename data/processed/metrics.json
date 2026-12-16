@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T05:56:08.914697+00:00",
- "generated_at_local": "2026-12-16 13:56",
+ "generated_at": "2026-12-16T17:12:01.407253+00:00",
+ "generated_at_local": "2026-12-17 01:12",
  "timezone": "UTC+8",
  "posts": 1087,
  "replies": 785,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-16T03:02:12Z",
  "resets_tracked": 41,
- "p_24h": 0.1853,
- "p_48h": 0.2981,
- "modal_reset_at": "2026-12-16T06:56:08.914697+00:00",
+ "p_24h": 0.165,
+ "p_48h": 0.2794,
+ "modal_reset_at": "2026-12-17T04:12:01.407253+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0811,
+  "brier": 0.0825,
   "brier_baseline": 0.0635,
-  "logloss": 0.3204,
+  "logloss": 0.3248,
   "logloss_baseline": 0.2489,
-  "skill": -0.287,
+  "skill": -0.305,
   "base_rate": 0.0682
  },
  "top_terms": [
@@ -26,7 +26,7 @@
    "kind": "word",
    "count_7d": 22,
    "count_28d_before": 6,
-   "lift": 2.16,
+   "lift": 2.14,
    "docs": 19,
    "share": 0.0248,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -38,7 +38,7 @@
    "kind": "word",
    "count_7d": 19,
    "count_28d_before": 7,
-   "lift": 1.76,
+   "lift": 1.73,
    "docs": 18,
    "share": 0.0214,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -50,7 +50,7 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 2.58,
+   "lift": 2.57,
    "docs": 6,
    "share": 0.0079,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -62,7 +62,7 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 3,
-   "lift": 1.24,
+   "lift": 1.22,
    "docs": 6,
    "share": 0.0068,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -74,7 +74,7 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 6,
-   "lift": 0.37,
+   "lift": 0.35,
    "docs": 6,
    "share": 0.0068,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -110,7 +110,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 1.84,
+   "lift": 1.83,
    "docs": 2,
    "share": 0.0045,
    "sample": "@Tuteth_ Model did pretty much everything for this release",
@@ -122,7 +122,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 1.84,
+   "lift": 1.83,
    "docs": 3,
    "share": 0.0045,
    "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -134,7 +134,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 1.17,
+   "lift": 1.15,
    "docs": 4,
    "share": 0.0045,
    "sample": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, wh",
@@ -146,7 +146,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.71,
+   "lift": 0.69,
    "docs": 3,
    "share": 0.0045,
    "sample": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone int",
@@ -158,7 +158,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.71,
+   "lift": 0.69,
    "docs": 4,
    "share": 0.0045,
    "sample": "@zoedotai Talking about 5h limit on Plus 20 plan?",
@@ -256,7 +256,7 @@
    "kind": "phrase",
    "count_7d": 18,
    "count_28d_before": 3,
-   "lift": 2.75,
+   "lift": 2.73,
    "docs": 17,
    "share": 0.0203,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -268,7 +268,7 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 2.58,
+   "lift": 2.57,
    "docs": 6,
    "share": 0.0079,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -316,7 +316,7 @@
   {
    "topic": "Models",
    "posts": 27,
-   "share": 0.237,
+   "share": 0.239,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -338,7 +338,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 15,
-   "share": 0.132,
+   "share": 0.133,
    "examples": [
     {
      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
@@ -360,7 +360,7 @@
   {
    "topic": "Reset / quota",
    "posts": 13,
-   "share": 0.114,
+   "share": 0.115,
    "examples": [
     {
      "text": "My dot just confirmed that the reset is done",
@@ -382,7 +382,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 11,
-   "share": 0.096,
+   "share": 0.097,
    "examples": [
     {
      "text": "@N1njaCodex ?",
@@ -404,7 +404,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 11,
-   "share": 0.096,
+   "share": 0.097,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -426,7 +426,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.026,
+   "share": 0.027,
    "examples": [
     {
      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
@@ -1441,8 +1441,8 @@
    "date": "2026-12-15",
    "posts": 21,
    "replies": 16,
-   "likes": 52599,
-   "engagement_replies": 8986,
+   "likes": 53957,
+   "engagement_replies": 9405,
    "reset": 0,
    "banked": 0
   },
@@ -1450,8 +1450,8 @@
    "date": "2026-12-16",
    "posts": 3,
    "replies": 2,
-   "likes": 8612,
-   "engagement_replies": 1806,
+   "likes": 11421,
+   "engagement_replies": 2576,
    "reset": 0,
    "banked": 0
   }

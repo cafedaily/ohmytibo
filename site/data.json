@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-16T05:56:08.914697+00:00",
- "generated_local": "2026-12-16 13:56",
+ "generated_at": "2026-12-16T17:12:01.407253+00:00",
+ "generated_local": "2026-12-17 01:12",
  "forecast": {
-  "p_24h": 0.1853,
-  "p_48h": 0.2981,
-  "p_72h": 0.4059,
-  "p_7d": 0.8208,
+  "p_24h": 0.165,
+  "p_48h": 0.2794,
+  "p_72h": 0.4153,
+  "p_7d": 0.8187,
   "last_reset": "2026-12-12T04:00:02+00:00",
   "last_reset_local": "2026-12-12 12:00",
-  "modal_reset_at": "2026-12-16T06:56:08.914697+00:00",
-  "modal_reset_local": "2026-12-16 14:56",
-  "hours_since_last_reset": 97.94,
+  "modal_reset_at": "2026-12-17T04:12:01.407253+00:00",
+  "modal_reset_local": "2026-12-17 12:12",
+  "hours_since_last_reset": 109.2,
   "reset_count": 41,
   "mean_gap_days": 4.43,
   "median_gap_days": 2.33,
   "recent_mean_gap_days": 8.24,
   "backtest": {
    "days": 44,
-   "brier": 0.0811,
+   "brier": 0.0825,
    "brier_baseline": 0.0635,
-   "logloss": 0.3204,
+   "logloss": 0.3248,
    "logloss_baseline": 0.2489,
-   "skill": -0.287,
+   "skill": -0.305,
    "base_rate": 0.0682
   },
   "weekly": [
    {
     "date": "2026-12-16",
-    "p": 0.1305
+    "p": 0.0587
    },
    {
     "date": "2026-12-17",
-    "p": 0.1297
+    "p": 0.1404
    },
    {
     "date": "2026-12-18",
-    "p": 0.1006
+    "p": 0.1089
    },
    {
     "date": "2026-12-19",
-    "p": 0.137
+    "p": 0.1483
    },
    {
     "date": "2026-12-20",
-    "p": 0.1376
+    "p": 0.149
    },
    {
     "date": "2026-12-21",
-    "p": 0.1029
+    "p": 0.1114
    },
    {
     "date": "2026-12-22",
-    "p": 0.0669
+    "p": 0.0724
    },
    {
     "date": "2026-12-23",
-    "p": 0.0357
+    "p": 0.0387
    },
    {
     "date": "2026-12-24",
-    "p": 0.0193
+    "p": 0.0209
    },
    {
     "date": "2026-12-25",
-    "p": 0.0236
+    "p": 0.0256
    },
    {
     "date": "2026-12-26",
-    "p": 0.0102
+    "p": 0.0234
    }
   ],
   "pending_promise": null
@@ -1049,8 +1049,8 @@
    "date": "2026-12-15",
    "posts": 21,
    "replies": 16,
-   "likes": 52599,
-   "engagement_replies": 8986,
+   "likes": 53957,
+   "engagement_replies": 9405,
    "reset": 0,
    "banked": 0
   },
@@ -1058,8 +1058,8 @@
    "date": "2026-12-16",
    "posts": 3,
    "replies": 2,
-   "likes": 8612,
-   "engagement_replies": 1806,
+   "likes": 11421,
+   "engagement_replies": 2576,
    "reset": 0,
    "banked": 0
   }
@@ -1071,7 +1071,7 @@
     "kind": "word",
     "count_7d": 22,
     "count_28d_before": 6,
-    "lift": 2.16,
+    "lift": 2.14,
     "docs": 19,
     "share": 0.0248,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1083,7 +1083,7 @@
     "kind": "word",
     "count_7d": 19,
     "count_28d_before": 7,
-    "lift": 1.76,
+    "lift": 1.73,
     "docs": 18,
     "share": 0.0214,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1095,7 +1095,7 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 1,
-    "lift": 2.58,
+    "lift": 2.57,
     "docs": 6,
     "share": 0.0079,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1107,7 +1107,7 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 3,
-    "lift": 1.24,
+    "lift": 1.22,
     "docs": 6,
     "share": 0.0068,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1119,7 +1119,7 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 6,
-    "lift": 0.37,
+    "lift": 0.35,
     "docs": 6,
     "share": 0.0068,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1155,7 +1155,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.84,
+    "lift": 1.83,
     "docs": 2,
     "share": 0.0045,
     "sample": "@Tuteth_ Model did pretty much everything for this release",
@@ -1167,7 +1167,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.84,
+    "lift": 1.83,
     "docs": 3,
     "share": 0.0045,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1179,7 +1179,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 2,
-    "lift": 1.17,
+    "lift": 1.15,
     "docs": 4,
     "share": 0.0045,
     "sample": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, wh",
@@ -1191,7 +1191,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 0.71,
+    "lift": 0.69,
     "docs": 3,
     "share": 0.0045,
     "sample": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone int",
@@ -1203,7 +1203,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 0.71,
+    "lift": 0.69,
     "docs": 4,
     "share": 0.0045,
     "sample": "@zoedotai Talking about 5h limit on Plus 20 plan?",
@@ -1215,7 +1215,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 4,
-    "lift": 0.36,
+    "lift": 0.34,
     "docs": 4,
     "share": 0.0045,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1227,7 +1227,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 5,
-    "lift": 0.08,
+    "lift": 0.06,
     "docs": 4,
     "share": 0.0045,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
@@ -1239,7 +1239,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 7,
-    "lift": -0.36,
+    "lift": -0.38,
     "docs": 4,
     "share": 0.0045,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1251,7 +1251,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 7,
-    "lift": -0.36,
+    "lift": -0.38,
     "docs": 4,
     "share": 0.0045,
     "sample": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
@@ -1397,7 +1397,7 @@
     "kind": "phrase",
     "count_7d": 18,
     "count_28d_before": 3,
-    "lift": 2.75,
+    "lift": 2.73,
     "docs": 17,
     "share": 0.0203,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1409,7 +1409,7 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 1,
-    "lift": 2.58,
+    "lift": 2.57,
     "docs": 6,
     "share": 0.0079,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1517,7 +1517,7 @@
     "kind": "word",
     "count_7d": 22,
     "count_28d_before": 6,
-    "lift": 2.16,
+    "lift": 2.14,
     "docs": 19,
     "share": 0.0248,
     "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -1529,7 +1529,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.84,
+    "lift": 1.83,
     "docs": 2,
     "share": 0.0045,
     "sample": "@Tuteth_ Model did pretty much everything for this release",
@@ -1541,7 +1541,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.84,
+    "lift": 1.83,
     "docs": 3,
     "share": 0.0045,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1556,7 +1556,7 @@
   "count_72h": 3,
   "count_7d": 9,
   "since_last_reset": 6,
-  "baseline_per_day": 0.54,
+  "baseline_per_day": 0.5,
   "level": "quiet",
   "items": [
    {
@@ -1572,7 +1572,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 49.7
+    "age_hours": 61.0
    },
    {
     "id": "2132228712339001574",
@@ -1587,7 +1587,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 56.3
+    "age_hours": 67.6
    },
    {
     "id": "2132177882277662828",
@@ -1602,7 +1602,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 59.7
+    "age_hours": 70.9
    },
    {
     "id": "2131850404975788448",
@@ -1617,7 +1617,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 81.3
+    "age_hours": 92.6
    },
    {
     "id": "2131631435949961222",
@@ -1632,7 +1632,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 95.8
+    "age_hours": 107.1
    },
    {
     "id": "2131602423676641488",
@@ -1648,7 +1648,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 97.8
+    "age_hours": 109.0
    },
    {
     "id": "2131498097675243777",
@@ -1663,7 +1663,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 104.7
+    "age_hours": 115.9
    },
    {
     "id": "2131473806346813510",
@@ -1678,7 +1678,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 106.3
+    "age_hours": 117.6
    },
    {
     "id": "2131467464085262744",
@@ -1693,7 +1693,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 106.7
+    "age_hours": 118.0
    },
    {
     "id": "2128395632465576043",
@@ -1708,7 +1708,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 310.1
+    "age_hours": 321.4
    },
    {
     "id": "2128238343527989714",
@@ -1723,7 +1723,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 320.6
+    "age_hours": 331.8
    },
    {
     "id": "2128186557094097294",
@@ -1738,7 +1738,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 324.0
+    "age_hours": 335.3
    }
   ]
  },
@@ -1750,7 +1750,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-16T05:56:08+00:00",
+    "at": "2026-12-16T17:12:00+00:00",
     "ok": true,
     "fetched": 54,
     "cached": 0,
@@ -1758,10 +1758,10 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-16T05:56:08+00:00"
+    "last_ok": "2026-12-16T17:12:00+00:00"
    },
    "feed": {
-    "at": "2026-12-16T05:56:08+00:00",
+    "at": "2026-12-16T17:12:01+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1769,18 +1769,18 @@
     "error": null,
     "total": 72,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-16T05:56:08+00:00"
+    "last_ok": "2026-12-16T17:12:01+00:00"
    },
    "pipeline": {
-    "at": "2026-12-16T05:55:16+00:00",
+    "at": "2026-12-16T17:11:05+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-16T05:55:16+00:00"
+    "last_ok": "2026-12-16T17:11:05+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-16T05:56:09+00:00",
+   "checked_at": "2026-12-16T17:12:01+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1832,14 +1832,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-10T09:32:00+00:00",
-    "mode": "full",
-    "seconds": 62.5,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-11T03:47:07+00:00",
     "mode": "fast",
@@ -1956,6 +1948,14 @@
     "at": "2026-12-16T05:55:16+00:00",
     "mode": "full",
     "seconds": 52.8,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-16T17:11:05+00:00",
+    "mode": "full",
+    "seconds": 56.1,
     "ok": true,
     "failed": [],
     "warnings": []
