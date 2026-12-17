@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T17:12:01.407253+00:00",
- "generated_at_local": "2026-12-17 01:12",
+ "generated_at": "2026-12-17T00:02:39.337376+00:00",
+ "generated_at_local": "2026-12-17 08:02",
  "timezone": "UTC+8",
- "posts": 1087,
- "replies": 785,
+ "posts": 1088,
+ "replies": 786,
  "days_covered": 110,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-16T03:02:12Z",
+ "last_post": "2026-12-16T23:36:02Z",
  "resets_tracked": 41,
- "p_24h": 0.165,
- "p_48h": 0.2794,
- "modal_reset_at": "2026-12-17T04:12:01.407253+00:00",
+ "p_24h": 0.1492,
+ "p_48h": 0.2649,
+ "modal_reset_at": "2026-12-20T04:02:39.337376+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.0825,
@@ -28,7 +28,7 @@
    "count_28d_before": 6,
    "lift": 2.14,
    "docs": 19,
-   "share": 0.0248,
+   "share": 0.0247,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -50,7 +50,7 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 2.57,
+   "lift": 2.56,
    "docs": 6,
    "share": 0.0079,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -62,9 +62,9 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 3,
-   "lift": 1.22,
+   "lift": 1.21,
    "docs": 6,
-   "share": 0.0068,
+   "share": 0.0067,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -76,7 +76,7 @@
    "count_28d_before": 6,
    "lift": 0.35,
    "docs": 6,
-   "share": 0.0068,
+   "share": 0.0067,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -134,7 +134,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 1.15,
+   "lift": 1.14,
    "docs": 4,
    "share": 0.0045,
    "sample": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, wh",
@@ -146,7 +146,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.69,
+   "lift": 0.68,
    "docs": 3,
    "share": 0.0045,
    "sample": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone int",
@@ -158,7 +158,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.69,
+   "lift": 0.68,
    "docs": 4,
    "share": 0.0045,
    "sample": "@zoedotai Talking about 5h limit on Plus 20 plan?",
@@ -256,9 +256,9 @@
    "kind": "phrase",
    "count_7d": 18,
    "count_28d_before": 3,
-   "lift": 2.73,
+   "lift": 2.72,
    "docs": 17,
-   "share": 0.0203,
+   "share": 0.0202,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -268,7 +268,7 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 2.57,
+   "lift": 2.56,
    "docs": 6,
    "share": 0.0079,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -282,7 +282,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0023,
+   "share": 0.0022,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -294,7 +294,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0023,
+   "share": 0.0022,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -306,7 +306,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0023,
+   "share": 0.0022,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
    "sample_url": "https://x.com/thsottiaux/status/2131467464085262744",
    "sample_ts": "2026-12-11T19:13:38Z"
@@ -316,7 +316,7 @@
   {
    "topic": "Models",
    "posts": 27,
-   "share": 0.239,
+   "share": 0.245,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -337,14 +337,9 @@
   },
   {
    "topic": "Plans / pricing",
-   "posts": 15,
-   "share": 0.133,
+   "posts": 14,
+   "share": 0.127,
    "examples": [
-    {
-     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
-     "url": "https://x.com/thsottiaux/status/2128180097371021400",
-     "ts": "2026-12-02T17:30:49Z"
-    },
     {
      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
      "url": "https://x.com/thsottiaux/status/2131157105940038072",
@@ -354,13 +349,18 @@
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
      "url": "https://x.com/thsottiaux/status/2131467464085262744",
      "ts": "2026-12-11T19:13:38Z"
+    },
+    {
+     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
+     "url": "https://x.com/thsottiaux/status/2131473806346813510",
+     "ts": "2026-12-11T19:38:50Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
    "posts": 13,
-   "share": 0.115,
+   "share": 0.118,
    "examples": [
     {
      "text": "My dot just confirmed that the reset is done",
@@ -382,7 +382,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 11,
-   "share": 0.097,
+   "share": 0.1,
    "examples": [
     {
      "text": "@N1njaCodex ?",
@@ -404,7 +404,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 11,
-   "share": 0.097,
+   "share": 0.1,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -425,14 +425,9 @@
   },
   {
    "topic": "Growth / milestones",
-   "posts": 3,
-   "share": 0.027,
+   "posts": 2,
+   "share": 0.018,
    "examples": [
-    {
-     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). http",
-     "url": "https://x.com/thsottiaux/status/2128180097371021400",
-     "ts": "2026-12-02T17:30:49Z"
-    },
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
@@ -1441,8 +1436,8 @@
    "date": "2026-12-15",
    "posts": 21,
    "replies": 16,
-   "likes": 53957,
-   "engagement_replies": 9405,
+   "likes": 54180,
+   "engagement_replies": 9535,
    "reset": 0,
    "banked": 0
   },
@@ -1450,8 +1445,17 @@
    "date": "2026-12-16",
    "posts": 3,
    "replies": 2,
-   "likes": 11421,
-   "engagement_replies": 2576,
+   "likes": 12223,
+   "engagement_replies": 2832,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-17",
+   "posts": 1,
+   "replies": 1,
+   "likes": 0,
+   "engagement_replies": 0,
    "reset": 0,
    "banked": 0
   }
