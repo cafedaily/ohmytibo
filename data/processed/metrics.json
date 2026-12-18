@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T00:32:16.692165+00:00",
- "generated_at_local": "2026-12-18 08:32",
+ "generated_at": "2026-12-18T01:49:05.426794+00:00",
+ "generated_at_local": "2026-12-18 09:49",
  "timezone": "UTC+8",
- "posts": 1095,
+ "posts": 1096,
  "replies": 792,
- "days_covered": 111,
+ "days_covered": 112,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-17T19:14:36Z",
+ "last_post": "2026-12-18T01:27:19Z",
  "resets_tracked": 41,
  "p_24h": 0.1323,
- "p_48h": 0.3179,
- "modal_reset_at": "2026-12-20T04:32:16.692165+00:00",
+ "p_48h": 0.3214,
+ "modal_reset_at": "2026-12-19T04:49:05.426794+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.0831,
@@ -26,7 +26,7 @@
    "kind": "word",
    "count_7d": 22,
    "count_28d_before": 6,
-   "lift": 2.07,
+   "lift": 2.06,
    "docs": 19,
    "share": 0.0241,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -38,7 +38,7 @@
    "kind": "word",
    "count_7d": 19,
    "count_28d_before": 7,
-   "lift": 1.66,
+   "lift": 1.65,
    "docs": 18,
    "share": 0.0208,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -62,7 +62,7 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 3,
-   "lift": 1.15,
+   "lift": 1.14,
    "docs": 6,
    "share": 0.0066,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -158,7 +158,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.62,
+   "lift": 0.61,
    "docs": 3,
    "share": 0.0044,
    "sample": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone int",
@@ -256,7 +256,7 @@
    "kind": "phrase",
    "count_7d": 18,
    "count_28d_before": 3,
-   "lift": 2.66,
+   "lift": 2.65,
    "docs": 17,
    "share": 0.0197,
    "sample": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also ",
@@ -316,7 +316,7 @@
   {
    "topic": "Models",
    "posts": 27,
-   "share": 0.237,
+   "share": 0.235,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -338,7 +338,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 15,
-   "share": 0.132,
+   "share": 0.13,
    "examples": [
     {
      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
@@ -360,7 +360,7 @@
   {
    "topic": "Reset / quota",
    "posts": 12,
-   "share": 0.105,
+   "share": 0.104,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -382,7 +382,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 12,
-   "share": 0.105,
+   "share": 0.104,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -426,7 +426,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 2,
-   "share": 0.018,
+   "share": 0.017,
    "examples": [
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
@@ -443,7 +443,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.018,
+   "share": 0.017,
    "examples": [
     {
      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
@@ -1454,17 +1454,17 @@
    "date": "2026-12-17",
    "posts": 7,
    "replies": 7,
-   "likes": 7487,
-   "engagement_replies": 1711,
+   "likes": 7599,
+   "engagement_replies": 1720,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2026-12-18",
-   "posts": 1,
+   "posts": 2,
    "replies": 0,
-   "likes": 1614,
-   "engagement_replies": 549,
+   "likes": 2880,
+   "engagement_replies": 1416,
    "reset": 0,
    "banked": 0
   }
