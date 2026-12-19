@@ -403,7 +403,7 @@
    "body": "北京时间 12-19 13:41 · OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr · 24h 概率 31%",
    "url": "https://x.com/thsottiaux/status/2134162240869916889",
    "created_at": "2026-12-19T06:57:55+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -415,7 +415,7 @@
    "body": "北京时间 12-19 13:41 · OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "url": "https://x.com/thsottiaux/status/2134162240869916889",
    "created_at": "2026-12-19T06:57:55+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -501,10 +501,10 @@
   "signal:2134162240869916889"
  ],
  "summary": {
-  "checked_at": "2026-12-19T17:00:49+00:00",
+  "checked_at": "2026-12-19T20:28:48+00:00",
   "channels": [],
   "configured": false,
-  "pending": 2,
+  "pending": 0,
   "undelivered_7d": 3,
   "last_sent": null,
   "recent": [
@@ -512,14 +512,14 @@
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
     "created_at": "2026-12-19T06:57:55+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-19T06:57:55+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
