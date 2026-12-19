@@ -1,76 +1,80 @@
 {
- "generated_at": "2026-12-19T05:06:31.615669+00:00",
- "generated_local": "2026-12-19 13:06",
+ "generated_at": "2026-12-19T06:57:55.921179+00:00",
+ "generated_local": "2026-12-19 14:57",
  "forecast": {
-  "p_24h": 0.2245,
-  "p_48h": 0.438,
-  "p_72h": 0.5933,
-  "p_7d": 0.8162,
+  "p_24h": 0.3071,
+  "p_48h": 0.565,
+  "p_72h": 0.7265,
+  "p_7d": 0.9109,
   "last_reset": "2026-12-12T04:00:02+00:00",
   "last_reset_local": "2026-12-12 12:00",
-  "modal_reset_at": "2026-12-20T04:06:31.615669+00:00",
-  "modal_reset_local": "2026-12-20 12:06",
-  "hours_since_last_reset": 169.11,
+  "modal_reset_at": "2026-12-20T04:57:55.921179+00:00",
+  "modal_reset_local": "2026-12-20 12:57",
+  "hours_since_last_reset": 170.96,
   "reset_count": 41,
   "mean_gap_days": 4.43,
   "median_gap_days": 2.33,
   "recent_mean_gap_days": 8.24,
   "backtest": {
    "days": 44,
-   "brier": 0.0802,
+   "brier": 0.0797,
    "brier_baseline": 0.0635,
-   "logloss": 0.3178,
+   "logloss": 0.3145,
    "logloss_baseline": 0.2489,
-   "skill": -0.277,
+   "skill": -0.263,
    "base_rate": 0.0682
   },
   "weekly": [
    {
     "date": "2026-12-19",
-    "p": 0.1427
+    "p": 0.1837
    },
    {
     "date": "2026-12-20",
-    "p": 0.226
+    "p": 0.2908
    },
    {
     "date": "2026-12-21",
-    "p": 0.1772
+    "p": 0.1991
    },
    {
     "date": "2026-12-22",
-    "p": 0.1161
+    "p": 0.1127
    },
    {
     "date": "2026-12-23",
-    "p": 0.062
+    "p": 0.053
    },
    {
     "date": "2026-12-24",
-    "p": 0.0335
+    "p": 0.0264
    },
    {
     "date": "2026-12-25",
-    "p": 0.041
+    "p": 0.0307
    },
    {
     "date": "2026-12-26",
-    "p": 0.0512
+    "p": 0.0356
    },
    {
     "date": "2026-12-27",
-    "p": 0.0354
+    "p": 0.0216
    },
    {
     "date": "2026-12-28",
-    "p": 0.0192
+    "p": 0.0105
    },
    {
     "date": "2026-12-29",
-    "p": 0.0055
+    "p": 0.0032
    }
   ],
-  "pending_promise": null
+  "pending_promise": {
+   "id": "2134162240869916889",
+   "ts": "2026-12-19T05:41:43Z",
+   "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr"
+  }
  },
  "daily": [
   {
@@ -1076,17 +1080,17 @@
    "date": "2026-12-18",
    "posts": 2,
    "replies": 0,
-   "likes": 14890,
-   "engagement_replies": 6349,
+   "likes": 14956,
+   "engagement_replies": 6368,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2026-12-19",
-   "posts": 6,
-   "replies": 4,
-   "likes": 11563,
-   "engagement_replies": 6261,
+   "posts": 11,
+   "replies": 7,
+   "likes": 21861,
+   "engagement_replies": 8280,
    "reset": 0,
    "banked": 0
   }
@@ -1097,32 +1101,32 @@
     "term": "astra",
     "kind": "word",
     "count_7d": 15,
-    "count_28d_before": 14,
-    "lift": 1.04,
+    "count_28d_before": 15,
+    "lift": 0.98,
     "docs": 15,
     "share": 0.0216,
-    "sample": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it t",
-    "sample_url": "https://x.com/thsottiaux/status/2131634402371518654",
-    "sample_ts": "2026-12-12T06:17:00Z"
+    "sample": "@synthwavedd Agree. But also GPT-6.3 Astra",
+    "sample_url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "sample_ts": "2026-12-12T08:36:49Z"
    },
    {
     "term": "gpt",
     "kind": "word",
     "count_7d": 13,
-    "count_28d_before": 14,
-    "lift": 0.84,
+    "count_28d_before": 15,
+    "lift": 0.78,
     "docs": 13,
     "share": 0.0187,
-    "sample": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it t",
-    "sample_url": "https://x.com/thsottiaux/status/2131634402371518654",
-    "sample_ts": "2026-12-12T06:17:00Z"
+    "sample": "@synthwavedd Agree. But also GPT-6.3 Astra",
+    "sample_url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "sample_ts": "2026-12-12T08:36:49Z"
    },
    {
     "term": "fast",
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 1,
-    "lift": 2.46,
+    "lift": 2.47,
     "docs": 4,
     "share": 0.0072,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1130,11 +1134,23 @@
     "sample_ts": "2026-12-12T18:12:41Z"
    },
    {
+    "term": "persistent",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 1,
+    "lift": 2.47,
+    "docs": 4,
+    "share": 0.0072,
+    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
+    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "sample_ts": "2026-12-14T04:12:51Z"
+   },
+   {
     "term": "plans",
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 4,
-    "lift": 1.13,
+    "lift": 1.16,
     "docs": 4,
     "share": 0.0072,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1146,24 +1162,12 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 5,
-    "lift": 0.87,
+    "lift": 0.9,
     "docs": 5,
     "share": 0.0072,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "sample_url": "https://x.com/thsottiaux/status/2131982894872789205",
     "sample_ts": "2026-12-13T05:21:47Z"
-   },
-   {
-    "term": "run",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 0,
-    "lift": 3.17,
-    "docs": 4,
-    "share": 0.0058,
-    "sample": "@SimonHoiberg Gentlemen, run your benchmarks.",
-    "sample_url": "https://x.com/thsottiaux/status/2131633993280053410",
-    "sample_ts": "2026-12-12T06:15:22Z"
    },
    {
     "term": "limit",
@@ -1178,23 +1182,11 @@
     "sample_ts": "2026-12-12T20:35:19Z"
    },
    {
-    "term": "persistent",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 1,
-    "lift": 2.17,
-    "docs": 3,
-    "share": 0.0058,
-    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-    "sample_ts": "2026-12-14T04:12:51Z"
-   },
-   {
     "term": "plus",
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 1.16,
+    "lift": 1.19,
     "docs": 4,
     "share": 0.0058,
     "sample": "@zoedotai Talking about 5h limit on Plus 20 plan?",
@@ -1212,6 +1204,18 @@
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "sample_url": "https://x.com/thsottiaux/status/2131982894872789205",
     "sample_ts": "2026-12-13T05:21:47Z"
+   },
+   {
+    "term": "windows",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 0,
+    "lift": 2.81,
+    "docs": 3,
+    "share": 0.0043,
+    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
+    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "sample_ts": "2026-12-14T04:12:51Z"
    },
    {
     "term": "skydive",
@@ -1230,7 +1234,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 1.8,
+    "lift": 1.82,
     "docs": 3,
     "share": 0.0043,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1242,7 +1246,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 1.8,
+    "lift": 1.82,
     "docs": 3,
     "share": 0.0043,
     "sample": "Math is everwhere https://t.co/ieIo3L0IUC",
@@ -1250,11 +1254,23 @@
     "sample_ts": "2026-12-12T20:15:51Z"
    },
    {
+    "term": "run",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 1,
+    "lift": 1.82,
+    "docs": 3,
+    "share": 0.0043,
+    "sample": "@markvalorian It can run for weeks",
+    "sample_url": "https://x.com/thsottiaux/status/2131850980224553013",
+    "sample_ts": "2026-12-12T20:37:36Z"
+   },
+   {
     "term": "video",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.22,
+    "lift": 1.24,
     "docs": 3,
     "share": 0.0043,
     "sample": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to po",
@@ -1262,11 +1278,23 @@
     "sample_ts": "2026-12-13T02:47:17Z"
    },
    {
+    "term": "mode",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 2,
+    "lift": 1.24,
+    "docs": 3,
+    "share": 0.0043,
+    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
+    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "sample_ts": "2026-12-14T04:12:51Z"
+   },
+   {
     "term": "chat",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.22,
+    "lift": 1.24,
     "docs": 2,
     "share": 0.0043,
     "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
@@ -1278,7 +1306,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 0.22,
+    "lift": 0.24,
     "docs": 3,
     "share": 0.0043,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1290,7 +1318,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 8,
-    "lift": -0.37,
+    "lift": -0.34,
     "docs": 3,
     "share": 0.0043,
     "sample": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
@@ -1299,18 +1327,6 @@
    }
   ],
   "surge": [
-   {
-    "term": "run",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 0,
-    "lift": 3.17,
-    "docs": 4,
-    "share": 0.0058,
-    "sample": "@SimonHoiberg Gentlemen, run your benchmarks.",
-    "sample_url": "https://x.com/thsottiaux/status/2131633993280053410",
-    "sample_ts": "2026-12-12T06:15:22Z"
-   },
    {
     "term": "limit",
     "kind": "word",
@@ -1336,6 +1352,18 @@
     "sample_ts": "2026-12-13T05:21:47Z"
    },
    {
+    "term": "windows",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 0,
+    "lift": 2.81,
+    "docs": 3,
+    "share": 0.0043,
+    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
+    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "sample_ts": "2026-12-14T04:12:51Z"
+   },
+   {
     "term": "skydive",
     "kind": "word",
     "count_7d": 3,
@@ -1352,12 +1380,24 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 1,
-    "lift": 2.46,
+    "lift": 2.47,
     "docs": 4,
     "share": 0.0072,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
     "sample_url": "https://x.com/thsottiaux/status/2131814510151516209",
     "sample_ts": "2026-12-12T18:12:41Z"
+   },
+   {
+    "term": "persistent",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 1,
+    "lift": 2.47,
+    "docs": 4,
+    "share": 0.0072,
+    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
+    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "sample_ts": "2026-12-14T04:12:51Z"
    },
    {
     "term": "codes hand",
@@ -1372,23 +1412,11 @@
     "sample_ts": "2026-12-13T05:21:47Z"
    },
    {
-    "term": "persistent",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 1,
-    "lift": 2.17,
-    "docs": 3,
-    "share": 0.0058,
-    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-    "sample_ts": "2026-12-14T04:12:51Z"
-   },
-   {
     "term": "compute",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 1.8,
+    "lift": 1.82,
     "docs": 3,
     "share": 0.0043,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1400,7 +1428,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 1.8,
+    "lift": 1.82,
     "docs": 3,
     "share": 0.0043,
     "sample": "Math is everwhere https://t.co/ieIo3L0IUC",
@@ -1408,35 +1436,47 @@
     "sample_ts": "2026-12-12T20:15:51Z"
    },
    {
-    "term": "gpt astra",
-    "kind": "phrase",
-    "count_7d": 13,
-    "count_28d_before": 9,
-    "lift": 1.43,
-    "docs": 13,
-    "share": 0.0187,
-    "sample": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it t",
-    "sample_url": "https://x.com/thsottiaux/status/2131634402371518654",
-    "sample_ts": "2026-12-12T06:17:00Z"
+    "term": "run",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 1,
+    "lift": 1.82,
+    "docs": 3,
+    "share": 0.0043,
+    "sample": "@markvalorian It can run for weeks",
+    "sample_url": "https://x.com/thsottiaux/status/2131850980224553013",
+    "sample_ts": "2026-12-12T20:37:36Z"
    },
    {
     "term": "persistent mode",
     "kind": "phrase",
-    "count_7d": 2,
+    "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 1.32,
-    "docs": 2,
-    "share": 0.0029,
+    "lift": 1.82,
+    "docs": 3,
+    "share": 0.0043,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
+   },
+   {
+    "term": "gpt astra",
+    "kind": "phrase",
+    "count_7d": 13,
+    "count_28d_before": 10,
+    "lift": 1.32,
+    "docs": 13,
+    "share": 0.0187,
+    "sample": "@synthwavedd Agree. But also GPT-6.3 Astra",
+    "sample_url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "sample_ts": "2026-12-12T08:36:49Z"
    },
    {
     "term": "video",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.22,
+    "lift": 1.24,
     "docs": 3,
     "share": 0.0043,
     "sample": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to po",
@@ -1444,11 +1484,23 @@
     "sample_ts": "2026-12-13T02:47:17Z"
    },
    {
+    "term": "mode",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 2,
+    "lift": 1.24,
+    "docs": 3,
+    "share": 0.0043,
+    "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
+    "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "sample_ts": "2026-12-14T04:12:51Z"
+   },
+   {
     "term": "chat",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.22,
+    "lift": 1.24,
     "docs": 2,
     "share": 0.0043,
     "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
@@ -1460,7 +1512,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 1.16,
+    "lift": 1.19,
     "docs": 4,
     "share": 0.0058,
     "sample": "@zoedotai Talking about 5h limit on Plus 20 plan?",
@@ -1472,7 +1524,7 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 4,
-    "lift": 1.13,
+    "lift": 1.16,
     "docs": 4,
     "share": 0.0072,
     "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
@@ -1483,20 +1535,20 @@
     "term": "astra",
     "kind": "word",
     "count_7d": 15,
-    "count_28d_before": 14,
-    "lift": 1.04,
+    "count_28d_before": 15,
+    "lift": 0.98,
     "docs": 15,
     "share": 0.0216,
-    "sample": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it t",
-    "sample_url": "https://x.com/thsottiaux/status/2131634402371518654",
-    "sample_ts": "2026-12-12T06:17:00Z"
+    "sample": "@synthwavedd Agree. But also GPT-6.3 Astra",
+    "sample_url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "sample_ts": "2026-12-12T08:36:49Z"
    },
    {
     "term": "pro",
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 5,
-    "lift": 0.87,
+    "lift": 0.9,
     "docs": 5,
     "share": 0.0072,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
@@ -1507,49 +1559,41 @@
     "term": "gpt",
     "kind": "word",
     "count_7d": 13,
-    "count_28d_before": 14,
-    "lift": 0.84,
+    "count_28d_before": 15,
+    "lift": 0.78,
     "docs": 13,
     "share": 0.0187,
-    "sample": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it t",
-    "sample_url": "https://x.com/thsottiaux/status/2131634402371518654",
-    "sample_ts": "2026-12-12T06:17:00Z"
-   },
-   {
-    "term": "model",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 5,
-    "lift": 0.22,
-    "docs": 3,
-    "share": 0.0043,
-    "sample": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default ",
-    "sample_url": "https://x.com/thsottiaux/status/2131814510151516209",
-    "sample_ts": "2026-12-12T18:12:41Z"
-   },
-   {
-    "term": "feedback",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 8,
-    "lift": -0.37,
-    "docs": 3,
-    "share": 0.0043,
-    "sample": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
-    "sample_url": "https://x.com/thsottiaux/status/2132299722757165320",
-    "sample_ts": "2026-12-14T02:20:44Z"
+    "sample": "@synthwavedd Agree. But also GPT-6.3 Astra",
+    "sample_url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "sample_ts": "2026-12-12T08:36:49Z"
    }
   ]
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 0,
-  "count_72h": 0,
+  "count_24h": 1,
+  "count_72h": 1,
   "count_7d": 5,
-  "since_last_reset": 6,
+  "since_last_reset": 7,
   "baseline_per_day": 0.57,
-  "level": "quiet",
+  "level": "elevated",
   "items": [
+   {
+    "id": "2134162240869916889",
+    "ts": "2026-12-19T05:41:43+00:00",
+    "ts_local": "2026-12-19 13:41",
+    "kind": "related",
+    "label": "相关",
+    "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+    "url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "sources": [
+     "feed",
+     "page"
+    ],
+    "forward": true,
+    "after_last_reset": true,
+    "age_hours": 1.3
+   },
    {
     "id": "2132328102026199477",
     "ts": "2026-12-14T04:13:30+00:00",
@@ -1563,7 +1607,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 120.9
+    "age_hours": 122.7
    },
    {
     "id": "2132228712339001574",
@@ -1578,7 +1622,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 127.5
+    "age_hours": 129.3
    },
    {
     "id": "2132177882277662828",
@@ -1593,7 +1637,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 130.8
+    "age_hours": 132.7
    },
    {
     "id": "2131850404975788448",
@@ -1608,7 +1652,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 152.5
+    "age_hours": 154.4
    },
    {
     "id": "2131631435949961222",
@@ -1623,7 +1667,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 167.0
+    "age_hours": 168.9
    },
    {
     "id": "2131602423676641488",
@@ -1639,7 +1683,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 168.9
+    "age_hours": 170.8
    },
    {
     "id": "2131498097675243777",
@@ -1654,7 +1698,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 175.9
+    "age_hours": 177.7
    },
    {
     "id": "2131473806346813510",
@@ -1669,7 +1713,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 177.5
+    "age_hours": 179.3
    },
    {
     "id": "2131467464085262744",
@@ -1684,7 +1728,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 177.9
+    "age_hours": 179.7
    }
   ]
  },
@@ -1696,43 +1740,57 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-19T05:06:31+00:00",
+    "at": "2026-12-19T06:57:55+00:00",
     "ok": true,
-    "fetched": 53,
+    "fetched": 2,
     "cached": 0,
-    "empty": 8,
+    "empty": 0,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-19T05:06:31+00:00"
+    "last_ok": "2026-12-19T06:57:55+00:00"
    },
    "feed": {
-    "at": "2026-12-19T05:06:31+00:00",
+    "at": "2026-12-19T06:57:55+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 0,
+    "new": 1,
     "error": null,
-    "total": 72,
+    "total": 73,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-19T05:06:31+00:00"
+    "last_ok": "2026-12-19T06:57:55+00:00"
    },
    "pipeline": {
-    "at": "2026-12-19T05:05:31+00:00",
+    "at": "2026-12-19T06:57:53+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-19T05:05:31+00:00"
+    "last_ok": "2026-12-19T06:57:53+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-19T05:06:31+00:00",
+   "checked_at": "2026-12-19T06:57:55+00:00",
    "channels": [],
    "configured": false,
-   "pending": 0,
-   "undelivered_7d": 3,
+   "pending": 2,
+   "undelivered_7d": 5,
    "last_sent": null,
    "recent": [
+    {
+     "title": "出现未兑现的重置承诺",
+     "kind": "promise",
+     "created_at": "2026-12-19T06:57:55+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "重置信号 · 相关",
+     "kind": "signal",
+     "created_at": "2026-12-19T06:57:55+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "24 小时重置概率升至 31%",
      "kind": "probability",
@@ -1760,32 +1818,10 @@
      "created_at": "2026-12-11T23:24:50+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "24 小时重置概率升至 33%",
-     "kind": "probability",
-     "created_at": "2026-12-05T07:58:17+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "检测到全局重置",
-     "kind": "reset",
-     "created_at": "2026-12-03T16:25:22+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-14T13:58:18+00:00",
-    "mode": "full",
-    "seconds": 51.3,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-15T02:24:49+00:00",
     "mode": "fast",
@@ -1902,6 +1938,14 @@
     "at": "2026-12-19T05:05:31+00:00",
     "mode": "full",
     "seconds": 60.0,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-19T06:57:53+00:00",
+    "mode": "fast",
+    "seconds": 2.6,
     "ok": true,
     "failed": [],
     "warnings": []
