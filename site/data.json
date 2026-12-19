@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-19T21:14:57.097246+00:00",
- "generated_local": "2026-12-20 05:14",
+ "generated_at": "2026-12-19T23:21:35.823989+00:00",
+ "generated_local": "2026-12-20 07:21",
  "forecast": {
-  "p_24h": 0.3507,
-  "p_48h": 0.5962,
-  "p_72h": 0.7368,
-  "p_7d": 0.916,
-  "last_reset": "2026-12-12T04:00:02+00:00",
-  "last_reset_local": "2026-12-12 12:00",
-  "modal_reset_at": "2026-12-20T04:14:57.097246+00:00",
-  "modal_reset_local": "2026-12-20 12:14",
-  "hours_since_last_reset": 185.25,
-  "reset_count": 41,
-  "mean_gap_days": 4.43,
+  "p_24h": 0.1367,
+  "p_48h": 0.334,
+  "p_72h": 0.5473,
+  "p_7d": 0.8038,
+  "last_reset": "2026-12-19T21:56:02+00:00",
+  "last_reset_local": "2026-12-20 05:56",
+  "modal_reset_at": "2026-12-22T04:21:35.823989+00:00",
+  "modal_reset_local": "2026-12-22 12:21",
+  "hours_since_last_reset": 1.43,
+  "reset_count": 42,
+  "mean_gap_days": 4.51,
   "median_gap_days": 2.33,
-  "recent_mean_gap_days": 8.24,
+  "recent_mean_gap_days": 9.28,
   "backtest": {
    "days": 44,
    "brier": 0.0833,
@@ -27,54 +27,50 @@
   "weekly": [
    {
     "date": "2026-12-19",
-    "p": 0.0233
+    "p": 0.004
    },
    {
     "date": "2026-12-20",
-    "p": 0.3479
+    "p": 0.1388
    },
    {
     "date": "2026-12-21",
-    "p": 0.2382
+    "p": 0.1982
    },
    {
     "date": "2026-12-22",
-    "p": 0.1348
+    "p": 0.2103
    },
    {
     "date": "2026-12-23",
-    "p": 0.0634
+    "p": 0.1236
    },
    {
     "date": "2026-12-24",
-    "p": 0.0315
+    "p": 0.0619
    },
    {
     "date": "2026-12-25",
-    "p": 0.0367
+    "p": 0.0346
    },
    {
     "date": "2026-12-26",
-    "p": 0.0426
+    "p": 0.034
    },
    {
     "date": "2026-12-27",
-    "p": 0.0259
+    "p": 0.0513
    },
    {
     "date": "2026-12-28",
-    "p": 0.0126
+    "p": 0.0437
    },
    {
     "date": "2026-12-29",
-    "p": 0.0084
+    "p": 0.0274
    }
   ],
-  "pending_promise": {
-   "id": "2134162240869916889",
-   "ts": "2026-12-19T05:41:43Z",
-   "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr"
-  }
+  "pending_promise": null
  },
  "daily": [
   {
@@ -1080,8 +1076,8 @@
    "date": "2026-12-18",
    "posts": 2,
    "replies": 0,
-   "likes": 15407,
-   "engagement_replies": 6408,
+   "likes": 15428,
+   "engagement_replies": 6409,
    "reset": 0,
    "banked": 0
   },
@@ -1089,18 +1085,18 @@
    "date": "2026-12-19",
    "posts": 11,
    "replies": 7,
-   "likes": 49912,
-   "engagement_replies": 12099,
+   "likes": 51371,
+   "engagement_replies": 12448,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2026-12-20",
-   "posts": 1,
-   "replies": 1,
-   "likes": 734,
-   "engagement_replies": 110,
-   "reset": 0,
+   "posts": 4,
+   "replies": 3,
+   "likes": 5454,
+   "engagement_replies": 1440,
+   "reset": 1,
    "banked": 0
   }
  ],
@@ -1111,9 +1107,9 @@
     "kind": "word",
     "count_7d": 10,
     "count_28d_before": 20,
-    "lift": 0.46,
+    "lift": 0.48,
     "docs": 10,
-    "share": 0.018,
+    "share": 0.0182,
     "sample": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to po",
     "sample_url": "https://x.com/thsottiaux/status/2131944016975696273",
     "sample_ts": "2026-12-13T02:47:17Z"
@@ -1123,9 +1119,9 @@
     "kind": "word",
     "count_7d": 8,
     "count_28d_before": 20,
-    "lift": 0.15,
+    "lift": 0.17,
     "docs": 8,
-    "share": 0.0144,
+    "share": 0.0145,
     "sample": "@kimmonismus The 3X is permanent on GPT-6.3 Astra.",
     "sample_url": "https://x.com/thsottiaux/status/2131981965352116608",
     "sample_ts": "2026-12-13T05:18:05Z"
@@ -1135,9 +1131,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 1,
-    "lift": 2.68,
+    "lift": 2.69,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0091,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1147,9 +1143,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 5,
-    "lift": 1.27,
+    "lift": 1.28,
     "docs": 5,
-    "share": 0.009,
+    "share": 0.0091,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "sample_url": "https://x.com/thsottiaux/status/2131982894872789205",
     "sample_ts": "2026-12-13T05:21:47Z"
@@ -1159,9 +1155,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 5,
-    "lift": 0.98,
+    "lift": 0.99,
     "docs": 3,
-    "share": 0.0072,
+    "share": 0.0073,
     "sample": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
     "sample_url": "https://x.com/thsottiaux/status/2132177882277662828",
     "sample_ts": "2026-12-13T18:16:35Z"
@@ -1173,7 +1169,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "sample_url": "https://x.com/thsottiaux/status/2131982894872789205",
     "sample_ts": "2026-12-13T05:21:47Z"
@@ -1185,7 +1181,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1197,7 +1193,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "Skydive",
     "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
     "sample_ts": "2026-12-14T19:23:12Z"
@@ -1207,9 +1203,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.03,
+    "lift": 2.04,
     "docs": 1,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
     "sample_url": "https://x.com/thsottiaux/status/2132177882277662828",
     "sample_ts": "2026-12-13T18:16:35Z"
@@ -1219,9 +1215,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.53,
+    "lift": 1.54,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to po",
     "sample_url": "https://x.com/thsottiaux/status/2131944016975696273",
     "sample_ts": "2026-12-13T02:47:17Z"
@@ -1231,9 +1227,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.53,
+    "lift": 1.54,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1243,9 +1239,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.53,
+    "lift": 1.54,
     "docs": 2,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
     "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
     "sample_ts": "2026-12-14T18:16:54Z"
@@ -1255,9 +1251,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 4,
-    "lift": 0.86,
+    "lift": 0.87,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
     "sample_url": "https://x.com/thsottiaux/status/2132177882277662828",
     "sample_ts": "2026-12-13T18:16:35Z"
@@ -1267,9 +1263,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 8,
-    "lift": 0.06,
+    "lift": 0.08,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
     "sample_url": "https://x.com/thsottiaux/status/2132299722757165320",
     "sample_ts": "2026-12-14T02:20:44Z"
@@ -1283,7 +1279,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "sample_url": "https://x.com/thsottiaux/status/2131982894872789205",
     "sample_ts": "2026-12-13T05:21:47Z"
@@ -1295,7 +1291,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1307,7 +1303,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "Skydive",
     "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
     "sample_ts": "2026-12-14T19:23:12Z"
@@ -1317,9 +1313,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 1,
-    "lift": 2.68,
+    "lift": 2.69,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0091,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1341,9 +1337,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.03,
+    "lift": 2.04,
     "docs": 1,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
     "sample_url": "https://x.com/thsottiaux/status/2132177882277662828",
     "sample_ts": "2026-12-13T18:16:35Z"
@@ -1353,9 +1349,9 @@
     "kind": "phrase",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.03,
+    "lift": 2.04,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1365,9 +1361,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.53,
+    "lift": 1.54,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to po",
     "sample_url": "https://x.com/thsottiaux/status/2131944016975696273",
     "sample_ts": "2026-12-13T02:47:17Z"
@@ -1377,9 +1373,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.53,
+    "lift": 1.54,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
     "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
     "sample_ts": "2026-12-14T04:12:51Z"
@@ -1389,9 +1385,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.53,
+    "lift": 1.54,
     "docs": 2,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
     "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
     "sample_ts": "2026-12-14T18:16:54Z"
@@ -1401,9 +1397,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 5,
-    "lift": 1.27,
+    "lift": 1.28,
     "docs": 5,
-    "share": 0.009,
+    "share": 0.0091,
     "sample": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "sample_url": "https://x.com/thsottiaux/status/2131982894872789205",
     "sample_ts": "2026-12-13T05:21:47Z"
@@ -1413,9 +1409,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 5,
-    "lift": 0.98,
+    "lift": 0.99,
     "docs": 3,
-    "share": 0.0072,
+    "share": 0.0073,
     "sample": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
     "sample_url": "https://x.com/thsottiaux/status/2132177882277662828",
     "sample_ts": "2026-12-13T18:16:35Z"
@@ -1425,9 +1421,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 4,
-    "lift": 0.86,
+    "lift": 0.87,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
     "sample_url": "https://x.com/thsottiaux/status/2132177882277662828",
     "sample_ts": "2026-12-13T18:16:35Z"
@@ -1437,9 +1433,9 @@
     "kind": "phrase",
     "count_7d": 8,
     "count_28d_before": 15,
-    "lift": 0.54,
+    "lift": 0.55,
     "docs": 8,
-    "share": 0.0144,
+    "share": 0.0145,
     "sample": "@kimmonismus The 3X is permanent on GPT-6.3 Astra.",
     "sample_url": "https://x.com/thsottiaux/status/2131981965352116608",
     "sample_ts": "2026-12-13T05:18:05Z"
@@ -1449,9 +1445,9 @@
     "kind": "word",
     "count_7d": 10,
     "count_28d_before": 20,
-    "lift": 0.46,
+    "lift": 0.48,
     "docs": 10,
-    "share": 0.018,
+    "share": 0.0182,
     "sample": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to po",
     "sample_url": "https://x.com/thsottiaux/status/2131944016975696273",
     "sample_ts": "2026-12-13T02:47:17Z"
@@ -1461,9 +1457,9 @@
     "kind": "word",
     "count_7d": 8,
     "count_28d_before": 20,
-    "lift": 0.15,
+    "lift": 0.17,
     "docs": 8,
-    "share": 0.0144,
+    "share": 0.0145,
     "sample": "@kimmonismus The 3X is permanent on GPT-6.3 Astra.",
     "sample_url": "https://x.com/thsottiaux/status/2131981965352116608",
     "sample_ts": "2026-12-13T05:18:05Z"
@@ -1473,9 +1469,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 8,
-    "lift": 0.06,
+    "lift": 0.08,
     "docs": 3,
-    "share": 0.0054,
+    "share": 0.0055,
     "sample": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
     "sample_url": "https://x.com/thsottiaux/status/2132299722757165320",
     "sample_ts": "2026-12-14T02:20:44Z"
@@ -1487,25 +1483,25 @@
   "count_24h": 1,
   "count_72h": 1,
   "count_7d": 4,
-  "since_last_reset": 7,
+  "since_last_reset": 1,
   "baseline_per_day": 0.54,
   "level": "elevated",
   "items": [
    {
-    "id": "2134162240869916889",
-    "ts": "2026-12-19T05:41:43+00:00",
-    "ts_local": "2026-12-19 13:41",
+    "id": "2134413765903069224",
+    "ts": "2026-12-19T22:21:11+00:00",
+    "ts_local": "2026-12-20 06:21",
     "kind": "related",
     "label": "相关",
-    "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-    "url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
     "sources": [
      "feed",
      "page"
     ],
-    "forward": true,
+    "forward": false,
     "after_last_reset": true,
-    "age_hours": 15.6
+    "age_hours": 1.0
    },
    {
     "id": "2132328102026199477",
@@ -1519,8 +1515,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 137.0
+    "after_last_reset": false,
+    "age_hours": 139.1
    },
    {
     "id": "2132228712339001574",
@@ -1534,8 +1530,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 143.6
+    "after_last_reset": false,
+    "age_hours": 145.7
    },
    {
     "id": "2132177882277662828",
@@ -1549,8 +1545,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 147.0
+    "after_last_reset": false,
+    "age_hours": 149.1
    },
    {
     "id": "2131850404975788448",
@@ -1564,8 +1560,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 168.7
+    "after_last_reset": false,
+    "age_hours": 170.8
    },
    {
     "id": "2131631435949961222",
@@ -1579,8 +1575,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 183.2
+    "after_last_reset": false,
+    "age_hours": 185.3
    },
    {
     "id": "2131602423676641488",
@@ -1595,8 +1591,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 185.1
+    "after_last_reset": false,
+    "age_hours": 187.2
    },
    {
     "id": "2131498097675243777",
@@ -1611,7 +1607,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 192.0
+    "age_hours": 194.1
    },
    {
     "id": "2131473806346813510",
@@ -1626,7 +1622,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 193.6
+    "age_hours": 195.7
    },
    {
     "id": "2131467464085262744",
@@ -1641,7 +1637,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 194.0
+    "age_hours": 196.1
    }
   ]
  },
@@ -1653,43 +1649,57 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-19T21:14:56+00:00",
+    "at": "2026-12-19T23:21:35+00:00",
     "ok": true,
-    "fetched": 54,
+    "fetched": 2,
     "cached": 0,
-    "empty": 7,
+    "empty": 0,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-19T21:14:56+00:00"
+    "last_ok": "2026-12-19T23:21:35+00:00"
    },
    "feed": {
-    "at": "2026-12-19T21:14:56+00:00",
+    "at": "2026-12-19T23:21:35+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 0,
+    "new": 1,
     "error": null,
-    "total": 73,
+    "total": 74,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-19T21:14:56+00:00"
+    "last_ok": "2026-12-19T23:21:35+00:00"
    },
    "pipeline": {
-    "at": "2026-12-19T21:14:03+00:00",
+    "at": "2026-12-19T23:21:33+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-19T21:14:03+00:00"
+    "last_ok": "2026-12-19T23:21:33+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-19T21:14:57+00:00",
+   "checked_at": "2026-12-19T23:21:35+00:00",
    "channels": [],
    "configured": false,
-   "pending": 0,
-   "undelivered_7d": 3,
+   "pending": 2,
+   "undelivered_7d": 5,
    "last_sent": null,
    "recent": [
+    {
+     "title": "检测到全局重置",
+     "kind": "reset",
+     "created_at": "2026-12-19T23:21:35+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "重置信号 · 相关",
+     "kind": "signal",
+     "created_at": "2026-12-19T23:21:35+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "出现未兑现的重置承诺",
      "kind": "promise",
@@ -1717,32 +1727,10 @@
      "created_at": "2026-12-12T10:33:14+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-12T10:33:14+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-11T23:24:50+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-16T17:11:05+00:00",
-    "mode": "full",
-    "seconds": 56.1,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-17T00:01:38+00:00",
     "mode": "full",
@@ -1859,6 +1847,14 @@
     "at": "2026-12-19T21:14:03+00:00",
     "mode": "full",
     "seconds": 54.1,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-19T23:21:33+00:00",
+    "mode": "fast",
+    "seconds": 2.0,
     "ok": true,
     "failed": [],
     "warnings": []

@@ -419,6 +419,30 @@
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
+  },
+  {
+   "key": "reset:2134162240869916889",
+   "kind": "reset",
+   "title": "检测到全局重置",
+   "body": "北京时间 12-20 05:56 · OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "created_at": "2026-12-19T23:21:35+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2134413765903069224",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-20 06:21 · Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+   "url": "https://x.com/thsottiaux/status/2134413765903069224",
+   "created_at": "2026-12-19T23:21:35+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
   }
  ],
  "bootstrapped_at": "2026-10-21T09:09:31+00:00",
@@ -498,16 +522,32 @@
   "signal:2131602423676641488",
   "p24:30:2026-12-12T04:00:02+00:00",
   "promise:2134162240869916889",
-  "signal:2134162240869916889"
+  "signal:2134162240869916889",
+  "reset:2134162240869916889",
+  "signal:2134413765903069224"
  ],
  "summary": {
-  "checked_at": "2026-12-19T21:14:57+00:00",
+  "checked_at": "2026-12-19T23:21:35+00:00",
   "channels": [],
   "configured": false,
-  "pending": 0,
-  "undelivered_7d": 3,
+  "pending": 2,
+  "undelivered_7d": 5,
   "last_sent": null,
   "recent": [
+   {
+    "title": "检测到全局重置",
+    "kind": "reset",
+    "created_at": "2026-12-19T23:21:35+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "重置信号 · 相关",
+    "kind": "signal",
+    "created_at": "2026-12-19T23:21:35+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
    {
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
@@ -533,20 +573,6 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2026-12-12T10:33:14+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "重置信号 · 相关",
-    "kind": "signal",
-    "created_at": "2026-12-12T10:33:14+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "重置信号 · 相关",
-    "kind": "signal",
-    "created_at": "2026-12-11T23:24:50+00:00",
     "status": "expired",
     "reason": "no_channel"
    }
