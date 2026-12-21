@@ -2,25 +2,13 @@
  "window_days": 7,
  "surge": [
   {
-   "term": "windows",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 0,
-   "lift": 2.81,
-   "docs": 3,
-   "share": 0.0064,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
-  },
-  {
    "term": "skydive",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 3,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "Skydive",
    "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
    "sample_ts": "2026-12-14T19:23:12Z"
@@ -28,83 +16,59 @@
   {
    "term": "persistent",
    "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 1,
-   "lift": 2.8,
-   "docs": 4,
-   "share": 0.0107,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
-  },
-  {
-   "term": "persistent mode",
-   "kind": "phrase",
-   "count_7d": 3,
-   "count_28d_before": 1,
-   "lift": 2.15,
-   "docs": 3,
-   "share": 0.0064,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
-  },
-  {
-   "term": "mode",
-   "kind": "word",
-   "count_7d": 3,
+   "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 1.7,
+   "lift": 2.43,
    "docs": 3,
-   "share": 0.0064,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
+   "share": 0.0134,
+   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+   "sample_ts": "2026-12-15T20:57:22Z"
   },
   {
    "term": "chat",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 1.7,
+   "lift": 2.07,
    "docs": 2,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
    "sample_ts": "2026-12-14T18:16:54Z"
+  },
+  {
+   "term": "persistent mode",
+   "kind": "phrase",
+   "count_7d": 2,
+   "count_28d_before": 2,
+   "lift": 1.58,
+   "docs": 2,
+   "share": 0.0067,
+   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+   "sample_ts": "2026-12-15T20:57:22Z"
   },
   {
    "term": "plans",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 0.64,
+   "lift": 1.22,
    "docs": 2,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
    "sample_ts": "2026-12-14T19:27:14Z"
-  },
-  {
-   "term": "feedback",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 0.47,
-   "docs": 3,
-   "share": 0.0064,
-   "sample": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
-   "sample_url": "https://x.com/thsottiaux/status/2132299722757165320",
-   "sample_ts": "2026-12-14T02:20:44Z"
   },
   {
    "term": "pro",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 7,
-   "lift": 0.47,
+   "lift": 1.07,
    "docs": 3,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "Rolling out to Pro today, and Plus and Business over the next few days.",
    "sample_url": "https://x.com/thsottiaux/status/2132540379354513494",
    "sample_ts": "2026-12-14T18:17:01Z"
@@ -112,88 +76,76 @@
   {
    "term": "gpt astra",
    "kind": "phrase",
-   "count_7d": 6,
-   "count_28d_before": 17,
-   "lift": 0.26,
-   "docs": 6,
-   "share": 0.0128,
-   "sample": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-   "sample_url": "https://x.com/thsottiaux/status/2132228712339001574",
-   "sample_ts": "2026-12-13T21:38:34Z"
+   "count_7d": 5,
+   "count_28d_before": 18,
+   "lift": 0.65,
+   "docs": 5,
+   "share": 0.0168,
+   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
+   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
+   "sample_ts": "2026-12-14T07:20:51Z"
   },
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 8,
-   "count_28d_before": 23,
-   "lift": 0.24,
-   "docs": 8,
-   "share": 0.0171,
-   "sample": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-   "sample_url": "https://x.com/thsottiaux/status/2132228712339001574",
-   "sample_ts": "2026-12-13T21:38:34Z"
+   "count_7d": 6,
+   "count_28d_before": 25,
+   "lift": 0.48,
+   "docs": 6,
+   "share": 0.0201,
+   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
+   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
+   "sample_ts": "2026-12-14T07:20:51Z"
   },
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 22,
-   "lift": -0.08,
-   "docs": 6,
-   "share": 0.0128,
-   "sample": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-   "sample_url": "https://x.com/thsottiaux/status/2132228712339001574",
-   "sample_ts": "2026-12-13T21:38:34Z"
+   "count_7d": 5,
+   "count_28d_before": 23,
+   "lift": 0.34,
+   "docs": 5,
+   "share": 0.0168,
+   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
+   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
+   "sample_ts": "2026-12-14T07:20:51Z"
   }
  ],
  "top": [
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 8,
-   "count_28d_before": 23,
-   "lift": 0.24,
-   "docs": 8,
-   "share": 0.0171,
-   "sample": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-   "sample_url": "https://x.com/thsottiaux/status/2132228712339001574",
-   "sample_ts": "2026-12-13T21:38:34Z"
+   "count_7d": 6,
+   "count_28d_before": 25,
+   "lift": 0.48,
+   "docs": 6,
+   "share": 0.0201,
+   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
+   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
+   "sample_ts": "2026-12-14T07:20:51Z"
   },
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 22,
-   "lift": -0.08,
-   "docs": 6,
-   "share": 0.0128,
-   "sample": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-   "sample_url": "https://x.com/thsottiaux/status/2132228712339001574",
-   "sample_ts": "2026-12-13T21:38:34Z"
+   "count_7d": 5,
+   "count_28d_before": 23,
+   "lift": 0.34,
+   "docs": 5,
+   "share": 0.0168,
+   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
+   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
+   "sample_ts": "2026-12-14T07:20:51Z"
   },
   {
    "term": "persistent",
    "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 1,
-   "lift": 2.8,
-   "docs": 4,
-   "share": 0.0107,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
-  },
-  {
-   "term": "windows",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 0,
-   "lift": 2.81,
+   "count_7d": 4,
+   "count_28d_before": 2,
+   "lift": 2.43,
    "docs": 3,
-   "share": 0.0064,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
+   "share": 0.0134,
+   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+   "sample_ts": "2026-12-15T20:57:22Z"
   },
   {
    "term": "skydive",
@@ -202,31 +154,19 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 3,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "Skydive",
    "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
    "sample_ts": "2026-12-14T19:23:12Z"
-  },
-  {
-   "term": "mode",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 2,
-   "lift": 1.7,
-   "docs": 3,
-   "share": 0.0064,
-   "sample": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active",
-   "sample_url": "https://x.com/thsottiaux/status/2132327938427425201",
-   "sample_ts": "2026-12-14T04:12:51Z"
   },
   {
    "term": "chat",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 1.7,
+   "lift": 2.07,
    "docs": 2,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
    "sample_ts": "2026-12-14T18:16:54Z"
@@ -236,40 +176,28 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 0.64,
+   "lift": 1.22,
    "docs": 2,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
    "sample_ts": "2026-12-14T19:27:14Z"
-  },
-  {
-   "term": "feedback",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 0.47,
-   "docs": 3,
-   "share": 0.0064,
-   "sample": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
-   "sample_url": "https://x.com/thsottiaux/status/2132299722757165320",
-   "sample_ts": "2026-12-14T02:20:44Z"
   },
   {
    "term": "pro",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 7,
-   "lift": 0.47,
+   "lift": 1.07,
    "docs": 3,
-   "share": 0.0064,
+   "share": 0.0101,
    "sample": "Rolling out to Pro today, and Plus and Business over the next few days.",
    "sample_url": "https://x.com/thsottiaux/status/2132540379354513494",
    "sample_ts": "2026-12-14T18:17:01Z"
   }
  ],
- "tokens_recent": 469,
- "tokens_base": 1615,
+ "tokens_recent": 298,
+ "tokens_base": 1786,
  "topics": [
   {
    "topic": "Models",
@@ -430,8 +358,8 @@
   {
    "handle": "AdamHoltererer",
    "replies": 3,
-   "named": 4,
-   "total": 7
+   "named": 3,
+   "total": 6
   },
   {
    "handle": "ajambrosino",
@@ -444,18 +372,6 @@
    "replies": 2,
    "named": 2,
    "total": 4
-  },
-  {
-   "handle": "xQc",
-   "replies": 1,
-   "named": 3,
-   "total": 4
-  },
-  {
-   "handle": "willdepue",
-   "replies": 1,
-   "named": 2,
-   "total": 3
   },
   {
    "handle": "bcherny",
@@ -476,13 +392,13 @@
    "total": 3
   },
   {
-   "handle": "iambenslater",
+   "handle": "jsnnsa",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Dimillian",
+   "handle": "MinaGawargious",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -494,61 +410,7 @@
    "total": 2
   },
   {
-   "handle": "Jason",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "mert_gulsun",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_philschmid",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Nonsolay",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "imjustnewatai",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "zemnmez",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "LukeTsiaras",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "johnennis",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "iyejinhand",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "thecsguy",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -560,19 +422,85 @@
    "total": 2
   },
   {
-   "handle": "Xentrilo",
+   "handle": "Nonsolay",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "romainhuet",
+   "handle": "Bluethenics",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "aryanshipsstuff",
+   "handle": "iambenslater",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LukeTsiaras",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "amorriscode",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Octoberry",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "heyraj__",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "mert_gulsun",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "danyay",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Dimillian",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "imjustnewatai",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_philschmid",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ChatGPT",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -633,7 +561,7 @@
   {
    "week": 3,
    "label": "21天前",
-   "reset": 5,
+   "reset": 4,
    "resets": 3,
    "reseted": 0,
    "banked": 4,
@@ -644,13 +572,13 @@
    "limit": 0,
    "limits": 2,
    "vote": 0,
-   "day": 8,
+   "day": 7,
    "series": 0
   },
   {
    "week": 4,
    "label": "28天前",
-   "reset": 2,
+   "reset": 1,
    "resets": 0,
    "reseted": 0,
    "banked": 0,
@@ -677,8 +605,8 @@
    "ts": "2026-12-20 06:21",
    "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
    "url": "https://x.com/thsottiaux/status/2134413765903069224",
-   "likes": 12456,
-   "replies": 3732
+   "likes": 12885,
+   "replies": 4055
   },
   {
    "ts": "2026-12-12 14:05",
