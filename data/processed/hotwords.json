@@ -8,7 +8,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 3,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "Skydive",
    "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
    "sample_ts": "2026-12-14T19:23:12Z"
@@ -18,9 +18,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 2.43,
+   "lift": 2.36,
    "docs": 3,
-   "share": 0.0134,
+   "share": 0.0118,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -30,33 +30,57 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 2.07,
+   "lift": 2.0,
    "docs": 2,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
    "sample_ts": "2026-12-14T18:16:54Z"
+  },
+  {
+   "term": "compute",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 2,
+   "lift": 2.0,
+   "docs": 3,
+   "share": 0.0089,
+   "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+   "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
+   "sample_ts": "2026-12-14T19:27:14Z"
   },
   {
    "term": "persistent mode",
    "kind": "phrase",
    "count_7d": 2,
    "count_28d_before": 2,
-   "lift": 1.58,
+   "lift": 1.51,
    "docs": 2,
-   "share": 0.0067,
+   "share": 0.0059,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
+  },
+  {
+   "term": "fast",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 4,
+   "lift": 1.48,
+   "docs": 3,
+   "share": 0.0089,
+   "sample": "Livestream at 11am PST. Something fast.",
+   "sample_url": "https://x.com/thsottiaux/status/2132542840286879982",
+   "sample_ts": "2026-12-14T18:26:48Z"
   },
   {
    "term": "plans",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.22,
+   "lift": 1.1,
    "docs": 2,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
    "sample_ts": "2026-12-14T19:27:14Z"
@@ -66,9 +90,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 7,
-   "lift": 1.07,
+   "lift": 0.95,
    "docs": 3,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "Rolling out to Pro today, and Plus and Business over the next few days.",
    "sample_url": "https://x.com/thsottiaux/status/2132540379354513494",
    "sample_ts": "2026-12-14T18:17:01Z"
@@ -77,37 +101,37 @@
    "term": "gpt astra",
    "kind": "phrase",
    "count_7d": 5,
-   "count_28d_before": 18,
-   "lift": 0.65,
+   "count_28d_before": 19,
+   "lift": 0.43,
    "docs": 5,
-   "share": 0.0168,
-   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
-   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
-   "sample_ts": "2026-12-14T07:20:51Z"
+   "share": 0.0148,
+   "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
+   "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
+   "sample_ts": "2026-12-14T18:16:54Z"
   },
   {
    "term": "astra",
    "kind": "word",
    "count_7d": 6,
-   "count_28d_before": 25,
-   "lift": 0.48,
+   "count_28d_before": 26,
+   "lift": 0.27,
    "docs": 6,
-   "share": 0.0201,
-   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
-   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
-   "sample_ts": "2026-12-14T07:20:51Z"
+   "share": 0.0178,
+   "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
+   "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
+   "sample_ts": "2026-12-14T18:16:54Z"
   },
   {
    "term": "gpt",
    "kind": "word",
    "count_7d": 5,
-   "count_28d_before": 23,
-   "lift": 0.34,
+   "count_28d_before": 24,
+   "lift": 0.13,
    "docs": 5,
-   "share": 0.0168,
-   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
-   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
-   "sample_ts": "2026-12-14T07:20:51Z"
+   "share": 0.0148,
+   "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
+   "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
+   "sample_ts": "2026-12-14T18:16:54Z"
   }
  ],
  "top": [
@@ -115,34 +139,34 @@
    "term": "astra",
    "kind": "word",
    "count_7d": 6,
-   "count_28d_before": 25,
-   "lift": 0.48,
+   "count_28d_before": 26,
+   "lift": 0.27,
    "docs": 6,
-   "share": 0.0201,
-   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
-   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
-   "sample_ts": "2026-12-14T07:20:51Z"
+   "share": 0.0178,
+   "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
+   "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
+   "sample_ts": "2026-12-14T18:16:54Z"
   },
   {
    "term": "gpt",
    "kind": "word",
    "count_7d": 5,
-   "count_28d_before": 23,
-   "lift": 0.34,
+   "count_28d_before": 24,
+   "lift": 0.13,
    "docs": 5,
-   "share": 0.0168,
-   "sample": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous mo",
-   "sample_url": "https://x.com/thsottiaux/status/2132375249044042232",
-   "sample_ts": "2026-12-14T07:20:51Z"
+   "share": 0.0148,
+   "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
+   "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
+   "sample_ts": "2026-12-14T18:16:54Z"
   },
   {
    "term": "persistent",
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 2.43,
+   "lift": 2.36,
    "docs": 3,
-   "share": 0.0134,
+   "share": 0.0118,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -154,7 +178,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 3,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "Skydive",
    "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
    "sample_ts": "2026-12-14T19:23:12Z"
@@ -164,21 +188,45 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 2.07,
+   "lift": 2.0,
    "docs": 2,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
    "sample_ts": "2026-12-14T18:16:54Z"
+  },
+  {
+   "term": "compute",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 2,
+   "lift": 2.0,
+   "docs": 3,
+   "share": 0.0089,
+   "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+   "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
+   "sample_ts": "2026-12-14T19:27:14Z"
+  },
+  {
+   "term": "fast",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 4,
+   "lift": 1.48,
+   "docs": 3,
+   "share": 0.0089,
+   "sample": "Livestream at 11am PST. Something fast.",
+   "sample_url": "https://x.com/thsottiaux/status/2132542840286879982",
+   "sample_ts": "2026-12-14T18:26:48Z"
   },
   {
    "term": "plans",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 6,
-   "lift": 1.22,
+   "lift": 1.1,
    "docs": 2,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
    "sample_ts": "2026-12-14T19:27:14Z"
@@ -188,21 +236,21 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 7,
-   "lift": 1.07,
+   "lift": 0.95,
    "docs": 3,
-   "share": 0.0101,
+   "share": 0.0089,
    "sample": "Rolling out to Pro today, and Plus and Business over the next few days.",
    "sample_url": "https://x.com/thsottiaux/status/2132540379354513494",
    "sample_ts": "2026-12-14T18:17:01Z"
   }
  ],
- "tokens_recent": 298,
- "tokens_base": 1786,
+ "tokens_recent": 338,
+ "tokens_base": 1799,
  "topics": [
   {
    "topic": "Models",
-   "posts": 32,
-   "share": 0.258,
+   "posts": 34,
+   "share": 0.27,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -224,7 +272,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 16,
-   "share": 0.129,
+   "share": 0.127,
    "examples": [
     {
      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
@@ -246,7 +294,7 @@
   {
    "topic": "Reset / quota",
    "posts": 14,
-   "share": 0.113,
+   "share": 0.111,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -268,7 +316,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 12,
-   "share": 0.097,
+   "share": 0.095,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -290,7 +338,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 10,
-   "share": 0.081,
+   "share": 0.079,
    "examples": [
     {
      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
@@ -374,12 +422,6 @@
    "total": 4
   },
   {
-   "handle": "bcherny",
-   "replies": 1,
-   "named": 2,
-   "total": 3
-  },
-  {
    "handle": "simonbs",
    "replies": 1,
    "named": 2,
@@ -392,79 +434,13 @@
    "total": 3
   },
   {
-   "handle": "jsnnsa",
+   "handle": "bcherny",
    "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "MinaGawargious",
-   "replies": 1,
-   "named": 1,
-   "total": 2
+   "named": 2,
+   "total": 3
   },
   {
    "handle": "chrisalbon",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "iyejinhand",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "signulll",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Nonsolay",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Bluethenics",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "iambenslater",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "LukeTsiaras",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "amorriscode",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Octoberry",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "heyraj__",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "mert_gulsun",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -476,25 +452,97 @@
    "total": 2
   },
   {
+   "handle": "Kappaemmedev",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Justrandomsfuff",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Jason",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Nonsolay",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "_samirism",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Dimillian",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "imjustnewatai",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "_philschmid",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "johnennis",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Bluethenics",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Xentrilo",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "jsnnsa",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "signulll",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "heyraj__",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "amorriscode",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "romainhuet",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "iyejinhand",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LukeTsiaras",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -562,7 +610,7 @@
    "week": 3,
    "label": "21天前",
    "reset": 4,
-   "resets": 3,
+   "resets": 2,
    "reseted": 0,
    "banked": 4,
    "eod": 0,
@@ -579,12 +627,12 @@
    "week": 4,
    "label": "28天前",
    "reset": 1,
-   "resets": 0,
+   "resets": 1,
    "reseted": 0,
    "banked": 0,
    "eod": 0,
    "propagate": 0,
-   "propagated": 1,
+   "propagated": 0,
    "usage": 0,
    "limit": 0,
    "limits": 0,
@@ -605,8 +653,8 @@
    "ts": "2026-12-20 06:21",
    "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
    "url": "https://x.com/thsottiaux/status/2134413765903069224",
-   "likes": 12885,
-   "replies": 4055
+   "likes": 13297,
+   "replies": 4279
   },
   {
    "ts": "2026-12-12 14:05",
