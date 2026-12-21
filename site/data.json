@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-21T15:09:46.273328+00:00",
- "generated_local": "2026-12-21 23:09",
+ "generated_at": "2026-12-21T22:37:56.380685+00:00",
+ "generated_local": "2026-12-22 06:37",
  "forecast": {
-  "p_24h": 0.2885,
-  "p_48h": 0.4956,
-  "p_72h": 0.6072,
-  "p_7d": 0.8429,
+  "p_24h": 0.3123,
+  "p_48h": 0.5009,
+  "p_72h": 0.5968,
+  "p_7d": 0.8466,
   "last_reset": "2026-12-19T21:56:02+00:00",
   "last_reset_local": "2026-12-20 05:56",
-  "modal_reset_at": "2026-12-22T04:09:46.273328+00:00",
-  "modal_reset_local": "2026-12-22 12:09",
-  "hours_since_last_reset": 41.23,
+  "modal_reset_at": "2026-12-22T04:37:56.380685+00:00",
+  "modal_reset_local": "2026-12-22 12:37",
+  "hours_since_last_reset": 48.7,
   "reset_count": 42,
   "mean_gap_days": 4.51,
   "median_gap_days": 2.33,
   "recent_mean_gap_days": 9.28,
   "backtest": {
    "days": 44,
-   "brier": 0.095,
+   "brier": 0.0984,
    "brier_baseline": 0.0826,
-   "logloss": 0.3525,
+   "logloss": 0.3647,
    "logloss_baseline": 0.3046,
-   "skill": -0.157,
+   "skill": -0.197,
    "base_rate": 0.0909
   },
   "weekly": [
    {
     "date": "2026-12-21",
-    "p": 0.0904
+    "p": 0.0101
    },
    {
     "date": "2026-12-22",
-    "p": 0.2879
+    "p": 0.3081
    },
    {
     "date": "2026-12-23",
-    "p": 0.1713
+    "p": 0.1855
    },
    {
     "date": "2026-12-24",
-    "p": 0.0858
+    "p": 0.0945
    },
    {
     "date": "2026-12-25",
-    "p": 0.0479
+    "p": 0.0528
    },
    {
     "date": "2026-12-26",
-    "p": 0.0471
+    "p": 0.0519
    },
    {
     "date": "2026-12-27",
-    "p": 0.0711
+    "p": 0.0783
    },
    {
     "date": "2026-12-28",
-    "p": 0.0606
+    "p": 0.0667
    },
    {
     "date": "2026-12-29",
-    "p": 0.0388
+    "p": 0.0427
    },
    {
     "date": "2026-12-30",
-    "p": 0.0246
+    "p": 0.0271
    },
    {
     "date": "2026-12-31",
-    "p": 0.0084
+    "p": 0.0135
    }
   ],
   "pending_promise": null
@@ -1067,7 +1067,7 @@
    "date": "2026-12-17",
    "posts": 7,
    "replies": 7,
-   "likes": 8431,
+   "likes": 8432,
    "engagement_replies": 1826,
    "reset": 0,
    "banked": 0
@@ -1076,7 +1076,7 @@
    "date": "2026-12-18",
    "posts": 2,
    "replies": 0,
-   "likes": 15522,
+   "likes": 15528,
    "engagement_replies": 6416,
    "reset": 0,
    "banked": 0
@@ -1085,8 +1085,8 @@
    "date": "2026-12-19",
    "posts": 11,
    "replies": 7,
-   "likes": 56051,
-   "engagement_replies": 13178,
+   "likes": 56107,
+   "engagement_replies": 13188,
    "reset": 0,
    "banked": 0
   },
@@ -1094,8 +1094,8 @@
    "date": "2026-12-20",
    "posts": 8,
    "replies": 7,
-   "likes": 17432,
-   "engagement_replies": 4818,
+   "likes": 18075,
+   "engagement_replies": 4870,
    "reset": 1,
    "banked": 0
   },
@@ -1103,8 +1103,17 @@
    "date": "2026-12-21",
    "posts": 2,
    "replies": 1,
-   "likes": 19946,
-   "engagement_replies": 3265,
+   "likes": 24768,
+   "engagement_replies": 3751,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-22",
+   "posts": 3,
+   "replies": 1,
+   "likes": 10691,
+   "engagement_replies": 1470,
    "reset": 0,
    "banked": 0
   }
@@ -1114,244 +1123,100 @@
    {
     "term": "astra",
     "kind": "word",
-    "count_7d": 6,
-    "count_28d_before": 26,
-    "lift": 0.27,
-    "docs": 6,
-    "share": 0.0178,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
+    "count_7d": 5,
+    "count_28d_before": 27,
+    "lift": 0.52,
+    "docs": 5,
+    "share": 0.0211,
+    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+    "sample_ts": "2026-12-15T20:57:22Z"
+   },
+   {
+    "term": "persistent",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 2,
+    "lift": 2.59,
+    "docs": 3,
+    "share": 0.0169,
+    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+    "sample_ts": "2026-12-15T20:57:22Z"
    },
    {
     "term": "gpt",
     "kind": "word",
-    "count_7d": 5,
-    "count_28d_before": 24,
-    "lift": 0.13,
-    "docs": 5,
-    "share": 0.0148,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
-   },
-   {
-    "term": "persistent",
-    "kind": "word",
     "count_7d": 4,
-    "count_28d_before": 2,
-    "lift": 2.36,
-    "docs": 3,
-    "share": 0.0118,
+    "count_28d_before": 25,
+    "lift": 0.33,
+    "docs": 4,
+    "share": 0.0169,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
-   },
-   {
-    "term": "skydive",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 0,
-    "lift": 2.81,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Skydive",
-    "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
-    "sample_ts": "2026-12-14T19:23:12Z"
-   },
-   {
-    "term": "chat",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 2,
-    "lift": 2.0,
-    "docs": 2,
-    "share": 0.0089,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
-   },
-   {
-    "term": "compute",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 2,
-    "lift": 2.0,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
-    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
-    "sample_ts": "2026-12-14T19:27:14Z"
-   },
-   {
-    "term": "fast",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 1.48,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Livestream at 11am PST. Something fast.",
-    "sample_url": "https://x.com/thsottiaux/status/2132542840286879982",
-    "sample_ts": "2026-12-14T18:26:48Z"
-   },
-   {
-    "term": "plans",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 6,
-    "lift": 1.1,
-    "docs": 2,
-    "share": 0.0089,
-    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
-    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
-    "sample_ts": "2026-12-14T19:27:14Z"
-   },
-   {
-    "term": "pro",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 7,
-    "lift": 0.95,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Rolling out to Pro today, and Plus and Business over the next few days.",
-    "sample_url": "https://x.com/thsottiaux/status/2132540379354513494",
-    "sample_ts": "2026-12-14T18:17:01Z"
    }
   ],
   "surge": [
    {
-    "term": "skydive",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 0,
-    "lift": 2.81,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Skydive",
-    "sample_url": "https://x.com/thsottiaux/status/2132557034906361913",
-    "sample_ts": "2026-12-14T19:23:12Z"
-   },
-   {
     "term": "persistent",
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 2,
-    "lift": 2.36,
+    "lift": 2.59,
     "docs": 3,
-    "share": 0.0118,
+    "share": 0.0169,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
-   },
-   {
-    "term": "chat",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 2,
-    "lift": 2.0,
-    "docs": 2,
-    "share": 0.0089,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
-   },
-   {
-    "term": "compute",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 2,
-    "lift": 2.0,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
-    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
-    "sample_ts": "2026-12-14T19:27:14Z"
    },
    {
     "term": "persistent mode",
     "kind": "phrase",
     "count_7d": 2,
     "count_28d_before": 2,
-    "lift": 1.51,
+    "lift": 1.74,
     "docs": 2,
-    "share": 0.0059,
+    "share": 0.0084,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
    },
    {
-    "term": "fast",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 4,
-    "lift": 1.48,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Livestream at 11am PST. Something fast.",
-    "sample_url": "https://x.com/thsottiaux/status/2132542840286879982",
-    "sample_ts": "2026-12-14T18:26:48Z"
-   },
-   {
-    "term": "plans",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 6,
-    "lift": 1.1,
-    "docs": 2,
-    "share": 0.0089,
-    "sample": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
-    "sample_url": "https://x.com/thsottiaux/status/2132558049995010532",
-    "sample_ts": "2026-12-14T19:27:14Z"
-   },
-   {
-    "term": "pro",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 7,
-    "lift": 0.95,
-    "docs": 3,
-    "share": 0.0089,
-    "sample": "Rolling out to Pro today, and Plus and Business over the next few days.",
-    "sample_url": "https://x.com/thsottiaux/status/2132540379354513494",
-    "sample_ts": "2026-12-14T18:17:01Z"
-   },
-   {
     "term": "gpt astra",
     "kind": "phrase",
-    "count_7d": 5,
-    "count_28d_before": 19,
-    "lift": 0.43,
-    "docs": 5,
-    "share": 0.0148,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
+    "count_7d": 4,
+    "count_28d_before": 20,
+    "lift": 0.6,
+    "docs": 4,
+    "share": 0.0169,
+    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+    "sample_ts": "2026-12-15T20:57:22Z"
    },
    {
     "term": "astra",
     "kind": "word",
-    "count_7d": 6,
-    "count_28d_before": 26,
-    "lift": 0.27,
-    "docs": 6,
-    "share": 0.0178,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
+    "count_7d": 5,
+    "count_28d_before": 27,
+    "lift": 0.52,
+    "docs": 5,
+    "share": 0.0211,
+    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+    "sample_ts": "2026-12-15T20:57:22Z"
    },
    {
     "term": "gpt",
     "kind": "word",
-    "count_7d": 5,
-    "count_28d_before": 24,
-    "lift": 0.13,
-    "docs": 5,
-    "share": 0.0148,
-    "sample": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is ",
-    "sample_url": "https://x.com/thsottiaux/status/2132540349994438860",
-    "sample_ts": "2026-12-14T18:16:54Z"
+    "count_7d": 4,
+    "count_28d_before": 25,
+    "lift": 0.33,
+    "docs": 4,
+    "share": 0.0169,
+    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+    "sample_ts": "2026-12-15T20:57:22Z"
    }
   ]
  },
@@ -1377,7 +1242,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 38.4
+    "age_hours": 45.8
    },
    {
     "id": "2134413765903069224",
@@ -1393,7 +1258,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 40.8
+    "age_hours": 48.3
    },
    {
     "id": "2132328102026199477",
@@ -1408,7 +1273,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 178.9
+    "age_hours": 186.4
    },
    {
     "id": "2132228712339001574",
@@ -1423,7 +1288,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 185.5
+    "age_hours": 193.0
    },
    {
     "id": "2132177882277662828",
@@ -1438,7 +1303,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 188.9
+    "age_hours": 196.4
    },
    {
     "id": "2131850404975788448",
@@ -1453,7 +1318,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 210.6
+    "age_hours": 218.0
    },
    {
     "id": "2131631435949961222",
@@ -1468,7 +1333,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 225.1
+    "age_hours": 232.5
    },
    {
     "id": "2131602423676641488",
@@ -1484,7 +1349,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 227.0
+    "age_hours": 234.5
    },
    {
     "id": "2131498097675243777",
@@ -1499,7 +1364,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 233.9
+    "age_hours": 241.4
    },
    {
     "id": "2131473806346813510",
@@ -1514,7 +1379,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 235.5
+    "age_hours": 243.0
    },
    {
     "id": "2131467464085262744",
@@ -1529,7 +1394,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 235.9
+    "age_hours": 243.4
    }
   ]
  },
@@ -1541,7 +1406,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-21T15:09:46+00:00",
+    "at": "2026-12-21T22:37:56+00:00",
     "ok": true,
     "fetched": 54,
     "cached": 0,
@@ -1549,10 +1414,10 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-21T15:09:46+00:00"
+    "last_ok": "2026-12-21T22:37:56+00:00"
    },
    "feed": {
-    "at": "2026-12-21T15:09:46+00:00",
+    "at": "2026-12-21T22:37:56+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1560,24 +1425,31 @@
     "error": null,
     "total": 74,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-21T15:09:46+00:00"
+    "last_ok": "2026-12-21T22:37:56+00:00"
    },
    "pipeline": {
-    "at": "2026-12-21T15:08:58+00:00",
+    "at": "2026-12-21T22:37:05+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-21T15:08:58+00:00"
+    "last_ok": "2026-12-21T22:37:05+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-21T15:09:46+00:00",
+   "checked_at": "2026-12-21T22:37:56+00:00",
    "channels": [],
    "configured": false,
-   "pending": 0,
-   "undelivered_7d": 4,
+   "pending": 1,
+   "undelivered_7d": 5,
    "last_sent": null,
    "recent": [
+    {
+     "title": "24 小时重置概率升至 31%",
+     "kind": "probability",
+     "created_at": "2026-12-21T22:37:56+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "检测到全局重置",
      "kind": "reset",
@@ -1612,25 +1484,10 @@
      "created_at": "2026-12-13T21:28:33+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "检测到全局重置",
-     "kind": "reset",
-     "created_at": "2026-12-12T10:33:14+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-18T21:56:10+00:00",
-    "mode": "full",
-    "seconds": 58.2,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-19T05:05:31+00:00",
     "mode": "full",
@@ -1747,6 +1604,14 @@
     "at": "2026-12-21T15:08:58+00:00",
     "mode": "full",
     "seconds": 47.8,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-21T22:37:05+00:00",
+    "mode": "full",
+    "seconds": 50.6,
     "ok": true,
     "failed": [],
     "warnings": []
