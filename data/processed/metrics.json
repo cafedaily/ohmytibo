@@ -1,34 +1,46 @@
 {
- "generated_at": "2026-12-22T06:41:34.546072+00:00",
- "generated_at_local": "2026-12-22 14:41",
+ "generated_at": "2026-12-22T10:46:13.566789+00:00",
+ "generated_at_local": "2026-12-22 18:46",
  "timezone": "UTC+8",
- "posts": 1129,
- "replies": 816,
+ "posts": 1134,
+ "replies": 821,
  "days_covered": 116,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-22T06:31:53Z",
+ "last_post": "2026-12-22T07:01:48Z",
  "resets_tracked": 42,
- "p_24h": 0.2973,
- "p_48h": 0.4676,
- "modal_reset_at": "2026-12-22T06:41:34.546072+00:00",
+ "p_24h": 0.2877,
+ "p_48h": 0.4456,
+ "modal_reset_at": "2026-12-23T04:46:13.566789+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0903,
+  "brier": 0.0939,
   "brier_baseline": 0.0826,
-  "logloss": 0.3365,
+  "logloss": 0.349,
   "logloss_baseline": 0.3046,
-  "skill": -0.105,
+  "skill": -0.146,
   "base_rate": 0.0909
  },
  "top_terms": [
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 5,
+   "count_7d": 8,
    "count_28d_before": 27,
-   "lift": 0.35,
-   "docs": 5,
-   "share": 0.0185,
+   "lift": 0.72,
+   "docs": 8,
+   "share": 0.0242,
+   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+   "sample_ts": "2026-12-15T20:57:22Z"
+  },
+  {
+   "term": "gpt",
+   "kind": "word",
+   "count_7d": 6,
+   "count_28d_before": 25,
+   "lift": 0.43,
+   "docs": 6,
+   "share": 0.0182,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -38,21 +50,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 2.52,
+   "lift": 2.41,
    "docs": 3,
-   "share": 0.0148,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
-  },
-  {
-   "term": "gpt",
-   "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 25,
-   "lift": 0.16,
-   "docs": 4,
-   "share": 0.0148,
+   "share": 0.0121,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -64,9 +64,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 2,
-   "lift": 2.52,
+   "lift": 2.41,
    "docs": 3,
-   "share": 0.0148,
+   "share": 0.0121,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -76,21 +76,9 @@
    "kind": "phrase",
    "count_7d": 2,
    "count_28d_before": 2,
-   "lift": 1.67,
+   "lift": 1.57,
    "docs": 2,
-   "share": 0.0074,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
-  },
-  {
-   "term": "gpt astra",
-   "kind": "phrase",
-   "count_7d": 4,
-   "count_28d_before": 20,
-   "lift": 0.43,
-   "docs": 4,
-   "share": 0.0148,
+   "share": 0.0061,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -98,11 +86,23 @@
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 5,
+   "count_7d": 8,
    "count_28d_before": 27,
-   "lift": 0.35,
+   "lift": 0.72,
+   "docs": 8,
+   "share": 0.0242,
+   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
+   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
+   "sample_ts": "2026-12-15T20:57:22Z"
+  },
+  {
+   "term": "gpt astra",
+   "kind": "phrase",
+   "count_7d": 5,
+   "count_28d_before": 20,
+   "lift": 0.48,
    "docs": 5,
-   "share": 0.0185,
+   "share": 0.0152,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -110,11 +110,11 @@
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 4,
+   "count_7d": 6,
    "count_28d_before": 25,
-   "lift": 0.16,
-   "docs": 4,
-   "share": 0.0148,
+   "lift": 0.43,
+   "docs": 6,
+   "share": 0.0182,
    "sample": "Skydive + GPT-6.3 Astra in persistent mode",
    "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
    "sample_ts": "2026-12-15T20:57:22Z"
@@ -123,8 +123,8 @@
  "topics": [
   {
    "topic": "Models",
-   "posts": 34,
-   "share": 0.246,
+   "posts": 37,
+   "share": 0.262,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -145,8 +145,8 @@
   },
   {
    "topic": "Plans / pricing",
-   "posts": 17,
-   "share": 0.123,
+   "posts": 18,
+   "share": 0.128,
    "examples": [
     {
      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
@@ -168,7 +168,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 15,
-   "share": 0.109,
+   "share": 0.106,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -190,7 +190,7 @@
   {
    "topic": "Reset / quota",
    "posts": 14,
-   "share": 0.101,
+   "share": 0.099,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -212,7 +212,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 12,
-   "share": 0.087,
+   "share": 0.085,
    "examples": [
     {
      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
@@ -234,7 +234,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 4,
-   "share": 0.029,
+   "share": 0.028,
    "examples": [
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
@@ -256,7 +256,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 3,
-   "share": 0.022,
+   "share": 0.021,
    "examples": [
     {
      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
@@ -1308,17 +1308,17 @@
    "date": "2026-12-21",
    "posts": 2,
    "replies": 1,
-   "likes": 26199,
-   "engagement_replies": 3885,
+   "likes": 26533,
+   "engagement_replies": 3926,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2026-12-22",
-   "posts": 12,
-   "replies": 9,
-   "likes": 31667,
-   "engagement_replies": 4440,
+   "posts": 17,
+   "replies": 14,
+   "likes": 46292,
+   "engagement_replies": 6590,
    "reset": 0,
    "banked": 0
   }
