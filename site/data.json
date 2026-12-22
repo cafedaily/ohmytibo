@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-22T03:38:02.465980+00:00",
- "generated_local": "2026-12-22 11:38",
+ "generated_at": "2026-12-22T06:41:34.546072+00:00",
+ "generated_local": "2026-12-22 14:41",
  "forecast": {
-  "p_24h": 0.3078,
-  "p_48h": 0.491,
-  "p_72h": 0.5851,
-  "p_7d": 0.8458,
+  "p_24h": 0.2973,
+  "p_48h": 0.4676,
+  "p_72h": 0.5571,
+  "p_7d": 0.844,
   "last_reset": "2026-12-19T21:56:02+00:00",
   "last_reset_local": "2026-12-20 05:56",
-  "modal_reset_at": "2026-12-22T04:38:02.465980+00:00",
-  "modal_reset_local": "2026-12-22 12:38",
-  "hours_since_last_reset": 53.7,
+  "modal_reset_at": "2026-12-22T06:41:34.546072+00:00",
+  "modal_reset_local": "2026-12-22 14:41",
+  "hours_since_last_reset": 56.76,
   "reset_count": 42,
   "mean_gap_days": 4.51,
   "median_gap_days": 2.33,
   "recent_mean_gap_days": 9.28,
   "backtest": {
    "days": 44,
-   "brier": 0.0984,
+   "brier": 0.0903,
    "brier_baseline": 0.0826,
-   "logloss": 0.3647,
+   "logloss": 0.3365,
    "logloss_baseline": 0.3046,
-   "skill": -0.197,
+   "skill": -0.105,
    "base_rate": 0.0909
   },
   "weekly": [
    {
     "date": "2026-12-22",
-    "p": 0.2864
+    "p": 0.2078
    },
    {
     "date": "2026-12-23",
-    "p": 0.1942
+    "p": 0.2156
    },
    {
     "date": "2026-12-24",
-    "p": 0.0989
+    "p": 0.1098
    },
    {
     "date": "2026-12-25",
-    "p": 0.0552
+    "p": 0.0613
    },
    {
     "date": "2026-12-26",
-    "p": 0.0543
+    "p": 0.0603
    },
    {
     "date": "2026-12-27",
-    "p": 0.082
+    "p": 0.091
    },
    {
     "date": "2026-12-28",
-    "p": 0.0699
+    "p": 0.0775
    },
    {
     "date": "2026-12-29",
-    "p": 0.0447
+    "p": 0.0497
    },
    {
     "date": "2026-12-30",
-    "p": 0.0284
+    "p": 0.0315
    },
    {
     "date": "2026-12-31",
-    "p": 0.0144
+    "p": 0.016
    },
    {
     "date": "2027-01-01",
-    "p": 0.0008
+    "p": 0.0034
    }
   ],
   "pending_promise": null
@@ -1076,7 +1076,7 @@
    "date": "2026-12-18",
    "posts": 2,
    "replies": 0,
-   "likes": 15528,
+   "likes": 15530,
    "engagement_replies": 6416,
    "reset": 0,
    "banked": 0
@@ -1085,8 +1085,8 @@
    "date": "2026-12-19",
    "posts": 11,
    "replies": 7,
-   "likes": 56107,
-   "engagement_replies": 13188,
+   "likes": 56145,
+   "engagement_replies": 13195,
    "reset": 0,
    "banked": 0
   },
@@ -1094,8 +1094,8 @@
    "date": "2026-12-20",
    "posts": 8,
    "replies": 7,
-   "likes": 18075,
-   "engagement_replies": 4870,
+   "likes": 18117,
+   "engagement_replies": 4890,
    "reset": 1,
    "banked": 0
   },
@@ -1103,17 +1103,17 @@
    "date": "2026-12-21",
    "posts": 2,
    "replies": 1,
-   "likes": 25720,
-   "engagement_replies": 3852,
+   "likes": 26199,
+   "engagement_replies": 3885,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2026-12-22",
-   "posts": 6,
-   "replies": 4,
-   "likes": 21106,
-   "engagement_replies": 2468,
+   "posts": 12,
+   "replies": 9,
+   "likes": 31667,
+   "engagement_replies": 4440,
    "reset": 0,
    "banked": 0
   }
@@ -1125,9 +1125,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 27,
-    "lift": 0.46,
+    "lift": 0.35,
     "docs": 5,
-    "share": 0.0202,
+    "share": 0.0185,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1137,9 +1137,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 2,
-    "lift": 2.57,
+    "lift": 2.52,
     "docs": 3,
-    "share": 0.0161,
+    "share": 0.0148,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1149,9 +1149,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 25,
-    "lift": 0.27,
+    "lift": 0.16,
     "docs": 4,
-    "share": 0.0161,
+    "share": 0.0148,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1163,9 +1163,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 2,
-    "lift": 2.57,
+    "lift": 2.52,
     "docs": 3,
-    "share": 0.0161,
+    "share": 0.0148,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1175,9 +1175,9 @@
     "kind": "phrase",
     "count_7d": 2,
     "count_28d_before": 2,
-    "lift": 1.72,
+    "lift": 1.67,
     "docs": 2,
-    "share": 0.0081,
+    "share": 0.0074,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1187,9 +1187,9 @@
     "kind": "phrase",
     "count_7d": 4,
     "count_28d_before": 20,
-    "lift": 0.54,
+    "lift": 0.43,
     "docs": 4,
-    "share": 0.0161,
+    "share": 0.0148,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1199,9 +1199,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 27,
-    "lift": 0.46,
+    "lift": 0.35,
     "docs": 5,
-    "share": 0.0202,
+    "share": 0.0185,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1211,9 +1211,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 25,
-    "lift": 0.27,
+    "lift": 0.16,
     "docs": 4,
-    "share": 0.0161,
+    "share": 0.0148,
     "sample": "Skydive + GPT-6.3 Astra in persistent mode",
     "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
     "sample_ts": "2026-12-15T20:57:22Z"
@@ -1242,7 +1242,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 50.8
+    "age_hours": 53.9
    },
    {
     "id": "2134413765903069224",
@@ -1258,7 +1258,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 53.3
+    "age_hours": 56.3
    },
    {
     "id": "2132328102026199477",
@@ -1273,7 +1273,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 191.4
+    "age_hours": 194.5
    },
    {
     "id": "2132228712339001574",
@@ -1288,7 +1288,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 198.0
+    "age_hours": 201.1
    },
    {
     "id": "2132177882277662828",
@@ -1303,7 +1303,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 201.4
+    "age_hours": 204.4
    },
    {
     "id": "2131850404975788448",
@@ -1318,7 +1318,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 223.0
+    "age_hours": 226.1
    },
    {
     "id": "2131631435949961222",
@@ -1333,7 +1333,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 237.5
+    "age_hours": 240.6
    },
    {
     "id": "2131602423676641488",
@@ -1349,7 +1349,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 239.5
+    "age_hours": 242.5
    },
    {
     "id": "2131498097675243777",
@@ -1364,7 +1364,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 246.4
+    "age_hours": 249.4
    },
    {
     "id": "2131473806346813510",
@@ -1379,7 +1379,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 248.0
+    "age_hours": 251.0
    },
    {
     "id": "2131467464085262744",
@@ -1394,7 +1394,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 248.4
+    "age_hours": 251.5
    }
   ]
  },
@@ -1406,18 +1406,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-22T03:38:02+00:00",
+    "at": "2026-12-22T06:41:34+00:00",
     "ok": true,
-    "fetched": 2,
+    "fetched": 54,
     "cached": 0,
-    "empty": 0,
+    "empty": 7,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22T03:38:02+00:00"
+    "last_ok": "2026-12-22T06:41:34+00:00"
    },
    "feed": {
-    "at": "2026-12-22T03:38:02+00:00",
+    "at": "2026-12-22T06:41:34+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1425,18 +1425,18 @@
     "error": null,
     "total": 74,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22T03:38:02+00:00"
+    "last_ok": "2026-12-22T06:41:34+00:00"
    },
    "pipeline": {
-    "at": "2026-12-22T03:38:00+00:00",
+    "at": "2026-12-22T06:40:42+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22T03:38:00+00:00"
+    "last_ok": "2026-12-22T06:40:42+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-22T03:38:02+00:00",
+   "checked_at": "2026-12-22T06:41:34+00:00",
    "channels": [],
    "configured": false,
    "pending": 1,
@@ -1488,14 +1488,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-19T06:57:53+00:00",
-    "mode": "fast",
-    "seconds": 2.6,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-19T11:58:58+00:00",
     "mode": "full",
@@ -1611,7 +1603,15 @@
    {
     "at": "2026-12-22T03:38:00+00:00",
     "mode": "fast",
-    "seconds": 2.3,
+    "seconds": 2.4,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-22T06:40:42+00:00",
+    "mode": "full",
+    "seconds": 52.5,
     "ok": true,
     "failed": [],
     "warnings": []
