@@ -4,109 +4,97 @@
   {
    "term": "persistent",
    "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 2,
-   "lift": 2.41,
-   "docs": 3,
-   "share": 0.0121,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
-  },
-  {
-   "term": "persistent mode",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 2,
-   "lift": 1.57,
+   "count_7d": 3,
+   "count_28d_before": 3,
+   "lift": 1.79,
    "docs": 2,
-   "share": 0.0061,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
+   "share": 0.0094,
+   "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
+   "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
+   "sample_ts": "2026-12-18T19:58:20Z"
   },
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 8,
+   "count_7d": 7,
    "count_28d_before": 27,
-   "lift": 0.72,
-   "docs": 8,
-   "share": 0.0242,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
-  },
-  {
-   "term": "gpt astra",
-   "kind": "phrase",
-   "count_7d": 5,
-   "count_28d_before": 20,
-   "lift": 0.48,
-   "docs": 5,
-   "share": 0.0152,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
+   "lift": 0.55,
+   "docs": 7,
+   "share": 0.0219,
+   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
+   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
+   "sample_ts": "2026-12-18T19:31:07Z"
   },
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 25,
-   "lift": 0.43,
-   "docs": 6,
-   "share": 0.0182,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
+   "count_7d": 5,
+   "count_28d_before": 24,
+   "lift": 0.26,
+   "docs": 5,
+   "share": 0.0157,
+   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
+   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
+   "sample_ts": "2026-12-18T19:31:07Z"
+  },
+  {
+   "term": "gpt astra",
+   "kind": "phrase",
+   "count_7d": 4,
+   "count_28d_before": 21,
+   "lift": 0.14,
+   "docs": 4,
+   "share": 0.0125,
+   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
+   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
+   "sample_ts": "2026-12-18T19:31:07Z"
   }
  ],
  "top": [
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 8,
+   "count_7d": 7,
    "count_28d_before": 27,
-   "lift": 0.72,
-   "docs": 8,
-   "share": 0.0242,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
+   "lift": 0.55,
+   "docs": 7,
+   "share": 0.0219,
+   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
+   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
+   "sample_ts": "2026-12-18T19:31:07Z"
   },
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 25,
-   "lift": 0.43,
-   "docs": 6,
-   "share": 0.0182,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
+   "count_7d": 5,
+   "count_28d_before": 24,
+   "lift": 0.26,
+   "docs": 5,
+   "share": 0.0157,
+   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
+   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
+   "sample_ts": "2026-12-18T19:31:07Z"
   },
   {
    "term": "persistent",
    "kind": "word",
-   "count_7d": 4,
-   "count_28d_before": 2,
-   "lift": 2.41,
-   "docs": 3,
-   "share": 0.0121,
-   "sample": "Skydive + GPT-6.3 Astra in persistent mode",
-   "sample_url": "https://x.com/thsottiaux/status/2132943121143239029",
-   "sample_ts": "2026-12-15T20:57:22Z"
+   "count_7d": 3,
+   "count_28d_before": 3,
+   "lift": 1.79,
+   "docs": 2,
+   "share": 0.0094,
+   "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
+   "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
+   "sample_ts": "2026-12-18T19:58:20Z"
   }
  ],
- "tokens_recent": 330,
- "tokens_base": 1915,
+ "tokens_recent": 319,
+ "tokens_base": 1870,
  "topics": [
   {
    "topic": "Models",
    "posts": 37,
-   "share": 0.262,
+   "share": 0.261,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -128,7 +116,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 18,
-   "share": 0.128,
+   "share": 0.127,
    "examples": [
     {
      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
@@ -284,37 +272,7 @@
    "total": 3
   },
   {
-   "handle": "ChatGPT",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Xentrilo",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_samirism",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "PENGYWAN",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "snowmaker",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "s_streichsbier",
+   "handle": "simonw",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -326,61 +284,7 @@
    "total": 2
   },
   {
-   "handle": "bcherny",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Nonsolay",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_jayyy18_13k",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "heyraj__",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "niodev_",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "mert_gulsun",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_philschmid",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "simonw",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "DaxiaZ92304",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "chrisalbon",
+   "handle": "amorriscode",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -392,7 +296,7 @@
    "total": 2
   },
   {
-   "handle": "iambenslater",
+   "handle": "s_streichsbier",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -404,7 +308,91 @@
    "total": 2
   },
   {
+   "handle": "Nonsolay",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "danyay",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "wan73184085",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "Dimillian",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "PENGYWAN",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "niodev_",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "snowmaker",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ChatGPT",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "iambenslater",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "chrisalbon",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Xentrilo",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kloss_xyz",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "bcherny",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "DaxiaZ92304",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -431,10 +419,10 @@
   {
    "week": 1,
    "label": "7天前",
-   "reset": 6,
+   "reset": 5,
    "resets": 0,
    "reseted": 0,
-   "banked": 3,
+   "banked": 2,
    "eod": 1,
    "propagate": 1,
    "propagated": 0,
@@ -448,10 +436,10 @@
   {
    "week": 2,
    "label": "14天前",
-   "reset": 2,
+   "reset": 3,
    "resets": 1,
    "reseted": 0,
-   "banked": 2,
+   "banked": 3,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
@@ -477,23 +465,6 @@
    "limits": 2,
    "vote": 0,
    "day": 6,
-   "series": 0
-  },
-  {
-   "week": 4,
-   "label": "28天前",
-   "reset": 0,
-   "resets": 0,
-   "reseted": 0,
-   "banked": 0,
-   "eod": 0,
-   "propagate": 0,
-   "propagated": 0,
-   "usage": 1,
-   "limit": 0,
-   "limits": 0,
-   "vote": 0,
-   "day": 1,
    "series": 0
   }
  ],
