@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23T13:44:06.372084+00:00",
- "generated_local": "2026-12-23 21:44",
+ "generated_at": "2026-12-23T20:40:17.932280+00:00",
+ "generated_local": "2026-12-24 04:40",
  "forecast": {
-  "p_24h": 0.2173,
-  "p_48h": 0.3359,
-  "p_72h": 0.4291,
-  "p_7d": 0.8353,
+  "p_24h": 0.203,
+  "p_48h": 0.3155,
+  "p_72h": 0.4133,
+  "p_7d": 0.8346,
   "last_reset": "2026-12-19T21:56:02+00:00",
   "last_reset_local": "2026-12-20 05:56",
-  "modal_reset_at": "2026-12-24T04:44:06.372084+00:00",
-  "modal_reset_local": "2026-12-24 12:44",
-  "hours_since_last_reset": 87.8,
+  "modal_reset_at": "2026-12-24T04:40:17.932280+00:00",
+  "modal_reset_local": "2026-12-24 12:40",
+  "hours_since_last_reset": 94.74,
   "reset_count": 42,
   "mean_gap_days": 4.51,
   "median_gap_days": 2.33,
@@ -27,47 +27,47 @@
   "weekly": [
    {
     "date": "2026-12-23",
-    "p": 0.1078
+    "p": 0.0573
    },
    {
     "date": "2026-12-24",
-    "p": 0.1672
+    "p": 0.1767
    },
    {
     "date": "2026-12-25",
-    "p": 0.0952
+    "p": 0.1006
    },
    {
     "date": "2026-12-26",
-    "p": 0.0937
+    "p": 0.099
    },
    {
     "date": "2026-12-27",
-    "p": 0.1413
+    "p": 0.1493
    },
    {
     "date": "2026-12-28",
-    "p": 0.1204
+    "p": 0.1273
    },
    {
     "date": "2026-12-29",
-    "p": 0.0771
+    "p": 0.0815
    },
    {
     "date": "2026-12-30",
-    "p": 0.0489
+    "p": 0.0516
    },
    {
     "date": "2026-12-31",
-    "p": 0.0248
+    "p": 0.0262
    },
    {
     "date": "2027-01-01",
-    "p": 0.014
+    "p": 0.0148
    },
    {
     "date": "2027-01-02",
-    "p": 0.0128
+    "p": 0.0171
    }
   ],
   "pending_promise": null
@@ -1094,8 +1094,8 @@
    "date": "2026-12-20",
    "posts": 8,
    "replies": 7,
-   "likes": 18183,
-   "engagement_replies": 4926,
+   "likes": 18651,
+   "engagement_replies": 4992,
    "reset": 1,
    "banked": 0
   },
@@ -1103,8 +1103,8 @@
    "date": "2026-12-21",
    "posts": 2,
    "replies": 1,
-   "likes": 27546,
-   "engagement_replies": 4022,
+   "likes": 27583,
+   "engagement_replies": 4033,
    "reset": 0,
    "banked": 0
   },
@@ -1112,8 +1112,8 @@
    "date": "2026-12-22",
    "posts": 17,
    "replies": 14,
-   "likes": 65900,
-   "engagement_replies": 9167,
+   "likes": 66951,
+   "engagement_replies": 9300,
    "reset": 0,
    "banked": 0
   },
@@ -1121,8 +1121,17 @@
    "date": "2026-12-23",
    "posts": 5,
    "replies": 4,
-   "likes": 17416,
-   "engagement_replies": 5196,
+   "likes": 21259,
+   "engagement_replies": 6042,
+   "reset": 0,
+   "banked": 0
+  },
+  {
+   "date": "2026-12-24",
+   "posts": 3,
+   "replies": 1,
+   "likes": 772,
+   "engagement_replies": 225,
    "reset": 0,
    "banked": 0
   }
@@ -1134,9 +1143,9 @@
     "kind": "word",
     "count_7d": 8,
     "count_28d_before": 26,
-    "lift": 0.6,
+    "lift": 0.53,
     "docs": 8,
-    "share": 0.0246,
+    "share": 0.0235,
     "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
     "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
     "sample_ts": "2026-12-18T19:31:07Z"
@@ -1146,9 +1155,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 23,
-    "lift": 0.13,
+    "lift": 0.06,
     "docs": 5,
-    "share": 0.0154,
+    "share": 0.0147,
     "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
     "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
     "sample_ts": "2026-12-18T19:31:07Z"
@@ -1158,9 +1167,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 1.68,
+    "lift": 1.64,
     "docs": 2,
-    "share": 0.0092,
+    "share": 0.0088,
     "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
     "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
     "sample_ts": "2026-12-18T19:58:20Z"
@@ -1170,9 +1179,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 12,
-    "lift": 0.29,
+    "lift": 0.23,
     "docs": 3,
-    "share": 0.0092,
+    "share": 0.0088,
     "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
     "sample_url": "https://x.com/thsottiaux/status/2134009075126161575",
     "sample_ts": "2026-12-18T19:33:06Z"
@@ -1184,9 +1193,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 1.68,
+    "lift": 1.64,
     "docs": 2,
-    "share": 0.0092,
+    "share": 0.0088,
     "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
     "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
     "sample_ts": "2026-12-18T19:58:20Z"
@@ -1196,9 +1205,9 @@
     "kind": "word",
     "count_7d": 8,
     "count_28d_before": 26,
-    "lift": 0.6,
+    "lift": 0.53,
     "docs": 8,
-    "share": 0.0246,
+    "share": 0.0235,
     "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
     "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
     "sample_ts": "2026-12-18T19:31:07Z"
@@ -1208,9 +1217,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 12,
-    "lift": 0.29,
+    "lift": 0.23,
     "docs": 3,
-    "share": 0.0092,
+    "share": 0.0088,
     "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
     "sample_url": "https://x.com/thsottiaux/status/2134009075126161575",
     "sample_ts": "2026-12-18T19:33:06Z"
@@ -1220,9 +1229,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 23,
-    "lift": 0.13,
+    "lift": 0.06,
     "docs": 5,
-    "share": 0.0154,
+    "share": 0.0147,
     "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
     "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
     "sample_ts": "2026-12-18T19:31:07Z"
@@ -1232,9 +1241,9 @@
     "kind": "phrase",
     "count_7d": 4,
     "count_28d_before": 21,
-    "lift": -0.04,
+    "lift": -0.11,
     "docs": 4,
-    "share": 0.0123,
+    "share": 0.0117,
     "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
     "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
     "sample_ts": "2026-12-18T19:31:07Z"
@@ -1263,7 +1272,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 84.9
+    "age_hours": 91.9
    },
    {
     "id": "2134413765903069224",
@@ -1279,7 +1288,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 87.4
+    "age_hours": 94.3
    },
    {
     "id": "2132328102026199477",
@@ -1294,7 +1303,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 225.5
+    "age_hours": 232.4
    },
    {
     "id": "2132228712339001574",
@@ -1309,7 +1318,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 232.1
+    "age_hours": 239.0
    },
    {
     "id": "2132177882277662828",
@@ -1324,7 +1333,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 235.5
+    "age_hours": 242.4
    },
    {
     "id": "2131850404975788448",
@@ -1339,7 +1348,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 257.1
+    "age_hours": 264.1
    },
    {
     "id": "2131631435949961222",
@@ -1354,7 +1363,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 271.6
+    "age_hours": 278.6
    },
    {
     "id": "2131602423676641488",
@@ -1370,7 +1379,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 273.6
+    "age_hours": 280.5
    },
    {
     "id": "2131498097675243777",
@@ -1385,7 +1394,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 280.5
+    "age_hours": 287.4
    },
    {
     "id": "2131473806346813510",
@@ -1400,7 +1409,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 282.1
+    "age_hours": 289.0
    },
    {
     "id": "2131467464085262744",
@@ -1415,7 +1424,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 282.5
+    "age_hours": 289.4
    }
   ]
  },
@@ -1427,7 +1436,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-23T13:44:06+00:00",
+    "at": "2026-12-23T20:40:17+00:00",
     "ok": true,
     "fetched": 54,
     "cached": 0,
@@ -1435,10 +1444,10 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-23T13:44:06+00:00"
+    "last_ok": "2026-12-23T20:40:17+00:00"
    },
    "feed": {
-    "at": "2026-12-23T13:44:06+00:00",
+    "at": "2026-12-23T20:40:17+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1446,18 +1455,18 @@
     "error": null,
     "total": 74,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-23T13:44:06+00:00"
+    "last_ok": "2026-12-23T20:40:17+00:00"
    },
    "pipeline": {
-    "at": "2026-12-23T13:43:11+00:00",
+    "at": "2026-12-23T20:39:21+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-23T13:43:11+00:00"
+    "last_ok": "2026-12-23T20:39:21+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-23T13:44:06+00:00",
+   "checked_at": "2026-12-23T20:40:18+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1509,14 +1518,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-20T02:01:41+00:00",
-    "mode": "fast",
-    "seconds": 2.0,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-20T04:55:18+00:00",
     "mode": "full",
@@ -1633,6 +1634,14 @@
     "at": "2026-12-23T13:43:11+00:00",
     "mode": "full",
     "seconds": 55.2,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-23T20:39:21+00:00",
+    "mode": "full",
+    "seconds": 56.4,
     "ok": true,
     "failed": [],
     "warnings": []
