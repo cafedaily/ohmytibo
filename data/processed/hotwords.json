@@ -6,7 +6,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.71,
+   "lift": 1.68,
    "docs": 2,
    "share": 0.0092,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
@@ -18,7 +18,7 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 26,
-   "lift": 0.64,
+   "lift": 0.6,
    "docs": 8,
    "share": 0.0246,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -30,7 +30,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 12,
-   "lift": 0.33,
+   "lift": 0.29,
    "docs": 3,
    "share": 0.0092,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
@@ -42,7 +42,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 23,
-   "lift": 0.17,
+   "lift": 0.13,
    "docs": 5,
    "share": 0.0154,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -54,7 +54,7 @@
    "kind": "phrase",
    "count_7d": 4,
    "count_28d_before": 21,
-   "lift": -0.0,
+   "lift": -0.04,
    "docs": 4,
    "share": 0.0123,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -68,7 +68,7 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 26,
-   "lift": 0.64,
+   "lift": 0.6,
    "docs": 8,
    "share": 0.0246,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -80,7 +80,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 23,
-   "lift": 0.17,
+   "lift": 0.13,
    "docs": 5,
    "share": 0.0154,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -92,7 +92,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.71,
+   "lift": 1.68,
    "docs": 2,
    "share": 0.0092,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
@@ -104,7 +104,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 12,
-   "lift": 0.33,
+   "lift": 0.29,
    "docs": 3,
    "share": 0.0092,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
@@ -113,7 +113,7 @@
   }
  ],
  "tokens_recent": 325,
- "tokens_base": 1703,
+ "tokens_base": 1650,
  "topics": [
   {
    "topic": "Models",
@@ -302,61 +302,7 @@
    "total": 3
   },
   {
-   "handle": "bcherny",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "ChatGPT",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "amorriscode",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "simonw",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_jayyy18_13k",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "TimJayas",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "onuro",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Dimillian",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "chrisalbon",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "snowmaker",
+   "handle": "josusanmartin",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -368,19 +314,31 @@
    "total": 2
   },
   {
+   "handle": "_jayyy18_13k",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "danyay",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Justrandomsfuff",
+   "handle": "amorriscode",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "mylesBaiM",
+   "handle": "Xentrilo",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Jason",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -398,13 +356,43 @@
    "total": 2
   },
   {
-   "handle": "iambenslater",
+   "handle": "snowmaker",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "_samirism",
+   "handle": "chrisalbon",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ChatGPT",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "bcherny",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Dimillian",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "heyraj__",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "onuro",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -416,7 +404,19 @@
    "total": 2
   },
   {
-   "handle": "Jason",
+   "handle": "TimJayas",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "simonw",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_philschmid",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -460,10 +460,10 @@
   {
    "week": 2,
    "label": "14天前",
-   "reset": 3,
-   "resets": 1,
+   "reset": 2,
+   "resets": 0,
    "reseted": 0,
-   "banked": 3,
+   "banked": 2,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
@@ -477,10 +477,10 @@
   {
    "week": 3,
    "label": "21天前",
-   "reset": 3,
-   "resets": 2,
+   "reset": 4,
+   "resets": 3,
    "reseted": 0,
-   "banked": 4,
+   "banked": 5,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
