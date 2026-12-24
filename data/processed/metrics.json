@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T01:27:22.735366+00:00",
- "generated_at_local": "2026-12-24 09:27",
+ "generated_at": "2026-12-24T10:17:05.517129+00:00",
+ "generated_at_local": "2026-12-24 18:17",
  "timezone": "UTC+8",
  "posts": 1146,
  "replies": 828,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-24T00:24:54Z",
  "resets_tracked": 42,
- "p_24h": 0.1794,
- "p_48h": 0.2857,
- "modal_reset_at": "2026-12-24T04:27:22.735366+00:00",
+ "p_24h": 0.1478,
+ "p_48h": 0.2667,
+ "modal_reset_at": "2026-12-28T04:17:05.517129+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0986,
+  "brier": 0.095,
   "brier_baseline": 0.0826,
-  "logloss": 0.3651,
+  "logloss": 0.3518,
   "logloss_baseline": 0.3046,
-  "skill": -0.199,
+  "skill": -0.155,
   "base_rate": 0.0909
  },
  "top_terms": [
@@ -26,9 +26,9 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 25,
-   "lift": 0.34,
+   "lift": 0.48,
    "docs": 8,
-   "share": 0.02,
+   "share": 0.0217,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -38,33 +38,21 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 22,
-   "lift": -0.12,
+   "lift": 0.02,
    "docs": 5,
-   "share": 0.0125,
+   "share": 0.0136,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
-  },
-  {
-   "term": "game",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 0,
-   "lift": 2.81,
-   "docs": 3,
-   "share": 0.0075,
-   "sample": "@simonw Game is on",
-   "sample_url": "https://x.com/thsottiaux/status/2133468075425227139",
-   "sample_ts": "2026-12-17T07:43:21Z"
   },
   {
    "term": "persistent",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.49,
+   "lift": 1.58,
    "docs": 2,
-   "share": 0.0075,
+   "share": 0.0082,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
    "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
    "sample_ts": "2026-12-18T19:58:20Z"
@@ -74,9 +62,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 7,
-   "lift": 0.64,
+   "lift": 0.76,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.0082,
    "sample": "Alex, we have other users",
    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
    "sample_ts": "2026-12-20T00:48:08Z"
@@ -86,9 +74,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 12,
-   "lift": 0.01,
+   "lift": 0.13,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.0082,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
    "sample_url": "https://x.com/thsottiaux/status/2134009075126161575",
    "sample_ts": "2026-12-18T19:33:06Z"
@@ -96,25 +84,13 @@
  ],
  "surge_terms": [
   {
-   "term": "game",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 0,
-   "lift": 2.81,
-   "docs": 3,
-   "share": 0.0075,
-   "sample": "@simonw Game is on",
-   "sample_url": "https://x.com/thsottiaux/status/2133468075425227139",
-   "sample_ts": "2026-12-17T07:43:21Z"
-  },
-  {
    "term": "persistent",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.49,
+   "lift": 1.58,
    "docs": 2,
-   "share": 0.0075,
+   "share": 0.0082,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
    "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
    "sample_ts": "2026-12-18T19:58:20Z"
@@ -124,9 +100,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 7,
-   "lift": 0.64,
+   "lift": 0.76,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.0082,
    "sample": "Alex, we have other users",
    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
    "sample_ts": "2026-12-20T00:48:08Z"
@@ -136,9 +112,9 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 25,
-   "lift": 0.34,
+   "lift": 0.48,
    "docs": 8,
-   "share": 0.02,
+   "share": 0.0217,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -148,9 +124,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 12,
-   "lift": 0.01,
+   "lift": 0.13,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.0082,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
    "sample_url": "https://x.com/thsottiaux/status/2134009075126161575",
    "sample_ts": "2026-12-18T19:33:06Z"
@@ -160,9 +136,9 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 22,
-   "lift": -0.12,
+   "lift": 0.02,
    "docs": 5,
-   "share": 0.0125,
+   "share": 0.0136,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -172,9 +148,9 @@
    "kind": "phrase",
    "count_7d": 4,
    "count_28d_before": 20,
-   "lift": -0.28,
+   "lift": -0.15,
    "docs": 4,
-   "share": 0.01,
+   "share": 0.0109,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -184,7 +160,7 @@
   {
    "topic": "Models",
    "posts": 40,
-   "share": 0.263,
+   "share": 0.265,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -206,7 +182,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 18,
-   "share": 0.118,
+   "share": 0.119,
    "examples": [
     {
      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
@@ -228,7 +204,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 16,
-   "share": 0.105,
+   "share": 0.106,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -1377,8 +1353,8 @@
    "date": "2026-12-22",
    "posts": 17,
    "replies": 14,
-   "likes": 67148,
-   "engagement_replies": 9326,
+   "likes": 67281,
+   "engagement_replies": 9355,
    "reset": 0,
    "banked": 0
   },
@@ -1386,8 +1362,8 @@
    "date": "2026-12-23",
    "posts": 5,
    "replies": 4,
-   "likes": 22211,
-   "engagement_replies": 6164,
+   "likes": 23626,
+   "engagement_replies": 6350,
    "reset": 0,
    "banked": 0
   },
@@ -1395,8 +1371,8 @@
    "date": "2026-12-24",
    "posts": 7,
    "replies": 3,
-   "likes": 14205,
-   "engagement_replies": 2230,
+   "likes": 25476,
+   "engagement_replies": 3840,
    "reset": 0,
    "banked": 0
   }
