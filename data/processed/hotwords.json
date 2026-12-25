@@ -2,245 +2,155 @@
  "window_days": 7,
  "surge": [
   {
-   "term": "persistent",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 3,
-   "lift": 1.49,
-   "docs": 2,
-   "share": 0.0082,
-   "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
-   "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
-   "sample_ts": "2026-12-18T19:58:20Z"
-  },
-  {
    "term": "users",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.49,
+   "lift": 1.58,
    "docs": 3,
-   "share": 0.0082,
+   "share": 0.0091,
    "sample": "Alex, we have other users",
    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
    "sample_ts": "2026-12-20T00:48:08Z"
   },
   {
-   "term": "chatgpt",
+   "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 6,
-   "lift": 0.81,
+   "count_28d_before": 8,
+   "lift": 0.62,
    "docs": 3,
-   "share": 0.0082,
-   "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
-   "sample_url": "https://x.com/thsottiaux/status/2134009075126161575",
-   "sample_ts": "2026-12-18T19:33:06Z"
+   "share": 0.0091,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   },
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 8,
-   "count_28d_before": 25,
-   "lift": 0.34,
-   "docs": 8,
-   "share": 0.022,
-   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
-   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
-   "sample_ts": "2026-12-18T19:31:07Z"
+   "count_7d": 7,
+   "count_28d_before": 26,
+   "lift": 0.26,
+   "docs": 7,
+   "share": 0.0211,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   },
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 22,
-   "lift": -0.12,
-   "docs": 5,
-   "share": 0.0137,
-   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
-   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
-   "sample_ts": "2026-12-18T19:31:07Z"
+   "count_7d": 4,
+   "count_28d_before": 23,
+   "lift": -0.32,
+   "docs": 4,
+   "share": 0.0121,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   },
   {
    "term": "gpt astra",
    "kind": "phrase",
-   "count_7d": 4,
-   "count_28d_before": 20,
-   "lift": -0.28,
-   "docs": 4,
-   "share": 0.011,
-   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
-   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
-   "sample_ts": "2026-12-18T19:31:07Z"
+   "count_7d": 3,
+   "count_28d_before": 21,
+   "lift": -0.56,
+   "docs": 3,
+   "share": 0.0091,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   }
  ],
  "top": [
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 8,
-   "count_28d_before": 25,
-   "lift": 0.34,
-   "docs": 8,
-   "share": 0.022,
-   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
-   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
-   "sample_ts": "2026-12-18T19:31:07Z"
+   "count_7d": 7,
+   "count_28d_before": 26,
+   "lift": 0.26,
+   "docs": 7,
+   "share": 0.0211,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   },
   {
    "term": "gpt",
    "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 22,
-   "lift": -0.12,
-   "docs": 5,
-   "share": 0.0137,
-   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
-   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
-   "sample_ts": "2026-12-18T19:31:07Z"
-  },
-  {
-   "term": "persistent",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 3,
-   "lift": 1.49,
-   "docs": 2,
-   "share": 0.0082,
-   "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
-   "sample_url": "https://x.com/thsottiaux/status/2134015428137558171",
-   "sample_ts": "2026-12-18T19:58:20Z"
+   "count_7d": 4,
+   "count_28d_before": 23,
+   "lift": -0.32,
+   "docs": 4,
+   "share": 0.0121,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   },
   {
    "term": "users",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.49,
+   "lift": 1.58,
    "docs": 3,
-   "share": 0.0082,
+   "share": 0.0091,
    "sample": "Alex, we have other users",
    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
    "sample_ts": "2026-12-20T00:48:08Z"
   },
   {
-   "term": "chatgpt",
+   "term": "reset",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 6,
-   "lift": 0.81,
+   "count_28d_before": 8,
+   "lift": 0.62,
    "docs": 3,
-   "share": 0.0082,
-   "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
-   "sample_url": "https://x.com/thsottiaux/status/2134009075126161575",
-   "sample_ts": "2026-12-18T19:33:06Z"
+   "share": 0.0091,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
   }
  ],
- "tokens_recent": 364,
- "tokens_base": 1463,
+ "tokens_recent": 331,
+ "tokens_base": 1489,
  "topics": [
   {
    "topic": "Models",
-   "posts": 40,
-   "share": 0.267,
+   "posts": 37,
+   "share": 0.248,
    "examples": [
     {
-     "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
-     "url": "https://x.com/thsottiaux/status/2131467464085262744",
-     "ts": "2026-12-11T19:13:38Z"
+     "text": "@trq212 Le GPT 6.3",
+     "url": "https://x.com/thsottiaux/status/2131491465356619941",
+     "ts": "2026-12-11T20:49:01Z"
     },
     {
-     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
-     "url": "https://x.com/thsottiaux/status/2131473806346813510",
-     "ts": "2026-12-11T19:38:50Z"
+     "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launc",
+     "url": "https://x.com/thsottiaux/status/2131491903376175315",
+     "ts": "2026-12-11T20:50:45Z"
     },
     {
-     "text": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
-     "url": "https://x.com/thsottiaux/status/2131474038921089027",
-     "ts": "2026-12-11T19:39:46Z"
+     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
+     "url": "https://x.com/thsottiaux/status/2131494304573215049",
+     "ts": "2026-12-11T21:00:18Z"
     }
    ]
   },
   {
    "topic": "Plans / pricing",
-   "posts": 17,
-   "share": 0.113,
+   "posts": 15,
+   "share": 0.101,
    "examples": [
-    {
-     "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
-     "url": "https://x.com/thsottiaux/status/2131467464085262744",
-     "ts": "2026-12-11T19:13:38Z"
-    },
-    {
-     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
-     "url": "https://x.com/thsottiaux/status/2131473806346813510",
-     "ts": "2026-12-11T19:38:50Z"
-    },
     {
      "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
      "url": "https://x.com/thsottiaux/status/2131498097675243777",
      "ts": "2026-12-11T21:15:22Z"
-    }
-   ]
-  },
-  {
-   "topic": "Ship-or-reset series",
-   "posts": 16,
-   "share": 0.107,
-   "examples": [
-    {
-     "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
-     "url": "https://x.com/thsottiaux/status/2131467464085262744",
-     "ts": "2026-12-11T19:13:38Z"
     },
     {
-     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
-     "url": "https://x.com/thsottiaux/status/2131473806346813510",
-     "ts": "2026-12-11T19:38:50Z"
-    },
-    {
-     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
-     "url": "https://x.com/thsottiaux/status/2131494304573215049",
-     "ts": "2026-12-11T21:00:18Z"
-    }
-   ]
-  },
-  {
-   "topic": "Reset / quota",
-   "posts": 15,
-   "share": 0.1,
-   "examples": [
-    {
-     "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
-     "url": "https://x.com/thsottiaux/status/2131467464085262744",
-     "ts": "2026-12-11T19:13:38Z"
-    },
-    {
-     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
-     "url": "https://x.com/thsottiaux/status/2131473806346813510",
-     "ts": "2026-12-11T19:38:50Z"
-    },
-    {
-     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
-     "url": "https://x.com/thsottiaux/status/2131494304573215049",
-     "ts": "2026-12-11T21:00:18Z"
-    }
-   ]
-  },
-  {
-   "topic": "Codex / dev tooling",
-   "posts": 12,
-   "share": 0.08,
-   "examples": [
-    {
-     "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
-     "url": "https://x.com/thsottiaux/status/2131473806346813510",
-     "ts": "2026-12-11T19:38:50Z"
-    },
-    {
-     "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
-     "url": "https://x.com/thsottiaux/status/2131602423676641488",
-     "ts": "2026-12-12T04:09:55Z"
+     "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no p",
+     "url": "https://x.com/thsottiaux/status/2131634402371518654",
+     "ts": "2026-12-12T06:17:00Z"
     },
     {
      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
@@ -250,9 +160,75 @@
    ]
   },
   {
+   "topic": "Ship-or-reset series",
+   "posts": 15,
+   "share": 0.101,
+   "examples": [
+    {
+     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
+     "url": "https://x.com/thsottiaux/status/2131494304573215049",
+     "ts": "2026-12-11T21:00:18Z"
+    },
+    {
+     "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+     "url": "https://x.com/thsottiaux/status/2131602423676641488",
+     "ts": "2026-12-12T04:09:55Z"
+    },
+    {
+     "text": "@PawelHuryn Get Daybreak access",
+     "url": "https://x.com/thsottiaux/status/2131854610096943282",
+     "ts": "2026-12-12T20:52:01Z"
+    }
+   ]
+  },
+  {
+   "topic": "Reset / quota",
+   "posts": 14,
+   "share": 0.094,
+   "examples": [
+    {
+     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
+     "url": "https://x.com/thsottiaux/status/2131494304573215049",
+     "ts": "2026-12-11T21:00:18Z"
+    },
+    {
+     "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+     "url": "https://x.com/thsottiaux/status/2131498097675243777",
+     "ts": "2026-12-11T21:15:22Z"
+    },
+    {
+     "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+     "url": "https://x.com/thsottiaux/status/2131602423676641488",
+     "ts": "2026-12-12T04:09:55Z"
+    }
+   ]
+  },
+  {
+   "topic": "Codex / dev tooling",
+   "posts": 11,
+   "share": 0.074,
+   "examples": [
+    {
+     "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+     "url": "https://x.com/thsottiaux/status/2131602423676641488",
+     "ts": "2026-12-12T04:09:55Z"
+    },
+    {
+     "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
+     "url": "https://x.com/thsottiaux/status/2131814510151516209",
+     "ts": "2026-12-12T18:12:41Z"
+    },
+    {
+     "text": "@chooi_jeq Did you run it on fast on API?",
+     "url": "https://x.com/thsottiaux/status/2131853803913961561",
+     "ts": "2026-12-12T20:48:49Z"
+    }
+   ]
+  },
+  {
    "topic": "Growth / milestones",
    "posts": 5,
-   "share": 0.033,
+   "share": 0.034,
    "examples": [
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
@@ -297,9 +273,9 @@
  "mentions": [
   {
    "handle": "AdamHoltererer",
-   "replies": 4,
-   "named": 4,
-   "total": 8
+   "replies": 3,
+   "named": 3,
+   "total": 6
   },
   {
    "handle": "niodev_",
@@ -314,25 +290,25 @@
    "total": 3
   },
   {
-   "handle": "jsnnsa",
+   "handle": "wan73184085",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "onuro",
+   "handle": "snowmaker",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "adonis_singh",
+   "handle": "hydralabsai",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Dimillian",
+   "handle": "_samirism",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -344,31 +320,25 @@
    "total": 2
   },
   {
+   "handle": "_philschmid",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "josusanmartin",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Lumixlvow",
+   "handle": "PENGYWAN",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "kloss_xyz",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_jayyy18_13k",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "DaxiaZ92304",
+   "handle": "lucas_builds",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -386,25 +356,13 @@
    "total": 2
   },
   {
-   "handle": "Xentrilo",
+   "handle": "DaxiaZ92304",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "heyraj__",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "lucas_builds",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_samirism",
+   "handle": "danyay",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -416,31 +374,49 @@
    "total": 2
   },
   {
-   "handle": "_philschmid",
+   "handle": "jsnnsa",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "s_streichsbier",
+   "handle": "mylesBaiM",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "PENGYWAN",
+   "handle": "onuro",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "snowmaker",
+   "handle": "kloss_xyz",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "hydralabsai",
+   "handle": "Lumixlvow",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_jayyy18_13k",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "heyraj__",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Dimillian",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -450,14 +426,14 @@
   {
    "week": 0,
    "label": "最近7天",
-   "reset": 4,
+   "reset": 5,
    "resets": 1,
    "reseted": 0,
    "banked": 0,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 6,
+   "usage": 4,
    "limit": 2,
    "limits": 0,
    "vote": 0,
@@ -474,11 +450,11 @@
    "eod": 1,
    "propagate": 1,
    "propagated": 0,
-   "usage": 0,
+   "usage": 2,
    "limit": 0,
    "limits": 0,
    "vote": 0,
-   "day": 0,
+   "day": 1,
    "series": 0
   },
   {
@@ -501,7 +477,7 @@
   {
    "week": 3,
    "label": "21天前",
-   "reset": 4,
+   "reset": 3,
    "resets": 3,
    "reseted": 0,
    "banked": 6,
@@ -513,6 +489,23 @@
    "limits": 1,
    "vote": 0,
    "day": 3,
+   "series": 0
+  },
+  {
+   "week": 4,
+   "label": "28天前",
+   "reset": 1,
+   "resets": 0,
+   "reseted": 0,
+   "banked": 0,
+   "eod": 0,
+   "propagate": 0,
+   "propagated": 0,
+   "usage": 0,
+   "limit": 0,
+   "limits": 0,
+   "vote": 0,
+   "day": 0,
    "series": 0
   }
  ],

@@ -455,6 +455,18 @@
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
+  },
+  {
+   "key": "signal:2136547424890200433",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-26 03:39 · Reset lands before 1pm PST today. Hope you have a fabulous day.",
+   "url": "https://x.com/thsottiaux/status/2136547424890200433",
+   "created_at": "2026-12-25T20:28:58+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
   }
  ],
  "bootstrapped_at": "2026-10-21T09:09:31+00:00",
@@ -537,16 +549,24 @@
   "signal:2134162240869916889",
   "reset:2134162240869916889",
   "signal:2134413765903069224",
-  "p24:30:2026-12-19T21:56:02+00:00"
+  "p24:30:2026-12-19T21:56:02+00:00",
+  "signal:2136547424890200433"
  ],
  "summary": {
-  "checked_at": "2026-12-25T18:42:50+00:00",
+  "checked_at": "2026-12-25T20:28:58+00:00",
   "channels": [],
   "configured": false,
-  "pending": 0,
-  "undelivered_7d": 5,
+  "pending": 1,
+  "undelivered_7d": 6,
   "last_sent": null,
   "recent": [
+   {
+    "title": "重置信号 · 相关",
+    "kind": "signal",
+    "created_at": "2026-12-25T20:28:58+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
    {
     "title": "24 小时重置概率升至 31%",
     "kind": "probability",
@@ -579,13 +599,6 @@
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-19T06:57:55+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "24 小时重置概率升至 31%",
-    "kind": "probability",
-    "created_at": "2026-12-13T21:28:33+00:00",
     "status": "expired",
     "reason": "no_channel"
    }
