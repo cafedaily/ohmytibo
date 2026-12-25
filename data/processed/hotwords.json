@@ -6,7 +6,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.51,
+   "lift": 1.49,
    "docs": 2,
    "share": 0.0082,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
@@ -17,8 +17,8 @@
    "term": "users",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 4,
-   "lift": 1.25,
+   "count_28d_before": 3,
+   "lift": 1.49,
    "docs": 3,
    "share": 0.0082,
    "sample": "Alex, we have other users",
@@ -29,8 +29,8 @@
    "term": "chatgpt",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 0.67,
+   "count_28d_before": 6,
+   "lift": 0.81,
    "docs": 3,
    "share": 0.0082,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
@@ -42,9 +42,9 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 25,
-   "lift": 0.37,
+   "lift": 0.34,
    "docs": 8,
-   "share": 0.0219,
+   "share": 0.022,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -54,7 +54,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 22,
-   "lift": -0.09,
+   "lift": -0.12,
    "docs": 5,
    "share": 0.0137,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -66,7 +66,7 @@
    "kind": "phrase",
    "count_7d": 4,
    "count_28d_before": 20,
-   "lift": -0.25,
+   "lift": -0.28,
    "docs": 4,
    "share": 0.011,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -80,9 +80,9 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 25,
-   "lift": 0.37,
+   "lift": 0.34,
    "docs": 8,
-   "share": 0.0219,
+   "share": 0.022,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -92,7 +92,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 22,
-   "lift": -0.09,
+   "lift": -0.12,
    "docs": 5,
    "share": 0.0137,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -104,7 +104,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.51,
+   "lift": 1.49,
    "docs": 2,
    "share": 0.0082,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
@@ -115,8 +115,8 @@
    "term": "users",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 4,
-   "lift": 1.25,
+   "count_28d_before": 3,
+   "lift": 1.49,
    "docs": 3,
    "share": 0.0082,
    "sample": "Alex, we have other users",
@@ -127,8 +127,8 @@
    "term": "chatgpt",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 0.67,
+   "count_28d_before": 6,
+   "lift": 0.81,
    "docs": 3,
    "share": 0.0082,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
@@ -136,8 +136,8 @@
    "sample_ts": "2026-12-18T19:33:06Z"
   }
  ],
- "tokens_recent": 365,
- "tokens_base": 1503,
+ "tokens_recent": 364,
+ "tokens_base": 1463,
  "topics": [
   {
    "topic": "Models",
@@ -314,67 +314,31 @@
    "total": 3
   },
   {
-   "handle": "snowmaker",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Lumixlvow",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "mylesBaiM",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "DaxiaZ92304",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "ChatGPT",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "wan73184085",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kloss_xyz",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "Xentrilo",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Justrandomsfuff",
+   "handle": "iambenslater",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "lucas_builds",
+   "handle": "Dimillian",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "TimJayas",
+   "handle": "chrisalbon",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "wan73184085",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -392,7 +356,19 @@
    "total": 2
   },
   {
-   "handle": "_philschmid",
+   "handle": "kloss_xyz",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Lumixlvow",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "lucas_builds",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -404,13 +380,43 @@
    "total": 2
   },
   {
-   "handle": "onuro",
+   "handle": "hydralabsai",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "iambenslater",
+   "handle": "DaxiaZ92304",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "snowmaker",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ChatGPT",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_samirism",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "_philschmid",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "TimJayas",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -422,25 +428,19 @@
    "total": 2
   },
   {
+   "handle": "onuro",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "josusanmartin",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "hydralabsai",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "heyraj__",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Dimillian",
+   "handle": "danyay",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -529,7 +529,7 @@
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 2,
+   "day": 1,
    "series": 0
   }
  ],
