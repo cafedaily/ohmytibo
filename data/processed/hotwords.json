@@ -6,7 +6,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.58,
+   "lift": 1.51,
    "docs": 2,
    "share": 0.0082,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
@@ -17,8 +17,8 @@
    "term": "users",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 0.76,
+   "count_28d_before": 4,
+   "lift": 1.25,
    "docs": 3,
    "share": 0.0082,
    "sample": "Alex, we have other users",
@@ -26,23 +26,11 @@
    "sample_ts": "2026-12-20T00:48:08Z"
   },
   {
-   "term": "astra",
-   "kind": "word",
-   "count_7d": 8,
-   "count_28d_before": 25,
-   "lift": 0.48,
-   "docs": 8,
-   "share": 0.0217,
-   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
-   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
-   "sample_ts": "2026-12-18T19:31:07Z"
-  },
-  {
    "term": "chatgpt",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 12,
-   "lift": 0.13,
+   "count_28d_before": 7,
+   "lift": 0.67,
    "docs": 3,
    "share": 0.0082,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
@@ -50,13 +38,25 @@
    "sample_ts": "2026-12-18T19:33:06Z"
   },
   {
+   "term": "astra",
+   "kind": "word",
+   "count_7d": 8,
+   "count_28d_before": 25,
+   "lift": 0.37,
+   "docs": 8,
+   "share": 0.0219,
+   "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
+   "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
+   "sample_ts": "2026-12-18T19:31:07Z"
+  },
+  {
    "term": "gpt",
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 22,
-   "lift": 0.02,
+   "lift": -0.09,
    "docs": 5,
-   "share": 0.0136,
+   "share": 0.0137,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -66,9 +66,9 @@
    "kind": "phrase",
    "count_7d": 4,
    "count_28d_before": 20,
-   "lift": -0.15,
+   "lift": -0.25,
    "docs": 4,
-   "share": 0.0109,
+   "share": 0.011,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -80,9 +80,9 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 25,
-   "lift": 0.48,
+   "lift": 0.37,
    "docs": 8,
-   "share": 0.0217,
+   "share": 0.0219,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -92,9 +92,9 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 22,
-   "lift": 0.02,
+   "lift": -0.09,
    "docs": 5,
-   "share": 0.0136,
+   "share": 0.0137,
    "sample": "What would make your team or company insta switch to GPT-6.3 Astra?",
    "sample_url": "https://x.com/thsottiaux/status/2134008577266188647",
    "sample_ts": "2026-12-18T19:31:07Z"
@@ -104,7 +104,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.58,
+   "lift": 1.51,
    "docs": 2,
    "share": 0.0082,
    "sample": "@AdamHoltererer Persistent is persistent. Mild shock.",
@@ -115,8 +115,8 @@
    "term": "users",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 7,
-   "lift": 0.76,
+   "count_28d_before": 4,
+   "lift": 1.25,
    "docs": 3,
    "share": 0.0082,
    "sample": "Alex, we have other users",
@@ -127,8 +127,8 @@
    "term": "chatgpt",
    "kind": "word",
    "count_7d": 3,
-   "count_28d_before": 12,
-   "lift": 0.13,
+   "count_28d_before": 7,
+   "lift": 0.67,
    "docs": 3,
    "share": 0.0082,
    "sample": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
@@ -136,13 +136,13 @@
    "sample_ts": "2026-12-18T19:33:06Z"
   }
  ],
- "tokens_recent": 368,
- "tokens_base": 1639,
+ "tokens_recent": 365,
+ "tokens_base": 1503,
  "topics": [
   {
    "topic": "Models",
    "posts": 40,
-   "share": 0.265,
+   "share": 0.267,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -163,14 +163,9 @@
   },
   {
    "topic": "Plans / pricing",
-   "posts": 18,
-   "share": 0.119,
+   "posts": 17,
+   "share": 0.113,
    "examples": [
-    {
-     "text": "What else should we improvel? https://t.co/KntPA2mMe7",
-     "url": "https://x.com/thsottiaux/status/2131157105940038072",
-     "ts": "2026-12-10T22:40:23Z"
-    },
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
      "url": "https://x.com/thsottiaux/status/2131467464085262744",
@@ -180,13 +175,18 @@
      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
      "url": "https://x.com/thsottiaux/status/2131473806346813510",
      "ts": "2026-12-11T19:38:50Z"
+    },
+    {
+     "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+     "url": "https://x.com/thsottiaux/status/2131498097675243777",
+     "ts": "2026-12-11T21:15:22Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 16,
-   "share": 0.106,
+   "share": 0.107,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -208,7 +208,7 @@
   {
    "topic": "Reset / quota",
    "posts": 15,
-   "share": 0.099,
+   "share": 0.1,
    "examples": [
     {
      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understand",
@@ -230,7 +230,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 12,
-   "share": 0.079,
+   "share": 0.08,
    "examples": [
     {
      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access.",
@@ -304,8 +304,8 @@
   {
    "handle": "niodev_",
    "replies": 2,
-   "named": 2,
-   "total": 4
+   "named": 3,
+   "total": 5
   },
   {
    "handle": "ajambrosino",
@@ -314,19 +314,13 @@
    "total": 3
   },
   {
-   "handle": "jsnnsa",
+   "handle": "onuro",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "mylesBaiM",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_jayyy18_13k",
+   "handle": "Lumixlvow",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -338,73 +332,19 @@
    "total": 2
   },
   {
-   "handle": "heyraj__",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Xentrilo",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Dimillian",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "TimJayas",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Justrandomsfuff",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "PENGYWAN",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "DaxiaZ92304",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "hydralabsai",
+   "handle": "danyay",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "wan73184085",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_samirism",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "lucas_builds",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kloss_xyz",
+   "handle": "josusanmartin",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -416,7 +356,13 @@
    "total": 2
   },
   {
-   "handle": "s_streichsbier",
+   "handle": "TimJayas",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "wan73184085",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -428,19 +374,73 @@
    "total": 2
   },
   {
+   "handle": "_philschmid",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Xentrilo",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "s_streichsbier",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kloss_xyz",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Justrandomsfuff",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "chrisalbon",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "iambenslater",
+   "handle": "_samirism",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "_philschmid",
+   "handle": "_jayyy18_13k",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "mylesBaiM",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "PENGYWAN",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "hydralabsai",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "heyraj__",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -484,10 +484,10 @@
   {
    "week": 2,
    "label": "14天前",
-   "reset": 4,
+   "reset": 3,
    "resets": 0,
    "reseted": 0,
-   "banked": 4,
+   "banked": 3,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
@@ -501,10 +501,10 @@
   {
    "week": 3,
    "label": "21天前",
-   "reset": 3,
+   "reset": 4,
    "resets": 3,
    "reseted": 0,
-   "banked": 5,
+   "banked": 6,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
