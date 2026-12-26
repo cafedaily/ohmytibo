@@ -475,7 +475,7 @@
    "body": "北京时间 12-26 06:49 · Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "url": "https://x.com/thsottiaux/status/2136547424890200433",
    "created_at": "2026-12-26T00:28:12+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -487,7 +487,7 @@
    "body": "北京时间 12-26 06:49 · Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD · 24h 概率 18%",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
    "created_at": "2026-12-26T00:28:12+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -499,7 +499,7 @@
    "body": "北京时间 12-26 06:49 · Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
    "created_at": "2026-12-26T00:28:12+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -605,10 +605,10 @@
   "signal:2136713824992731588"
  ],
  "summary": {
-  "checked_at": "2026-12-26T09:53:34+00:00",
+  "checked_at": "2026-12-26T13:38:15+00:00",
   "channels": [],
   "configured": false,
-  "pending": 4,
+  "pending": 1,
   "undelivered_7d": 8,
   "last_sent": null,
   "recent": [
@@ -623,21 +623,21 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2026-12-26T00:28:12+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
     "created_at": "2026-12-26T00:28:12+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-26T00:28:12+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
