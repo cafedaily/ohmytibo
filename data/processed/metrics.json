@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T00:28:12.104564+00:00",
- "generated_at_local": "2026-12-26 08:28",
+ "generated_at": "2026-12-26T01:09:59.539123+00:00",
+ "generated_at_local": "2026-12-26 09:09",
  "timezone": "UTC+8",
  "posts": 1153,
  "replies": 833,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-25T23:36:25Z",
  "resets_tracked": 43,
- "p_24h": 0.1836,
- "p_48h": 0.4316,
- "modal_reset_at": "2026-12-27T04:28:12.104564+00:00",
+ "p_24h": 0.1884,
+ "p_48h": 0.4389,
+ "modal_reset_at": "2026-12-27T04:09:59.539123+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.0999,
@@ -208,7 +208,7 @@
   {
    "topic": "Models",
    "posts": 33,
-   "share": 0.231,
+   "share": 0.234,
    "examples": [
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
@@ -230,7 +230,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 15,
-   "share": 0.105,
+   "share": 0.106,
    "examples": [
     {
      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no p",
@@ -252,7 +252,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 15,
-   "share": 0.105,
+   "share": 0.106,
    "examples": [
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
@@ -274,7 +274,7 @@
   {
    "topic": "Reset / quota",
    "posts": 13,
-   "share": 0.091,
+   "share": 0.092,
    "examples": [
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
@@ -296,7 +296,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 11,
-   "share": 0.077,
+   "share": 0.078,
    "examples": [
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
@@ -1401,7 +1401,7 @@
    "date": "2026-12-22",
    "posts": 17,
    "replies": 14,
-   "likes": 67489,
+   "likes": 67518,
    "engagement_replies": 9368,
    "reset": 0,
    "banked": 0
@@ -1410,7 +1410,7 @@
    "date": "2026-12-23",
    "posts": 5,
    "replies": 4,
-   "likes": 25394,
+   "likes": 25445,
    "engagement_replies": 6527,
    "reset": 0,
    "banked": 0
@@ -1419,8 +1419,8 @@
    "date": "2026-12-24",
    "posts": 7,
    "replies": 3,
-   "likes": 33084,
-   "engagement_replies": 8704,
+   "likes": 33464,
+   "engagement_replies": 8713,
    "reset": 0,
    "banked": 0
   },
@@ -1428,7 +1428,7 @@
    "date": "2026-12-25",
    "posts": 1,
    "replies": 1,
-   "likes": 420,
+   "likes": 430,
    "engagement_replies": 246,
    "reset": 0,
    "banked": 0
@@ -1437,8 +1437,8 @@
    "date": "2026-12-26",
    "posts": 6,
    "replies": 4,
-   "likes": 36738,
-   "engagement_replies": 8764,
+   "likes": 39670,
+   "engagement_replies": 9149,
    "reset": 1,
    "banked": 0
   }
