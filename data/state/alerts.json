@@ -511,7 +511,7 @@
    "body": "北京时间 12-26 14:40 · How about I reset every single day for a few days. Also, merry Christmas Chubby.",
    "url": "https://x.com/thsottiaux/status/2136713824992731588",
    "created_at": "2026-12-26T09:53:34+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -605,10 +605,10 @@
   "signal:2136713824992731588"
  ],
  "summary": {
-  "checked_at": "2026-12-26T21:47:23+00:00",
+  "checked_at": "2026-12-26T22:11:43+00:00",
   "channels": [],
   "configured": false,
-  "pending": 1,
+  "pending": 0,
   "undelivered_7d": 8,
   "last_sent": null,
   "recent": [
@@ -616,7 +616,7 @@
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-26T09:53:34+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {

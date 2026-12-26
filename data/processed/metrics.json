@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T21:47:23.331253+00:00",
- "generated_at_local": "2026-12-27 05:47",
+ "generated_at": "2026-12-26T22:11:43.127918+00:00",
+ "generated_at_local": "2026-12-27 06:11",
  "timezone": "UTC+8",
  "posts": 1158,
  "replies": 837,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-26T18:48:18Z",
  "resets_tracked": 43,
- "p_24h": 0.2819,
- "p_48h": 0.5692,
- "modal_reset_at": "2026-12-28T04:47:23.331253+00:00",
+ "p_24h": 0.293,
+ "p_48h": 0.5835,
+ "modal_reset_at": "2026-12-27T04:11:43.127918+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0962,
+  "brier": 0.0994,
   "brier_baseline": 0.0826,
-  "logloss": 0.3557,
+  "logloss": 0.3675,
   "logloss_baseline": 0.3046,
-  "skill": -0.168,
+  "skill": -0.206,
   "base_rate": 0.0909
  },
  "top_terms": [
@@ -196,7 +196,7 @@
   {
    "topic": "Models",
    "posts": 25,
-   "share": 0.21,
+   "share": 0.212,
    "examples": [
     {
      "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse ex",
@@ -218,7 +218,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 14,
-   "share": 0.118,
+   "share": 0.119,
    "examples": [
     {
      "text": "@aryanshipsstuff yw",
@@ -240,7 +240,7 @@
   {
    "topic": "Reset / quota",
    "posts": 12,
-   "share": 0.101,
+   "share": 0.102,
    "examples": [
     {
      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
@@ -262,7 +262,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 11,
-   "share": 0.092,
+   "share": 0.093,
    "examples": [
     {
      "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 As",
@@ -1420,8 +1420,8 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 97285,
-   "engagement_replies": 15127,
+   "likes": 97654,
+   "engagement_replies": 15154,
    "reset": 1,
    "banked": 0
   },
@@ -1429,8 +1429,8 @@
    "date": "2026-12-27",
    "posts": 1,
    "replies": 1,
-   "likes": 2590,
-   "engagement_replies": 276,
+   "likes": 2743,
+   "engagement_replies": 288,
    "reset": 0,
    "banked": 0
   }
