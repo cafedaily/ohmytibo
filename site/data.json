@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-26T06:30:10.719106+00:00",
- "generated_local": "2026-12-26 14:30",
+ "generated_at": "2026-12-26T09:53:34.199563+00:00",
+ "generated_local": "2026-12-26 17:53",
  "forecast": {
-  "p_24h": 0.2275,
-  "p_48h": 0.4956,
-  "p_72h": 0.6954,
-  "p_7d": 0.9097,
+  "p_24h": 0.2637,
+  "p_48h": 0.5452,
+  "p_72h": 0.717,
+  "p_7d": 0.917,
   "last_reset": "2026-12-25T22:49:12+00:00",
   "last_reset_local": "2026-12-26 06:49",
-  "modal_reset_at": "2026-12-28T04:30:10.719106+00:00",
-  "modal_reset_local": "2026-12-28 12:30",
-  "hours_since_last_reset": 7.68,
+  "modal_reset_at": "2026-12-28T04:53:34.199563+00:00",
+  "modal_reset_local": "2026-12-28 12:53",
+  "hours_since_last_reset": 11.07,
   "reset_count": 43,
   "mean_gap_days": 4.55,
   "median_gap_days": 2.41,
   "recent_mean_gap_days": 10.12,
   "backtest": {
    "days": 44,
-   "brier": 0.0934,
+   "brier": 0.0962,
    "brier_baseline": 0.0826,
-   "logloss": 0.3477,
+   "logloss": 0.3557,
    "logloss_baseline": 0.3046,
-   "skill": -0.141,
+   "skill": -0.168,
    "base_rate": 0.0909
   },
   "weekly": [
    {
     "date": "2026-12-26",
-    "p": 0.125
+    "p": 0.0931
    },
    {
     "date": "2026-12-27",
-    "p": 0.2659
+    "p": 0.2834
    },
    {
     "date": "2026-12-28",
-    "p": 0.2538
+    "p": 0.2574
    },
    {
     "date": "2026-12-29",
-    "p": 0.126
+    "p": 0.1272
    },
    {
     "date": "2026-12-30",
-    "p": 0.0555
+    "p": 0.0569
    },
    {
     "date": "2026-12-31",
-    "p": 0.033
+    "p": 0.0352
    },
    {
     "date": "2027-01-01",
-    "p": 0.0343
+    "p": 0.0373
    },
    {
     "date": "2027-01-02",
-    "p": 0.0404
+    "p": 0.0418
    },
    {
     "date": "2027-01-03",
-    "p": 0.0272
+    "p": 0.0278
    },
    {
     "date": "2027-01-04",
-    "p": 0.0148
+    "p": 0.0151
    },
    {
     "date": "2027-01-05",
-    "p": 0.0032
+    "p": 0.0053
    }
   ],
   "pending_promise": {
@@ -1116,7 +1116,7 @@
    "date": "2026-12-22",
    "posts": 17,
    "replies": 14,
-   "likes": 67518,
+   "likes": 67523,
    "engagement_replies": 9368,
    "reset": 0,
    "banked": 0
@@ -1125,7 +1125,7 @@
    "date": "2026-12-23",
    "posts": 5,
    "replies": 4,
-   "likes": 25445,
+   "likes": 25468,
    "engagement_replies": 6527,
    "reset": 0,
    "banked": 0
@@ -1134,8 +1134,8 @@
    "date": "2026-12-24",
    "posts": 7,
    "replies": 3,
-   "likes": 33464,
-   "engagement_replies": 8713,
+   "likes": 33623,
+   "engagement_replies": 8714,
    "reset": 0,
    "banked": 0
   },
@@ -1143,17 +1143,17 @@
    "date": "2026-12-25",
    "posts": 1,
    "replies": 1,
-   "likes": 430,
+   "likes": 438,
    "engagement_replies": 246,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2026-12-26",
-   "posts": 8,
-   "replies": 5,
-   "likes": 56210,
-   "engagement_replies": 11225,
+   "posts": 10,
+   "replies": 7,
+   "likes": 73856,
+   "engagement_replies": 13252,
    "reset": 1,
    "banked": 0
   }
@@ -1165,12 +1165,36 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 27,
-    "lift": -0.05,
+    "lift": -0.01,
     "docs": 6,
-    "share": 0.0176,
+    "share": 0.0179,
     "sample": "@Dimillian What do you mean 6.3 Astra is cooked.",
     "sample_url": "https://x.com/thsottiaux/status/2134450547923259663",
     "sample_ts": "2026-12-20T00:47:21Z"
+   },
+   {
+    "term": "christmas",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 0,
+    "lift": 3.17,
+    "docs": 4,
+    "share": 0.0119,
+    "sample": "Merry Christmas",
+    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
+    "sample_ts": "2026-12-25T19:34:45Z"
+   },
+   {
+    "term": "reset",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 9,
+    "lift": 0.84,
+    "docs": 4,
+    "share": 0.0119,
+    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
+    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "sample_ts": "2026-12-24T00:24:54Z"
    },
    {
     "term": "second",
@@ -1179,55 +1203,31 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.0089,
     "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
     "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
     "sample_ts": "2026-12-22T01:37:46Z"
-   },
-   {
-    "term": "christmas",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 0,
-    "lift": 2.81,
-    "docs": 3,
-    "share": 0.0088,
-    "sample": "Merry Christmas",
-    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
-    "sample_ts": "2026-12-25T19:34:45Z"
    },
    {
     "term": "users",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 1.56,
+    "lift": 1.58,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.0089,
     "sample": "Alex, we have other users",
     "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
     "sample_ts": "2026-12-20T00:48:08Z"
-   },
-   {
-    "term": "reset",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 9,
-    "lift": 0.45,
-    "docs": 3,
-    "share": 0.0088,
-    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
-    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
-    "sample_ts": "2026-12-24T00:24:54Z"
    },
    {
     "term": "gpt",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 24,
-    "lift": -0.78,
+    "lift": -0.75,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.0089,
     "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
     "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
     "sample_ts": "2026-12-21T07:38:26Z"
@@ -1235,25 +1235,37 @@
   ],
   "surge": [
    {
+    "term": "christmas",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 0,
+    "lift": 3.17,
+    "docs": 4,
+    "share": 0.0119,
+    "sample": "Merry Christmas",
+    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
+    "sample_ts": "2026-12-25T19:34:45Z"
+   },
+   {
     "term": "second",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.0089,
     "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
     "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
     "sample_ts": "2026-12-22T01:37:46Z"
    },
    {
-    "term": "christmas",
-    "kind": "word",
-    "count_7d": 3,
+    "term": "merry christmas",
+    "kind": "phrase",
+    "count_7d": 2,
     "count_28d_before": 0,
-    "lift": 2.81,
-    "docs": 3,
-    "share": 0.0088,
+    "lift": 2.32,
+    "docs": 2,
+    "share": 0.006,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1263,9 +1275,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 1.56,
+    "lift": 1.58,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.0089,
     "sample": "Alex, we have other users",
     "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
     "sample_ts": "2026-12-20T00:48:08Z"
@@ -1273,11 +1285,11 @@
    {
     "term": "reset",
     "kind": "word",
-    "count_7d": 3,
+    "count_7d": 4,
     "count_28d_before": 9,
-    "lift": 0.45,
-    "docs": 3,
-    "share": 0.0088,
+    "lift": 0.84,
+    "docs": 4,
+    "share": 0.0119,
     "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
     "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
     "sample_ts": "2026-12-24T00:24:54Z"
@@ -1287,9 +1299,9 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 27,
-    "lift": -0.05,
+    "lift": -0.01,
     "docs": 6,
-    "share": 0.0176,
+    "share": 0.0179,
     "sample": "@Dimillian What do you mean 6.3 Astra is cooked.",
     "sample_url": "https://x.com/thsottiaux/status/2134450547923259663",
     "sample_ts": "2026-12-20T00:47:21Z"
@@ -1299,9 +1311,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 24,
-    "lift": -0.78,
+    "lift": -0.75,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.0089,
     "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
     "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
     "sample_ts": "2026-12-21T07:38:26Z"
@@ -1311,9 +1323,9 @@
     "kind": "phrase",
     "count_7d": 2,
     "count_28d_before": 22,
-    "lift": -1.15,
+    "lift": -1.12,
     "docs": 2,
-    "share": 0.0059,
+    "share": 0.006,
     "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
     "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
     "sample_ts": "2026-12-21T07:38:26Z"
@@ -1322,13 +1334,29 @@
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 1,
-  "count_72h": 2,
-  "count_7d": 4,
-  "since_last_reset": 1,
+  "count_24h": 2,
+  "count_72h": 3,
+  "count_7d": 5,
+  "since_last_reset": 2,
   "baseline_per_day": 0.5,
   "level": "elevated",
   "items": [
+   {
+    "id": "2136713824992731588",
+    "ts": "2026-12-26T06:40:48+00:00",
+    "ts_local": "2026-12-26 14:40",
+    "kind": "related",
+    "label": "相关",
+    "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+    "url": "https://x.com/thsottiaux/status/2136713824992731588",
+    "sources": [
+     "feed",
+     "page"
+    ],
+    "forward": false,
+    "after_last_reset": true,
+    "age_hours": 3.2
+   },
    {
     "id": "2136595292728484104",
     "ts": "2026-12-25T22:49:48+00:00",
@@ -1343,7 +1371,7 @@
     ],
     "forward": true,
     "after_last_reset": true,
-    "age_hours": 7.7
+    "age_hours": 11.1
    },
    {
     "id": "2135894450614550969",
@@ -1358,7 +1386,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 54.1
+    "age_hours": 57.5
    },
    {
     "id": "2134450744753549321",
@@ -1373,7 +1401,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 149.7
+    "age_hours": 153.1
    },
    {
     "id": "2134413765903069224",
@@ -1389,7 +1417,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 152.1
+    "age_hours": 155.5
    },
    {
     "id": "2132328102026199477",
@@ -1404,7 +1432,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 290.3
+    "age_hours": 293.7
    },
    {
     "id": "2132228712339001574",
@@ -1419,7 +1447,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 296.9
+    "age_hours": 300.3
    },
    {
     "id": "2132177882277662828",
@@ -1434,7 +1462,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 300.2
+    "age_hours": 303.6
    },
    {
     "id": "2131850404975788448",
@@ -1449,7 +1477,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 321.9
+    "age_hours": 325.3
    }
   ]
  },
@@ -1461,43 +1489,50 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-26T06:30:10+00:00",
+    "at": "2026-12-26T09:53:34+00:00",
     "ok": true,
-    "fetched": 2,
+    "fetched": 54,
     "cached": 0,
-    "empty": 0,
+    "empty": 7,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-26T06:30:10+00:00"
+    "last_ok": "2026-12-26T09:53:34+00:00"
    },
    "feed": {
-    "at": "2026-12-26T06:30:10+00:00",
+    "at": "2026-12-26T09:53:34+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 0,
+    "new": 1,
     "error": null,
-    "total": 76,
+    "total": 77,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-26T06:30:10+00:00"
+    "last_ok": "2026-12-26T09:53:34+00:00"
    },
    "pipeline": {
-    "at": "2026-12-26T06:30:08+00:00",
+    "at": "2026-12-26T09:52:35+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-26T06:30:08+00:00"
+    "last_ok": "2026-12-26T09:52:35+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-26T06:30:10+00:00",
+   "checked_at": "2026-12-26T09:53:34+00:00",
    "channels": [],
    "configured": false,
    "pending": 4,
-   "undelivered_7d": 9,
+   "undelivered_7d": 8,
    "last_sent": null,
    "recent": [
+    {
+     "title": "重置信号 · 相关",
+     "kind": "signal",
+     "created_at": "2026-12-26T09:53:34+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "检测到全局重置",
      "kind": "reset",
@@ -1523,7 +1558,7 @@
      "title": "重置信号 · 相关",
      "kind": "signal",
      "created_at": "2026-12-25T20:28:58+00:00",
-     "status": "pending",
+     "status": "expired",
      "reason": "no_channel"
     },
     {
@@ -1532,25 +1567,10 @@
      "created_at": "2026-12-21T22:37:56+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "检测到全局重置",
-     "kind": "reset",
-     "created_at": "2026-12-19T23:21:35+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-22T22:29:35+00:00",
-    "mode": "fast",
-    "seconds": 2.4,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-22T23:01:43+00:00",
     "mode": "full",
@@ -1667,6 +1687,14 @@
     "at": "2026-12-26T06:30:08+00:00",
     "mode": "fast",
     "seconds": 2.0,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-26T09:52:35+00:00",
+    "mode": "full",
+    "seconds": 58.3,
     "ok": true,
     "failed": [],
     "warnings": []

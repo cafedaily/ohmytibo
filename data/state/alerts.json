@@ -463,7 +463,7 @@
    "body": "北京时间 12-26 03:39 · Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "url": "https://x.com/thsottiaux/status/2136547424890200433",
    "created_at": "2026-12-25T20:28:58+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -499,6 +499,18 @@
    "body": "北京时间 12-26 06:49 · Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
    "created_at": "2026-12-26T00:28:12+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2136713824992731588",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-26 14:40 · How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+   "url": "https://x.com/thsottiaux/status/2136713824992731588",
+   "created_at": "2026-12-26T09:53:34+00:00",
    "status": "pending",
    "reason": "no_channel",
    "attempts": 0,
@@ -589,16 +601,24 @@
   "signal:2136547424890200433",
   "reset:2136547424890200433",
   "promise:2136595292728484104",
-  "signal:2136595292728484104"
+  "signal:2136595292728484104",
+  "signal:2136713824992731588"
  ],
  "summary": {
-  "checked_at": "2026-12-26T06:30:10+00:00",
+  "checked_at": "2026-12-26T09:53:34+00:00",
   "channels": [],
   "configured": false,
   "pending": 4,
-  "undelivered_7d": 9,
+  "undelivered_7d": 8,
   "last_sent": null,
   "recent": [
+   {
+    "title": "重置信号 · 相关",
+    "kind": "signal",
+    "created_at": "2026-12-26T09:53:34+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
    {
     "title": "检测到全局重置",
     "kind": "reset",
@@ -624,20 +644,13 @@
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-25T20:28:58+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "24 小时重置概率升至 31%",
     "kind": "probability",
     "created_at": "2026-12-21T22:37:56+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "检测到全局重置",
-    "kind": "reset",
-    "created_at": "2026-12-19T23:21:35+00:00",
     "status": "expired",
     "reason": "no_channel"
    }
