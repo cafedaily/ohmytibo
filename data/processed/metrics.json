@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-25T20:28:58.355598+00:00",
- "generated_at_local": "2026-12-26 04:28",
+ "generated_at": "2026-12-26T00:28:12.104564+00:00",
+ "generated_at_local": "2026-12-26 08:28",
  "timezone": "UTC+8",
- "posts": 1151,
- "replies": 832,
+ "posts": 1153,
+ "replies": 833,
  "days_covered": 119,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-25T20:08:21Z",
- "resets_tracked": 42,
- "p_24h": 0.1391,
- "p_48h": 0.3483,
- "modal_reset_at": "2026-12-27T04:28:58.355598+00:00",
+ "last_post": "2026-12-25T23:36:25Z",
+ "resets_tracked": 43,
+ "p_24h": 0.1836,
+ "p_48h": 0.4316,
+ "modal_reset_at": "2026-12-27T04:28:12.104564+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.0963,
+  "brier": 0.0999,
   "brier_baseline": 0.0826,
-  "logloss": 0.356,
+  "logloss": 0.3694,
   "logloss_baseline": 0.3046,
-  "skill": -0.169,
+  "skill": -0.213,
   "base_rate": 0.0909
  },
  "top_terms": [
@@ -26,9 +26,21 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 26,
-   "lift": 0.26,
+   "lift": 0.18,
    "docs": 7,
-   "share": 0.0211,
+   "share": 0.0199,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
+  },
+  {
+   "term": "reset",
+   "kind": "word",
+   "count_7d": 4,
+   "count_28d_before": 8,
+   "lift": 0.91,
+   "docs": 4,
+   "share": 0.0114,
    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
    "sample_ts": "2026-12-19T05:41:43Z"
@@ -38,9 +50,33 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 23,
-   "lift": -0.32,
+   "lift": -0.4,
    "docs": 4,
-   "share": 0.0121,
+   "share": 0.0114,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
+  },
+  {
+   "term": "second",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 0,
+   "lift": 2.81,
+   "docs": 3,
+   "share": 0.0085,
+   "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+   "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
+   "sample_ts": "2026-12-22T01:37:46Z"
+  },
+  {
+   "term": "pst",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 3,
+   "lift": 1.54,
+   "docs": 3,
+   "share": 0.0085,
    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
    "sample_ts": "2026-12-19T05:41:43Z"
@@ -50,35 +86,71 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.58,
+   "lift": 1.54,
    "docs": 3,
-   "share": 0.0091,
+   "share": 0.0085,
    "sample": "Alex, we have other users",
    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
    "sample_ts": "2026-12-20T00:48:08Z"
-  },
-  {
-   "term": "reset",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 8,
-   "lift": 0.62,
-   "docs": 3,
-   "share": 0.0091,
-   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
-   "sample_ts": "2026-12-19T05:41:43Z"
   }
  ],
  "surge_terms": [
   {
+   "term": "second",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 0,
+   "lift": 2.81,
+   "docs": 3,
+   "share": 0.0085,
+   "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+   "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
+   "sample_ts": "2026-12-22T01:37:46Z"
+  },
+  {
+   "term": "reset landing",
+   "kind": "phrase",
+   "count_7d": 2,
+   "count_28d_before": 0,
+   "lift": 2.32,
+   "docs": 2,
+   "share": 0.0057,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
+  },
+  {
+   "term": "landing pst",
+   "kind": "phrase",
+   "count_7d": 2,
+   "count_28d_before": 0,
+   "lift": 2.32,
+   "docs": 2,
+   "share": 0.0057,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
+  },
+  {
+   "term": "pst",
+   "kind": "word",
+   "count_7d": 3,
+   "count_28d_before": 3,
+   "lift": 1.54,
+   "docs": 3,
+   "share": 0.0085,
+   "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+   "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "sample_ts": "2026-12-19T05:41:43Z"
+  },
+  {
    "term": "users",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 3,
-   "lift": 1.58,
+   "lift": 1.54,
    "docs": 3,
-   "share": 0.0091,
+   "share": 0.0085,
    "sample": "Alex, we have other users",
    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
    "sample_ts": "2026-12-20T00:48:08Z"
@@ -86,11 +158,11 @@
   {
    "term": "reset",
    "kind": "word",
-   "count_7d": 3,
+   "count_7d": 4,
    "count_28d_before": 8,
-   "lift": 0.62,
-   "docs": 3,
-   "share": 0.0091,
+   "lift": 0.91,
+   "docs": 4,
+   "share": 0.0114,
    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
    "sample_ts": "2026-12-19T05:41:43Z"
@@ -100,9 +172,9 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 26,
-   "lift": 0.26,
+   "lift": 0.18,
    "docs": 7,
-   "share": 0.0211,
+   "share": 0.0199,
    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
    "sample_ts": "2026-12-19T05:41:43Z"
@@ -112,9 +184,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 23,
-   "lift": -0.32,
+   "lift": -0.4,
    "docs": 4,
-   "share": 0.0121,
+   "share": 0.0114,
    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
    "sample_ts": "2026-12-19T05:41:43Z"
@@ -124,9 +196,9 @@
    "kind": "phrase",
    "count_7d": 3,
    "count_28d_before": 21,
-   "lift": -0.56,
+   "lift": -0.64,
    "docs": 3,
-   "share": 0.0091,
+   "share": 0.0085,
    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
    "sample_ts": "2026-12-19T05:41:43Z"
@@ -135,36 +207,31 @@
  "topics": [
   {
    "topic": "Models",
-   "posts": 37,
-   "share": 0.248,
+   "posts": 33,
+   "share": 0.231,
    "examples": [
     {
-     "text": "@trq212 Le GPT 6.3",
-     "url": "https://x.com/thsottiaux/status/2131491465356619941",
-     "ts": "2026-12-11T20:49:01Z"
+     "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+     "url": "https://x.com/thsottiaux/status/2131602423676641488",
+     "ts": "2026-12-12T04:09:55Z"
     },
     {
-     "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launc",
-     "url": "https://x.com/thsottiaux/status/2131491903376175315",
-     "ts": "2026-12-11T20:50:45Z"
+     "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no p",
+     "url": "https://x.com/thsottiaux/status/2131634402371518654",
+     "ts": "2026-12-12T06:17:00Z"
     },
     {
-     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
-     "url": "https://x.com/thsottiaux/status/2131494304573215049",
-     "ts": "2026-12-11T21:00:18Z"
+     "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
+     "url": "https://x.com/thsottiaux/status/2131669589620891663",
+     "ts": "2026-12-12T08:36:49Z"
     }
    ]
   },
   {
    "topic": "Plans / pricing",
    "posts": 15,
-   "share": 0.101,
+   "share": 0.105,
    "examples": [
-    {
-     "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
-     "url": "https://x.com/thsottiaux/status/2131498097675243777",
-     "ts": "2026-12-11T21:15:22Z"
-    },
     {
      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no p",
      "url": "https://x.com/thsottiaux/status/2131634402371518654",
@@ -174,19 +241,19 @@
      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
      "url": "https://x.com/thsottiaux/status/2131814510151516209",
      "ts": "2026-12-12T18:12:41Z"
+    },
+    {
+     "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+     "url": "https://x.com/thsottiaux/status/2131850404975788448",
+     "ts": "2026-12-12T20:35:19Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 15,
-   "share": 0.101,
+   "share": 0.105,
    "examples": [
-    {
-     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
-     "url": "https://x.com/thsottiaux/status/2131494304573215049",
-     "ts": "2026-12-11T21:00:18Z"
-    },
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
      "url": "https://x.com/thsottiaux/status/2131602423676641488",
@@ -196,35 +263,40 @@
      "text": "@PawelHuryn Get Daybreak access",
      "url": "https://x.com/thsottiaux/status/2131854610096943282",
      "ts": "2026-12-12T20:52:01Z"
+    },
+    {
+     "text": "@aryanshipsstuff yw",
+     "url": "https://x.com/thsottiaux/status/2132228353155649680",
+     "ts": "2026-12-13T21:37:08Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
-   "posts": 14,
-   "share": 0.094,
+   "posts": 13,
+   "share": 0.091,
    "examples": [
-    {
-     "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's Decembe",
-     "url": "https://x.com/thsottiaux/status/2131494304573215049",
-     "ts": "2026-12-11T21:00:18Z"
-    },
-    {
-     "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
-     "url": "https://x.com/thsottiaux/status/2131498097675243777",
-     "ts": "2026-12-11T21:15:22Z"
-    },
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
      "url": "https://x.com/thsottiaux/status/2131602423676641488",
      "ts": "2026-12-12T04:09:55Z"
+    },
+    {
+     "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+     "url": "https://x.com/thsottiaux/status/2131850404975788448",
+     "ts": "2026-12-12T20:35:19Z"
+    },
+    {
+     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
+     "url": "https://x.com/thsottiaux/status/2132177882277662828",
+     "ts": "2026-12-13T18:16:35Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
    "posts": 11,
-   "share": 0.074,
+   "share": 0.077,
    "examples": [
     {
      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
@@ -246,7 +318,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 5,
-   "share": 0.034,
+   "share": 0.035,
    "examples": [
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
@@ -268,7 +340,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 3,
-   "share": 0.02,
+   "share": 0.021,
    "examples": [
     {
      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astr",
@@ -1363,11 +1435,11 @@
   },
   {
    "date": "2026-12-26",
-   "posts": 4,
-   "replies": 3,
-   "likes": 14530,
-   "engagement_replies": 3875,
-   "reset": 0,
+   "posts": 6,
+   "replies": 4,
+   "likes": 36738,
+   "engagement_replies": 8764,
+   "reset": 1,
    "banked": 0
   }
  ]

@@ -1,76 +1,76 @@
 {
- "generated_at": "2026-12-25T20:28:58.355598+00:00",
- "generated_local": "2026-12-26 04:28",
+ "generated_at": "2026-12-26T00:28:12.104564+00:00",
+ "generated_local": "2026-12-26 08:28",
  "forecast": {
-  "p_24h": 0.1391,
-  "p_48h": 0.3483,
-  "p_72h": 0.5429,
-  "p_7d": 0.8257,
-  "last_reset": "2026-12-19T21:56:02+00:00",
-  "last_reset_local": "2026-12-20 05:56",
-  "modal_reset_at": "2026-12-27T04:28:58.355598+00:00",
+  "p_24h": 0.1836,
+  "p_48h": 0.4316,
+  "p_72h": 0.6684,
+  "p_7d": 0.9006,
+  "last_reset": "2026-12-25T22:49:12+00:00",
+  "last_reset_local": "2026-12-26 06:49",
+  "modal_reset_at": "2026-12-27T04:28:12.104564+00:00",
   "modal_reset_local": "2026-12-27 12:28",
-  "hours_since_last_reset": 142.55,
-  "reset_count": 42,
-  "mean_gap_days": 4.51,
-  "median_gap_days": 2.33,
-  "recent_mean_gap_days": 9.28,
+  "hours_since_last_reset": 1.65,
+  "reset_count": 43,
+  "mean_gap_days": 4.55,
+  "median_gap_days": 2.41,
+  "recent_mean_gap_days": 10.12,
   "backtest": {
    "days": 44,
-   "brier": 0.0963,
+   "brier": 0.0999,
    "brier_baseline": 0.0826,
-   "logloss": 0.356,
+   "logloss": 0.3694,
    "logloss_baseline": 0.3046,
-   "skill": -0.169,
+   "skill": -0.213,
    "base_rate": 0.0909
   },
   "weekly": [
    {
-    "date": "2026-12-25",
-    "p": 0.0264
-   },
-   {
     "date": "2026-12-26",
-    "p": 0.1419
+    "p": 0.1836
    },
    {
     "date": "2026-12-27",
-    "p": 0.2192
+    "p": 0.2481
    },
    {
     "date": "2026-12-28",
-    "p": 0.1869
+    "p": 0.2368
    },
    {
     "date": "2026-12-29",
-    "p": 0.1197
+    "p": 0.1176
    },
    {
     "date": "2026-12-30",
-    "p": 0.0758
+    "p": 0.0518
    },
    {
     "date": "2026-12-31",
-    "p": 0.0385
+    "p": 0.0308
    },
    {
     "date": "2027-01-01",
-    "p": 0.0217
+    "p": 0.032
    },
    {
     "date": "2027-01-02",
-    "p": 0.0311
+    "p": 0.0377
    },
    {
     "date": "2027-01-03",
-    "p": 0.0371
+    "p": 0.0254
    },
    {
     "date": "2027-01-04",
-    "p": 0.0191
+    "p": 0.0138
    }
   ],
-  "pending_promise": null
+  "pending_promise": {
+   "id": "2136595292728484104",
+   "ts": "2026-12-25T22:49:48Z",
+   "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD"
+  }
  },
  "daily": [
   {
@@ -1146,11 +1146,11 @@
   },
   {
    "date": "2026-12-26",
-   "posts": 4,
-   "replies": 3,
-   "likes": 14530,
-   "engagement_replies": 3875,
-   "reset": 0,
+   "posts": 6,
+   "replies": 4,
+   "likes": 36738,
+   "engagement_replies": 8764,
+   "reset": 1,
    "banked": 0
   }
  ],
@@ -1161,9 +1161,21 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 26,
-    "lift": 0.26,
+    "lift": 0.18,
     "docs": 7,
-    "share": 0.0211,
+    "share": 0.0199,
+    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "sample_ts": "2026-12-19T05:41:43Z"
+   },
+   {
+    "term": "reset",
+    "kind": "word",
+    "count_7d": 4,
+    "count_28d_before": 8,
+    "lift": 0.91,
+    "docs": 4,
+    "share": 0.0114,
     "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
     "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
     "sample_ts": "2026-12-19T05:41:43Z"
@@ -1173,9 +1185,33 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 23,
-    "lift": -0.32,
+    "lift": -0.4,
     "docs": 4,
-    "share": 0.0121,
+    "share": 0.0114,
+    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "sample_ts": "2026-12-19T05:41:43Z"
+   },
+   {
+    "term": "second",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 0,
+    "lift": 2.81,
+    "docs": 3,
+    "share": 0.0085,
+    "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+    "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
+    "sample_ts": "2026-12-22T01:37:46Z"
+   },
+   {
+    "term": "pst",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 3,
+    "lift": 1.54,
+    "docs": 3,
+    "share": 0.0085,
     "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
     "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
     "sample_ts": "2026-12-19T05:41:43Z"
@@ -1185,35 +1221,71 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 1.58,
+    "lift": 1.54,
     "docs": 3,
-    "share": 0.0091,
+    "share": 0.0085,
     "sample": "Alex, we have other users",
     "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
     "sample_ts": "2026-12-20T00:48:08Z"
-   },
-   {
-    "term": "reset",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 8,
-    "lift": 0.62,
-    "docs": 3,
-    "share": 0.0091,
-    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
-    "sample_ts": "2026-12-19T05:41:43Z"
    }
   ],
   "surge": [
    {
+    "term": "second",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 0,
+    "lift": 2.81,
+    "docs": 3,
+    "share": 0.0085,
+    "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+    "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
+    "sample_ts": "2026-12-22T01:37:46Z"
+   },
+   {
+    "term": "reset landing",
+    "kind": "phrase",
+    "count_7d": 2,
+    "count_28d_before": 0,
+    "lift": 2.32,
+    "docs": 2,
+    "share": 0.0057,
+    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "sample_ts": "2026-12-19T05:41:43Z"
+   },
+   {
+    "term": "landing pst",
+    "kind": "phrase",
+    "count_7d": 2,
+    "count_28d_before": 0,
+    "lift": 2.32,
+    "docs": 2,
+    "share": 0.0057,
+    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "sample_ts": "2026-12-19T05:41:43Z"
+   },
+   {
+    "term": "pst",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 3,
+    "lift": 1.54,
+    "docs": 3,
+    "share": 0.0085,
+    "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+    "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "sample_ts": "2026-12-19T05:41:43Z"
+   },
+   {
     "term": "users",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 1.58,
+    "lift": 1.54,
     "docs": 3,
-    "share": 0.0091,
+    "share": 0.0085,
     "sample": "Alex, we have other users",
     "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
     "sample_ts": "2026-12-20T00:48:08Z"
@@ -1221,11 +1293,11 @@
    {
     "term": "reset",
     "kind": "word",
-    "count_7d": 3,
+    "count_7d": 4,
     "count_28d_before": 8,
-    "lift": 0.62,
-    "docs": 3,
-    "share": 0.0091,
+    "lift": 0.91,
+    "docs": 4,
+    "share": 0.0114,
     "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
     "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
     "sample_ts": "2026-12-19T05:41:43Z"
@@ -1235,9 +1307,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 26,
-    "lift": 0.26,
+    "lift": 0.18,
     "docs": 7,
-    "share": 0.0211,
+    "share": 0.0199,
     "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
     "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
     "sample_ts": "2026-12-19T05:41:43Z"
@@ -1247,9 +1319,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 23,
-    "lift": -0.32,
+    "lift": -0.4,
     "docs": 4,
-    "share": 0.0121,
+    "share": 0.0114,
     "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
     "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
     "sample_ts": "2026-12-19T05:41:43Z"
@@ -1259,9 +1331,9 @@
     "kind": "phrase",
     "count_7d": 3,
     "count_28d_before": 21,
-    "lift": -0.56,
+    "lift": -0.64,
     "docs": 3,
-    "share": 0.0091,
+    "share": 0.0085,
     "sample": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
     "sample_url": "https://x.com/thsottiaux/status/2134162240869916889",
     "sample_ts": "2026-12-19T05:41:43Z"
@@ -1273,25 +1345,25 @@
   "count_24h": 1,
   "count_72h": 2,
   "count_7d": 4,
-  "since_last_reset": 4,
-  "baseline_per_day": 0.39,
+  "since_last_reset": 1,
+  "baseline_per_day": 0.43,
   "level": "elevated",
   "items": [
    {
-    "id": "2136547424890200433",
-    "ts": "2026-12-25T19:39:35+00:00",
-    "ts_local": "2026-12-26 03:39",
+    "id": "2136595292728484104",
+    "ts": "2026-12-25T22:49:48+00:00",
+    "ts_local": "2026-12-26 06:49",
     "kind": "related",
     "label": "相关",
-    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-    "url": "https://x.com/thsottiaux/status/2136547424890200433",
+    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+    "url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sources": [
      "feed",
      "page"
     ],
-    "forward": false,
+    "forward": true,
     "after_last_reset": true,
-    "age_hours": 0.8
+    "age_hours": 1.6
    },
    {
     "id": "2135894450614550969",
@@ -1305,8 +1377,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 44.1
+    "after_last_reset": false,
+    "age_hours": 48.1
    },
    {
     "id": "2134450744753549321",
@@ -1320,8 +1392,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 139.7
+    "after_last_reset": false,
+    "age_hours": 143.7
    },
    {
     "id": "2134413765903069224",
@@ -1336,8 +1408,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 142.1
+    "after_last_reset": false,
+    "age_hours": 146.1
    },
    {
     "id": "2132328102026199477",
@@ -1352,7 +1424,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 280.3
+    "age_hours": 284.2
    },
    {
     "id": "2132228712339001574",
@@ -1367,7 +1439,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 286.8
+    "age_hours": 290.8
    },
    {
     "id": "2132177882277662828",
@@ -1382,7 +1454,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 290.2
+    "age_hours": 294.2
    },
    {
     "id": "2131850404975788448",
@@ -1397,7 +1469,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 311.9
+    "age_hours": 315.9
    },
    {
     "id": "2131631435949961222",
@@ -1412,7 +1484,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 326.4
+    "age_hours": 330.4
    },
    {
     "id": "2131602423676641488",
@@ -1428,22 +1500,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 328.3
-   },
-   {
-    "id": "2131498097675243777",
-    "ts": "2026-12-11T21:15:22+00:00",
-    "ts_local": "2026-12-12 05:15",
-    "kind": "talk",
-    "label": "重置话题",
-    "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
-    "url": "https://x.com/thsottiaux/status/2131498097675243777",
-    "sources": [
-     "page"
-    ],
-    "forward": false,
-    "after_last_reset": false,
-    "age_hours": 335.2
+    "age_hours": 332.3
    }
   ]
  },
@@ -1455,43 +1512,64 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-25T20:28:58+00:00",
+    "at": "2026-12-26T00:28:11+00:00",
     "ok": true,
-    "fetched": 2,
+    "fetched": 1,
     "cached": 0,
-    "empty": 0,
+    "empty": 1,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-25T20:28:58+00:00"
+    "last_ok": "2026-12-26T00:28:11+00:00"
    },
    "feed": {
-    "at": "2026-12-25T20:28:58+00:00",
+    "at": "2026-12-26T00:28:11+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
     "new": 1,
     "error": null,
-    "total": 75,
+    "total": 76,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-25T20:28:58+00:00"
+    "last_ok": "2026-12-26T00:28:11+00:00"
    },
    "pipeline": {
-    "at": "2026-12-25T20:28:56+00:00",
+    "at": "2026-12-26T00:28:09+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-25T20:28:56+00:00"
+    "last_ok": "2026-12-26T00:28:09+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-25T20:28:58+00:00",
+   "checked_at": "2026-12-26T00:28:12+00:00",
    "channels": [],
    "configured": false,
-   "pending": 1,
-   "undelivered_7d": 6,
+   "pending": 4,
+   "undelivered_7d": 9,
    "last_sent": null,
    "recent": [
+    {
+     "title": "检测到全局重置",
+     "kind": "reset",
+     "created_at": "2026-12-26T00:28:12+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "出现未兑现的重置承诺",
+     "kind": "promise",
+     "created_at": "2026-12-26T00:28:12+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "重置信号 · 相关",
+     "kind": "signal",
+     "created_at": "2026-12-26T00:28:12+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "重置信号 · 相关",
      "kind": "signal",
@@ -1512,39 +1590,10 @@
      "created_at": "2026-12-19T23:21:35+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-19T23:21:35+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "出现未兑现的重置承诺",
-     "kind": "promise",
-     "created_at": "2026-12-19T06:57:55+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-19T06:57:55+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-22T06:40:42+00:00",
-    "mode": "full",
-    "seconds": 52.5,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-22T10:46:11+00:00",
     "mode": "fast",
@@ -1661,6 +1710,14 @@
     "at": "2026-12-25T20:28:56+00:00",
     "mode": "fast",
     "seconds": 2.5,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-26T00:28:09+00:00",
+    "mode": "fast",
+    "seconds": 2.6,
     "ok": true,
     "failed": [],
     "warnings": []
