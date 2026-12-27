@@ -551,6 +551,18 @@
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
+  },
+  {
+   "key": "p24:30:2026-12-26T22:33:59+00:00",
+   "kind": "probability",
+   "title": "24 小时重置概率升至 30%",
+   "body": "越过 30% 阈值 · 距上次重置 24 小时 · 峰值时点北京时间 12-28 12:54",
+   "url": "",
+   "created_at": "2026-12-27T22:54:57+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
   }
  ],
  "bootstrapped_at": "2026-10-21T09:09:31+00:00",
@@ -641,16 +653,24 @@
   "signal:2136713824992731588",
   "reset:2136595292728484104",
   "promise:2136995950824673692",
-  "signal:2136995950824673692"
+  "signal:2136995950824673692",
+  "p24:30:2026-12-26T22:33:59+00:00"
  ],
  "summary": {
-  "checked_at": "2026-12-27T19:43:57+00:00",
+  "checked_at": "2026-12-27T22:54:57+00:00",
   "channels": [],
   "configured": false,
-  "pending": 0,
-  "undelivered_7d": 9,
+  "pending": 1,
+  "undelivered_7d": 10,
   "last_sent": null,
   "recent": [
+   {
+    "title": "24 小时重置概率升至 30%",
+    "kind": "probability",
+    "created_at": "2026-12-27T22:54:57+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
    {
     "title": "检测到全局重置",
     "kind": "reset",
@@ -682,13 +702,6 @@
    {
     "title": "检测到全局重置",
     "kind": "reset",
-    "created_at": "2026-12-26T00:28:12+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "出现未兑现的重置承诺",
-    "kind": "promise",
     "created_at": "2026-12-26T00:28:12+00:00",
     "status": "expired",
     "reason": "no_channel"
