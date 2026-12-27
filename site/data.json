@@ -1,79 +1,79 @@
 {
- "generated_at": "2026-12-26T22:11:43.127918+00:00",
- "generated_local": "2026-12-27 06:11",
+ "generated_at": "2026-12-27T01:29:57.571877+00:00",
+ "generated_local": "2026-12-27 09:29",
  "forecast": {
-  "p_24h": 0.293,
-  "p_48h": 0.5835,
-  "p_72h": 0.7341,
-  "p_7d": 0.9227,
-  "last_reset": "2026-12-25T22:49:12+00:00",
-  "last_reset_local": "2026-12-26 06:49",
-  "modal_reset_at": "2026-12-27T04:11:43.127918+00:00",
-  "modal_reset_local": "2026-12-27 12:11",
-  "hours_since_last_reset": 23.38,
-  "reset_count": 43,
-  "mean_gap_days": 4.55,
-  "median_gap_days": 2.41,
-  "recent_mean_gap_days": 10.12,
+  "p_24h": 0.205,
+  "p_48h": 0.4549,
+  "p_72h": 0.681,
+  "p_7d": 0.9045,
+  "last_reset": "2026-12-26T22:33:59+00:00",
+  "last_reset_local": "2026-12-27 06:33",
+  "modal_reset_at": "2026-12-28T04:29:57.571877+00:00",
+  "modal_reset_local": "2026-12-28 12:29",
+  "hours_since_last_reset": 2.93,
+  "reset_count": 44,
+  "mean_gap_days": 4.46,
+  "median_gap_days": 2.33,
+  "recent_mean_gap_days": 9.94,
   "backtest": {
    "days": 44,
-   "brier": 0.0994,
-   "brier_baseline": 0.0826,
-   "logloss": 0.3675,
-   "logloss_baseline": 0.3046,
-   "skill": -0.206,
-   "base_rate": 0.0909
+   "brier": 0.1165,
+   "brier_baseline": 0.1007,
+   "logloss": 0.412,
+   "logloss_baseline": 0.3541,
+   "skill": -0.164,
+   "base_rate": 0.1136
   },
   "weekly": [
    {
-    "date": "2026-12-26",
-    "p": 0.0222
-   },
-   {
     "date": "2026-12-27",
-    "p": 0.2971
+    "p": 0.1947
    },
    {
     "date": "2026-12-28",
-    "p": 0.2836
+    "p": 0.2498
    },
    {
     "date": "2026-12-29",
-    "p": 0.1408
+    "p": 0.2315
    },
    {
     "date": "2026-12-30",
-    "p": 0.062
+    "p": 0.115
    },
    {
     "date": "2026-12-31",
-    "p": 0.0369
+    "p": 0.0506
    },
    {
     "date": "2027-01-01",
-    "p": 0.0384
+    "p": 0.0301
    },
    {
     "date": "2027-01-02",
-    "p": 0.0451
+    "p": 0.0313
    },
    {
     "date": "2027-01-03",
-    "p": 0.0304
+    "p": 0.0368
    },
    {
     "date": "2027-01-04",
-    "p": 0.0165
+    "p": 0.0248
    },
    {
     "date": "2027-01-05",
-    "p": 0.0084
+    "p": 0.0135
+   },
+   {
+    "date": "2027-01-06",
+    "p": 0.0003
    }
   ],
   "pending_promise": {
-   "id": "2136595292728484104",
-   "ts": "2026-12-25T22:49:48Z",
-   "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD"
+   "id": "2136995950824673692",
+   "ts": "2026-12-27T01:21:52Z",
+   "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr"
   }
  },
  "daily": [
@@ -1152,34 +1152,70 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 97654,
-   "engagement_replies": 15154,
+   "likes": 99777,
+   "engagement_replies": 15271,
    "reset": 1,
    "banked": 0
   },
   {
    "date": "2026-12-27",
-   "posts": 1,
-   "replies": 1,
-   "likes": 2743,
-   "engagement_replies": 288,
-   "reset": 0,
+   "posts": 10,
+   "replies": 8,
+   "likes": 20918,
+   "engagement_replies": 4718,
+   "reset": 1,
    "banked": 0
   }
  ],
  "hot": {
   "top": [
    {
-    "term": "astra",
+    "term": "through",
     "kind": "word",
     "count_7d": 6,
-    "count_28d_before": 27,
-    "lift": -0.03,
+    "count_28d_before": 3,
+    "lift": 2.39,
     "docs": 6,
-    "share": 0.0176,
-    "sample": "@Dimillian What do you mean 6.3 Astra is cooked.",
-    "sample_url": "https://x.com/thsottiaux/status/2134450547923259663",
-    "sample_ts": "2026-12-20T00:47:21Z"
+    "share": 0.0161,
+    "sample": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example i",
+    "sample_url": "https://x.com/thsottiaux/status/2135265881873690766",
+    "sample_ts": "2026-12-22T06:47:12Z"
+   },
+   {
+    "term": "stuck",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 0,
+    "lift": 3.46,
+    "docs": 5,
+    "share": 0.0134,
+    "sample": "Was stuck, got through",
+    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
+    "sample_ts": "2026-12-27T01:20:27Z"
+   },
+   {
+    "term": "reset",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 9,
+    "lift": 1.01,
+    "docs": 5,
+    "share": 0.0134,
+    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
+    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "sample_ts": "2026-12-24T00:24:54Z"
+   },
+   {
+    "term": "astra",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 28,
+    "lift": -0.43,
+    "docs": 5,
+    "share": 0.0134,
+    "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
+    "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
+    "sample_ts": "2026-12-21T07:38:26Z"
    },
    {
     "term": "christmas",
@@ -1188,22 +1224,10 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0117,
+    "share": 0.0107,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
-   },
-   {
-    "term": "reset",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 9,
-    "lift": 0.82,
-    "docs": 4,
-    "share": 0.0117,
-    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
-    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
-    "sample_ts": "2026-12-24T00:24:54Z"
    },
    {
     "term": "second",
@@ -1212,31 +1236,43 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.008,
     "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
     "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
     "sample_ts": "2026-12-22T01:37:46Z"
    },
    {
-    "term": "users",
+    "term": "game",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 1.57,
+    "count_28d_before": 1,
+    "lift": 2.23,
     "docs": 3,
-    "share": 0.0088,
-    "sample": "Alex, we have other users",
-    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
-    "sample_ts": "2026-12-20T00:48:08Z"
+    "share": 0.008,
+    "sample": "@adonis_singh look mom, no game engine",
+    "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
+    "sample_ts": "2026-12-23T23:50:23Z"
+   },
+   {
+    "term": "pst",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 4,
+    "lift": 1.23,
+    "docs": 3,
+    "share": 0.008,
+    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
+    "sample_ts": "2026-12-25T19:39:35Z"
    },
    {
     "term": "gpt",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 24,
-    "lift": -0.77,
+    "lift": -0.88,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.008,
     "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
     "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
     "sample_ts": "2026-12-21T07:38:26Z"
@@ -1244,16 +1280,40 @@
   ],
   "surge": [
    {
+    "term": "stuck",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 0,
+    "lift": 3.46,
+    "docs": 5,
+    "share": 0.0134,
+    "sample": "Was stuck, got through",
+    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
+    "sample_ts": "2026-12-27T01:20:27Z"
+   },
+   {
     "term": "christmas",
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0117,
+    "share": 0.0107,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
+   },
+   {
+    "term": "stuck through",
+    "kind": "phrase",
+    "count_7d": 4,
+    "count_28d_before": 0,
+    "lift": 3.17,
+    "docs": 4,
+    "share": 0.0107,
+    "sample": "Was stuck, got through",
+    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
+    "sample_ts": "2026-12-27T01:20:27Z"
    },
    {
     "term": "second",
@@ -1262,10 +1322,22 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.008,
     "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
     "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
     "sample_ts": "2026-12-22T01:37:46Z"
+   },
+   {
+    "term": "through",
+    "kind": "word",
+    "count_7d": 6,
+    "count_28d_before": 3,
+    "lift": 2.39,
+    "docs": 6,
+    "share": 0.0161,
+    "sample": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example i",
+    "sample_url": "https://x.com/thsottiaux/status/2135265881873690766",
+    "sample_ts": "2026-12-22T06:47:12Z"
    },
    {
     "term": "merry christmas",
@@ -1274,31 +1346,43 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0059,
+    "share": 0.0054,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
    },
    {
-    "term": "users",
+    "term": "game",
     "kind": "word",
     "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 1.57,
+    "count_28d_before": 1,
+    "lift": 2.23,
     "docs": 3,
-    "share": 0.0088,
-    "sample": "Alex, we have other users",
-    "sample_url": "https://x.com/thsottiaux/status/2134450744753549321",
-    "sample_ts": "2026-12-20T00:48:08Z"
+    "share": 0.008,
+    "sample": "@adonis_singh look mom, no game engine",
+    "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
+    "sample_ts": "2026-12-23T23:50:23Z"
+   },
+   {
+    "term": "pst",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 4,
+    "lift": 1.23,
+    "docs": 3,
+    "share": 0.008,
+    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
+    "sample_ts": "2026-12-25T19:39:35Z"
    },
    {
     "term": "reset",
     "kind": "word",
-    "count_7d": 4,
+    "count_7d": 5,
     "count_28d_before": 9,
-    "lift": 0.82,
-    "docs": 4,
-    "share": 0.0117,
+    "lift": 1.01,
+    "docs": 5,
+    "share": 0.0134,
     "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
     "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
     "sample_ts": "2026-12-24T00:24:54Z"
@@ -1306,23 +1390,23 @@
    {
     "term": "astra",
     "kind": "word",
-    "count_7d": 6,
-    "count_28d_before": 27,
-    "lift": -0.03,
-    "docs": 6,
-    "share": 0.0176,
-    "sample": "@Dimillian What do you mean 6.3 Astra is cooked.",
-    "sample_url": "https://x.com/thsottiaux/status/2134450547923259663",
-    "sample_ts": "2026-12-20T00:47:21Z"
+    "count_7d": 5,
+    "count_28d_before": 28,
+    "lift": -0.43,
+    "docs": 5,
+    "share": 0.0134,
+    "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
+    "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
+    "sample_ts": "2026-12-21T07:38:26Z"
    },
    {
     "term": "gpt",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 24,
-    "lift": -0.77,
+    "lift": -0.88,
     "docs": 3,
-    "share": 0.0088,
+    "share": 0.008,
     "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
     "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
     "sample_ts": "2026-12-21T07:38:26Z"
@@ -1332,9 +1416,9 @@
     "kind": "phrase",
     "count_7d": 2,
     "count_28d_before": 22,
-    "lift": -1.14,
+    "lift": -1.25,
     "docs": 2,
-    "share": 0.0059,
+    "share": 0.0054,
     "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
     "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
     "sample_ts": "2026-12-21T07:38:26Z"
@@ -1343,13 +1427,89 @@
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 2,
-  "count_72h": 3,
-  "count_7d": 5,
-  "since_last_reset": 2,
+  "count_24h": 6,
+  "count_72h": 6,
+  "count_7d": 7,
+  "since_last_reset": 5,
   "baseline_per_day": 0.54,
-  "level": "elevated",
+  "level": "high",
   "items": [
+   {
+    "id": "2136996318010884315",
+    "ts": "2026-12-27T01:23:20+00:00",
+    "ts_local": "2026-12-27 09:23",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "Better be on top of your token game with a name like that",
+    "url": "https://x.com/thsottiaux/status/2136996318010884315",
+    "sources": [
+     "page"
+    ],
+    "forward": false,
+    "after_last_reset": true,
+    "age_hours": 0.1
+   },
+   {
+    "id": "2136995950824673692",
+    "ts": "2026-12-27T01:21:52+00:00",
+    "ts_local": "2026-12-27 09:21",
+    "kind": "related",
+    "label": "相关",
+    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+    "url": "https://x.com/thsottiaux/status/2136995950824673692",
+    "sources": [
+     "feed",
+     "page"
+    ],
+    "forward": true,
+    "after_last_reset": true,
+    "age_hours": 0.1
+   },
+   {
+    "id": "2136995636528726368",
+    "ts": "2026-12-27T01:20:37+00:00",
+    "ts_local": "2026-12-27 09:20",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "Was stuck, got through",
+    "url": "https://x.com/thsottiaux/status/2136995636528726368",
+    "sources": [
+     "page"
+    ],
+    "forward": false,
+    "after_last_reset": true,
+    "age_hours": 0.2
+   },
+   {
+    "id": "2136995607223169235",
+    "ts": "2026-12-27T01:20:30+00:00",
+    "ts_local": "2026-12-27 09:20",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "Was stuck, got through",
+    "url": "https://x.com/thsottiaux/status/2136995607223169235",
+    "sources": [
+     "page"
+    ],
+    "forward": false,
+    "after_last_reset": true,
+    "age_hours": 0.2
+   },
+   {
+    "id": "2136995593327456383",
+    "ts": "2026-12-27T01:20:27+00:00",
+    "ts_local": "2026-12-27 09:20",
+    "kind": "talk",
+    "label": "重置话题",
+    "text": "Was stuck, got through",
+    "url": "https://x.com/thsottiaux/status/2136995593327456383",
+    "sources": [
+     "page"
+    ],
+    "forward": false,
+    "after_last_reset": true,
+    "age_hours": 0.2
+   },
    {
     "id": "2136713824992731588",
     "ts": "2026-12-26T06:40:48+00:00",
@@ -1363,24 +1523,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 15.5
-   },
-   {
-    "id": "2136595292728484104",
-    "ts": "2026-12-25T22:49:48+00:00",
-    "ts_local": "2026-12-26 06:49",
-    "kind": "related",
-    "label": "相关",
-    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
-    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-    "sources": [
-     "feed",
-     "page"
-    ],
-    "forward": true,
-    "after_last_reset": true,
-    "age_hours": 23.4
+    "after_last_reset": false,
+    "age_hours": 18.8
    },
    {
     "id": "2135894450614550969",
@@ -1395,7 +1539,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 69.8
+    "age_hours": 73.1
    },
    {
     "id": "2134450744753549321",
@@ -1410,7 +1554,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 165.4
+    "age_hours": 168.7
    },
    {
     "id": "2134413765903069224",
@@ -1426,7 +1570,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 167.8
+    "age_hours": 171.1
    },
    {
     "id": "2132328102026199477",
@@ -1441,7 +1585,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 306.0
+    "age_hours": 309.3
    },
    {
     "id": "2132228712339001574",
@@ -1456,7 +1600,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 312.6
+    "age_hours": 315.9
    },
    {
     "id": "2132177882277662828",
@@ -1471,7 +1615,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 315.9
+    "age_hours": 319.2
    }
   ]
  },
@@ -1483,7 +1627,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-26T22:11:42+00:00",
+    "at": "2026-12-27T01:29:57+00:00",
     "ok": true,
     "fetched": 2,
     "cached": 0,
@@ -1491,35 +1635,56 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-26T22:11:42+00:00"
+    "last_ok": "2026-12-27T01:29:57+00:00"
    },
    "feed": {
-    "at": "2026-12-26T22:11:43+00:00",
+    "at": "2026-12-27T01:29:57+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 0,
+    "new": 1,
     "error": null,
-    "total": 77,
+    "total": 78,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-26T22:11:43+00:00"
+    "last_ok": "2026-12-27T01:29:57+00:00"
    },
    "pipeline": {
-    "at": "2026-12-26T22:11:41+00:00",
+    "at": "2026-12-27T01:29:55+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-26T22:11:41+00:00"
+    "last_ok": "2026-12-27T01:29:55+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-26T22:11:43+00:00",
+   "checked_at": "2026-12-27T01:29:57+00:00",
    "channels": [],
    "configured": false,
-   "pending": 0,
-   "undelivered_7d": 8,
+   "pending": 3,
+   "undelivered_7d": 9,
    "last_sent": null,
    "recent": [
+    {
+     "title": "检测到全局重置",
+     "kind": "reset",
+     "created_at": "2026-12-27T01:29:57+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "出现未兑现的重置承诺",
+     "kind": "promise",
+     "created_at": "2026-12-27T01:29:57+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "重置信号 · 相关",
+     "kind": "signal",
+     "created_at": "2026-12-27T01:29:57+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "重置信号 · 相关",
      "kind": "signal",
@@ -1540,39 +1705,10 @@
      "created_at": "2026-12-26T00:28:12+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-26T00:28:12+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-25T20:28:58+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "24 小时重置概率升至 31%",
-     "kind": "probability",
-     "created_at": "2026-12-21T22:37:56+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-24T01:26:22+00:00",
-    "mode": "full",
-    "seconds": 60.1,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-24T10:16:15+00:00",
     "mode": "full",
@@ -1689,6 +1825,14 @@
     "at": "2026-12-26T22:11:41+00:00",
     "mode": "fast",
     "seconds": 2.0,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-27T01:29:55+00:00",
+    "mode": "fast",
+    "seconds": 2.5,
     "ok": true,
     "failed": [],
     "warnings": []

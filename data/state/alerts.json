@@ -515,6 +515,42 @@
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
+  },
+  {
+   "key": "reset:2136595292728484104",
+   "kind": "reset",
+   "title": "检测到全局重置",
+   "body": "北京时间 12-27 06:33 · Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+   "url": "https://x.com/thsottiaux/status/2136595292728484104",
+   "created_at": "2026-12-27T01:29:57+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "promise:2136995950824673692",
+   "kind": "promise",
+   "title": "出现未兑现的重置承诺",
+   "body": "北京时间 12-27 09:21 · Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr · 24h 概率 20%",
+   "url": "https://x.com/thsottiaux/status/2136995950824673692",
+   "created_at": "2026-12-27T01:29:57+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2136995950824673692",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-27 09:21 · Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+   "url": "https://x.com/thsottiaux/status/2136995950824673692",
+   "created_at": "2026-12-27T01:29:57+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
   }
  ],
  "bootstrapped_at": "2026-10-21T09:09:31+00:00",
@@ -602,16 +638,40 @@
   "reset:2136547424890200433",
   "promise:2136595292728484104",
   "signal:2136595292728484104",
-  "signal:2136713824992731588"
+  "signal:2136713824992731588",
+  "reset:2136595292728484104",
+  "promise:2136995950824673692",
+  "signal:2136995950824673692"
  ],
  "summary": {
-  "checked_at": "2026-12-26T22:11:43+00:00",
+  "checked_at": "2026-12-27T01:29:57+00:00",
   "channels": [],
   "configured": false,
-  "pending": 0,
-  "undelivered_7d": 8,
+  "pending": 3,
+  "undelivered_7d": 9,
   "last_sent": null,
   "recent": [
+   {
+    "title": "检测到全局重置",
+    "kind": "reset",
+    "created_at": "2026-12-27T01:29:57+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "出现未兑现的重置承诺",
+    "kind": "promise",
+    "created_at": "2026-12-27T01:29:57+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "重置信号 · 相关",
+    "kind": "signal",
+    "created_at": "2026-12-27T01:29:57+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
@@ -630,27 +690,6 @@
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
     "created_at": "2026-12-26T00:28:12+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "重置信号 · 相关",
-    "kind": "signal",
-    "created_at": "2026-12-26T00:28:12+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "重置信号 · 相关",
-    "kind": "signal",
-    "created_at": "2026-12-25T20:28:58+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "24 小时重置概率升至 31%",
-    "kind": "probability",
-    "created_at": "2026-12-21T22:37:56+00:00",
     "status": "expired",
     "reason": "no_channel"
    }
