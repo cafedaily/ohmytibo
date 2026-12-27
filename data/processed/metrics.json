@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T14:48:52.638134+00:00",
- "generated_at_local": "2026-12-27 22:48",
+ "generated_at": "2026-12-27T19:43:57.733352+00:00",
+ "generated_at_local": "2026-12-28 03:43",
  "timezone": "UTC+8",
  "posts": 1169,
  "replies": 845,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-27T03:46:02Z",
  "resets_tracked": 44,
- "p_24h": 0.2759,
- "p_48h": 0.5558,
- "modal_reset_at": "2026-12-28T22:48:52.638134+00:00",
+ "p_24h": 0.2899,
+ "p_48h": 0.5744,
+ "modal_reset_at": "2026-12-28T04:43:57.733352+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.1117,
@@ -291,14 +291,9 @@
  "topics": [
   {
    "topic": "Models",
-   "posts": 22,
-   "share": 0.177,
+   "posts": 21,
+   "share": 0.171,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
      "url": "https://x.com/thsottiaux/status/2132228712339001574",
@@ -308,13 +303,18 @@
      "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
      "url": "https://x.com/thsottiaux/status/2132228983186162023",
      "ts": "2026-12-13T21:39:39Z"
+    },
+    {
+     "text": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
+     "url": "https://x.com/thsottiaux/status/2132299722757165320",
+     "ts": "2026-12-14T02:20:44Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 16,
-   "share": 0.129,
+   "share": 0.13,
    "examples": [
     {
      "text": "@aryanshipsstuff yw",
@@ -335,14 +335,9 @@
   },
   {
    "topic": "Reset / quota",
-   "posts": 13,
-   "share": 0.105,
+   "posts": 12,
+   "share": 0.098,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
      "url": "https://x.com/thsottiaux/status/2132228712339001574",
@@ -352,19 +347,19 @@
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
      "ts": "2026-12-14T04:12:51Z"
+    },
+    {
+     "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+     "url": "https://x.com/thsottiaux/status/2132328102026199477",
+     "ts": "2026-12-14T04:13:30Z"
     }
    ]
   },
   {
    "topic": "Plans / pricing",
-   "posts": 11,
-   "share": 0.089,
+   "posts": 10,
+   "share": 0.081,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
@@ -374,19 +369,19 @@
      "text": "@thecsguy @willdepue That's literally the prompt",
      "url": "https://x.com/thsottiaux/status/2132338270067716576",
      "ts": "2026-12-14T04:53:55Z"
+    },
+    {
+     "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
+     "url": "https://x.com/thsottiaux/status/2132540379354513494",
+     "ts": "2026-12-14T18:17:01Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
-   "posts": 6,
-   "share": 0.048,
+   "posts": 5,
+   "share": 0.041,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "Ended up handing out 600 codes. Here is a small recap of what happened. https://t.co/rpq96BXRVx https://t.co/UsJrABYZBY",
      "url": "https://x.com/thsottiaux/status/2132238759802675613",
@@ -396,13 +391,18 @@
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
      "ts": "2026-12-14T04:12:51Z"
+    },
+    {
+     "text": "@Kappaemmedev yw",
+     "url": "https://x.com/thsottiaux/status/2132542087426179517",
+     "ts": "2026-12-14T18:23:49Z"
     }
    ]
   },
   {
    "topic": "Growth / milestones",
    "posts": 5,
-   "share": 0.04,
+   "share": 0.041,
    "examples": [
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
@@ -1498,7 +1498,7 @@
    "date": "2026-12-24",
    "posts": 7,
    "replies": 3,
-   "likes": 33863,
+   "likes": 33875,
    "engagement_replies": 8715,
    "reset": 0,
    "banked": 0
@@ -1516,8 +1516,8 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 103278,
-   "engagement_replies": 15434,
+   "likes": 104037,
+   "engagement_replies": 15457,
    "reset": 1,
    "banked": 0
   },
@@ -1525,8 +1525,8 @@
    "date": "2026-12-27",
    "posts": 12,
    "replies": 9,
-   "likes": 64500,
-   "engagement_replies": 10008,
+   "likes": 69349,
+   "engagement_replies": 10514,
    "reset": 1,
    "banked": 0
   }

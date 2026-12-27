@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-27T14:48:52.638134+00:00",
- "generated_local": "2026-12-27 22:48",
+ "generated_at": "2026-12-27T19:43:57.733352+00:00",
+ "generated_local": "2026-12-28 03:43",
  "forecast": {
-  "p_24h": 0.2759,
-  "p_48h": 0.5558,
-  "p_72h": 0.723,
-  "p_7d": 0.9188,
+  "p_24h": 0.2899,
+  "p_48h": 0.5744,
+  "p_72h": 0.731,
+  "p_7d": 0.9215,
   "last_reset": "2026-12-26T22:33:59+00:00",
   "last_reset_local": "2026-12-27 06:33",
-  "modal_reset_at": "2026-12-28T22:48:52.638134+00:00",
-  "modal_reset_local": "2026-12-29 06:48",
-  "hours_since_last_reset": 16.25,
+  "modal_reset_at": "2026-12-28T04:43:57.733352+00:00",
+  "modal_reset_local": "2026-12-28 12:43",
+  "hours_since_last_reset": 21.17,
   "reset_count": 44,
   "mean_gap_days": 4.46,
   "median_gap_days": 2.33,
@@ -27,47 +27,47 @@
   "weekly": [
    {
     "date": "2026-12-27",
-    "p": 0.1153
+    "p": 0.0888
    },
    {
     "date": "2026-12-28",
-    "p": 0.2878
+    "p": 0.2964
    },
    {
     "date": "2026-12-29",
-    "p": 0.2443
+    "p": 0.2516
    },
    {
     "date": "2026-12-30",
-    "p": 0.1203
+    "p": 0.1239
    },
    {
     "date": "2026-12-31",
-    "p": 0.0546
+    "p": 0.0563
    },
    {
     "date": "2027-01-01",
-    "p": 0.0349
+    "p": 0.036
    },
    {
     "date": "2027-01-02",
-    "p": 0.0375
+    "p": 0.0386
    },
    {
     "date": "2027-01-03",
-    "p": 0.0404
+    "p": 0.0416
    },
    {
     "date": "2027-01-04",
-    "p": 0.0265
+    "p": 0.0273
    },
    {
     "date": "2027-01-05",
-    "p": 0.0144
+    "p": 0.0148
    },
    {
     "date": "2027-01-06",
-    "p": 0.0048
+    "p": 0.006
    }
   ],
   "pending_promise": {
@@ -1134,7 +1134,7 @@
    "date": "2026-12-24",
    "posts": 7,
    "replies": 3,
-   "likes": 33863,
+   "likes": 33875,
    "engagement_replies": 8715,
    "reset": 0,
    "banked": 0
@@ -1152,8 +1152,8 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 103278,
-   "engagement_replies": 15434,
+   "likes": 104037,
+   "engagement_replies": 15457,
    "reset": 1,
    "banked": 0
   },
@@ -1161,8 +1161,8 @@
    "date": "2026-12-27",
    "posts": 12,
    "replies": 9,
-   "likes": 64500,
-   "engagement_replies": 10008,
+   "likes": 69349,
+   "engagement_replies": 10514,
    "reset": 1,
    "banked": 0
   }
@@ -1455,7 +1455,7 @@
   "count_72h": 6,
   "count_7d": 7,
   "since_last_reset": 5,
-  "baseline_per_day": 0.54,
+  "baseline_per_day": 0.57,
   "level": "high",
   "items": [
    {
@@ -1471,7 +1471,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 13.4
+    "age_hours": 18.3
    },
    {
     "id": "2136995950824673692",
@@ -1487,7 +1487,7 @@
     ],
     "forward": true,
     "after_last_reset": true,
-    "age_hours": 13.5
+    "age_hours": 18.4
    },
    {
     "id": "2136995636528726368",
@@ -1502,7 +1502,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 13.5
+    "age_hours": 18.4
    },
    {
     "id": "2136995607223169235",
@@ -1517,7 +1517,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 13.5
+    "age_hours": 18.4
    },
    {
     "id": "2136995593327456383",
@@ -1532,7 +1532,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 13.5
+    "age_hours": 18.4
    },
    {
     "id": "2136713824992731588",
@@ -1548,7 +1548,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 32.1
+    "age_hours": 37.1
    },
    {
     "id": "2135894450614550969",
@@ -1563,7 +1563,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 86.4
+    "age_hours": 91.3
    },
    {
     "id": "2134450744753549321",
@@ -1578,7 +1578,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 182.0
+    "age_hours": 186.9
    },
    {
     "id": "2134413765903069224",
@@ -1594,7 +1594,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 184.5
+    "age_hours": 189.4
    },
    {
     "id": "2132328102026199477",
@@ -1609,7 +1609,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 322.6
+    "age_hours": 327.5
    },
    {
     "id": "2132228712339001574",
@@ -1624,22 +1624,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 329.2
-   },
-   {
-    "id": "2132177882277662828",
-    "ts": "2026-12-13T18:16:35+00:00",
-    "ts_local": "2026-12-14 02:16",
-    "kind": "talk",
-    "label": "重置话题",
-    "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
-    "url": "https://x.com/thsottiaux/status/2132177882277662828",
-    "sources": [
-     "page"
-    ],
-    "forward": false,
-    "after_last_reset": false,
-    "age_hours": 332.5
+    "age_hours": 334.1
    }
   ]
  },
@@ -1651,18 +1636,18 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-27T14:48:52+00:00",
+    "at": "2026-12-27T19:43:57+00:00",
     "ok": true,
-    "fetched": 2,
+    "fetched": 54,
     "cached": 0,
-    "empty": 0,
+    "empty": 7,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T14:48:52+00:00"
+    "last_ok": "2026-12-27T19:43:57+00:00"
    },
    "feed": {
-    "at": "2026-12-27T14:48:52+00:00",
+    "at": "2026-12-27T19:43:57+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
@@ -1670,18 +1655,18 @@
     "error": null,
     "total": 78,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T14:48:52+00:00"
+    "last_ok": "2026-12-27T19:43:57+00:00"
    },
    "pipeline": {
-    "at": "2026-12-27T14:48:50+00:00",
+    "at": "2026-12-27T19:43:06+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T14:48:50+00:00"
+    "last_ok": "2026-12-27T19:43:06+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-27T14:48:52+00:00",
+   "checked_at": "2026-12-27T19:43:57+00:00",
    "channels": [],
    "configured": false,
    "pending": 0,
@@ -1733,14 +1718,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-25T01:18:08+00:00",
-    "mode": "full",
-    "seconds": 47.8,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-25T10:25:34+00:00",
     "mode": "full",
@@ -1857,6 +1834,14 @@
     "at": "2026-12-27T14:48:50+00:00",
     "mode": "fast",
     "seconds": 2.7,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-27T19:43:06+00:00",
+    "mode": "full",
+    "seconds": 51.1,
     "ok": true,
     "failed": [],
     "warnings": []

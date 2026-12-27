@@ -285,14 +285,9 @@
  "topics": [
   {
    "topic": "Models",
-   "posts": 22,
-   "share": 0.177,
+   "posts": 21,
+   "share": 0.171,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
      "url": "https://x.com/thsottiaux/status/2132228712339001574",
@@ -302,13 +297,18 @@
      "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
      "url": "https://x.com/thsottiaux/status/2132228983186162023",
      "ts": "2026-12-13T21:39:39Z"
+    },
+    {
+     "text": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
+     "url": "https://x.com/thsottiaux/status/2132299722757165320",
+     "ts": "2026-12-14T02:20:44Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 16,
-   "share": 0.129,
+   "share": 0.13,
    "examples": [
     {
      "text": "@aryanshipsstuff yw",
@@ -329,14 +329,9 @@
   },
   {
    "topic": "Reset / quota",
-   "posts": 13,
-   "share": 0.105,
+   "posts": 12,
+   "share": 0.098,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
      "url": "https://x.com/thsottiaux/status/2132228712339001574",
@@ -346,19 +341,19 @@
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
      "ts": "2026-12-14T04:12:51Z"
+    },
+    {
+     "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+     "url": "https://x.com/thsottiaux/status/2132328102026199477",
+     "ts": "2026-12-14T04:13:30Z"
     }
    ]
   },
   {
    "topic": "Plans / pricing",
-   "posts": 11,
-   "share": 0.089,
+   "posts": 10,
+   "share": 0.081,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
@@ -368,19 +363,19 @@
      "text": "@thecsguy @willdepue That's literally the prompt",
      "url": "https://x.com/thsottiaux/status/2132338270067716576",
      "ts": "2026-12-14T04:53:55Z"
+    },
+    {
+     "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
+     "url": "https://x.com/thsottiaux/status/2132540379354513494",
+     "ts": "2026-12-14T18:17:01Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
-   "posts": 6,
-   "share": 0.048,
+   "posts": 5,
+   "share": 0.041,
    "examples": [
-    {
-     "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limi",
-     "url": "https://x.com/thsottiaux/status/2132177882277662828",
-     "ts": "2026-12-13T18:16:35Z"
-    },
     {
      "text": "Ended up handing out 600 codes. Here is a small recap of what happened. https://t.co/rpq96BXRVx https://t.co/UsJrABYZBY",
      "url": "https://x.com/thsottiaux/status/2132238759802675613",
@@ -390,13 +385,18 @@
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
      "url": "https://x.com/thsottiaux/status/2132327938427425201",
      "ts": "2026-12-14T04:12:51Z"
+    },
+    {
+     "text": "@Kappaemmedev yw",
+     "url": "https://x.com/thsottiaux/status/2132542087426179517",
+     "ts": "2026-12-14T18:23:49Z"
     }
    ]
   },
   {
    "topic": "Growth / milestones",
    "posts": 5,
-   "share": 0.04,
+   "share": 0.041,
    "examples": [
     {
      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
@@ -447,37 +447,7 @@
    "total": 3
   },
   {
-   "handle": "zhoushuijie",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "beffjezos",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "javpixel_art",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "wan73184085",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "lucas_builds",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Aly12138",
+   "handle": "jsnnsa",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -489,31 +459,7 @@
    "total": 2
   },
   {
-   "handle": "mylesBaiM",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "AdamHoltererer",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "PENGYWAN",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Lumixlvow",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "SuperformerIbby",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -525,49 +471,43 @@
    "total": 2
   },
   {
-   "handle": "s_streichsbier",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "onuro",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "TimJayas",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "snowmaker",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "josusanmartin",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "_jayyy18_13k",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "jsnnsa",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "adonis_singh",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "SuperformerIbby",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "zhoushuijie",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "PENGYWAN",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "lucas_builds",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Justrandomsfuff",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "mylesBaiM",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -579,7 +519,67 @@
    "total": 2
   },
   {
-   "handle": "Justrandomsfuff",
+   "handle": "_jayyy18_13k",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kimmonismus",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "TimJayas",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "onuro",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Aly12138",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "beffjezos",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "snowmaker",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "DaxiaZ92304",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "wan73184085",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "javpixel_art",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "s_streichsbier",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -597,7 +597,7 @@
    "propagate": 0,
    "propagated": 1,
    "usage": 2,
-   "limit": 1,
+   "limit": 0,
    "limits": 0,
    "vote": 0,
    "day": 3,
@@ -614,7 +614,7 @@
    "propagate": 1,
    "propagated": 0,
    "usage": 4,
-   "limit": 1,
+   "limit": 2,
    "limits": 0,
    "vote": 0,
    "day": 2,
@@ -640,10 +640,10 @@
   {
    "week": 3,
    "label": "21天前",
-   "reset": 3,
+   "reset": 2,
    "resets": 2,
    "reseted": 0,
-   "banked": 4,
+   "banked": 3,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
@@ -657,10 +657,10 @@
   {
    "week": 4,
    "label": "28天前",
-   "reset": 0,
+   "reset": 1,
    "resets": 0,
    "reseted": 0,
-   "banked": 1,
+   "banked": 2,
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
@@ -677,21 +677,21 @@
    "ts": "2026-12-27 09:23",
    "text": "Better be on top of your token game with a name like that",
    "url": "https://x.com/thsottiaux/status/2136996318010884315",
-   "likes": 3255,
-   "replies": 192
+   "likes": 3601,
+   "replies": 202
   },
   {
    "ts": "2026-12-27 09:21",
    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
    "url": "https://x.com/thsottiaux/status/2136995950824673692",
-   "likes": 17308,
-   "replies": 2939
+   "likes": 18177,
+   "replies": 3066
   },
   {
    "ts": "2026-12-27 09:20",
    "text": "Was stuck, got through",
    "url": "https://x.com/thsottiaux/status/2136995636528726368",
-   "likes": 117,
+   "likes": 135,
    "replies": 19
   },
   {
@@ -705,28 +705,28 @@
    "ts": "2026-12-27 09:20",
    "text": "Was stuck, got through",
    "url": "https://x.com/thsottiaux/status/2136995593327456383",
-   "likes": 165,
+   "likes": 174,
    "replies": 36
   },
   {
    "ts": "2026-12-26 14:40",
    "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
    "url": "https://x.com/thsottiaux/status/2136713824992731588",
-   "likes": 22053,
-   "replies": 2291
+   "likes": 22255,
+   "replies": 2306
   },
   {
    "ts": "2026-12-26 06:49",
    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-   "likes": 19495,
+   "likes": 19549,
    "replies": 3234
   },
   {
    "ts": "2026-12-26 03:39",
    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "url": "https://x.com/thsottiaux/status/2136547424890200433",
-   "likes": 13008,
+   "likes": 13023,
    "replies": 3141
   },
   {
