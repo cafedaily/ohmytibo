@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T13:11:12.427939+00:00",
- "generated_at_local": "2026-12-27 21:11",
+ "generated_at": "2026-12-27T14:48:52.638134+00:00",
+ "generated_at_local": "2026-12-27 22:48",
  "timezone": "UTC+8",
  "posts": 1169,
  "replies": 845,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-27T03:46:02Z",
  "resets_tracked": 44,
- "p_24h": 0.2622,
- "p_48h": 0.5372,
- "modal_reset_at": "2026-12-29T04:11:12.427939+00:00",
+ "p_24h": 0.2759,
+ "p_48h": 0.5558,
+ "modal_reset_at": "2026-12-28T22:48:52.638134+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.1117,
@@ -1516,8 +1516,8 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 103093,
-   "engagement_replies": 15428,
+   "likes": 103278,
+   "engagement_replies": 15434,
    "reset": 1,
    "banked": 0
   },
@@ -1525,8 +1525,8 @@
    "date": "2026-12-27",
    "posts": 12,
    "replies": 9,
-   "likes": 62384,
-   "engagement_replies": 9813,
+   "likes": 64500,
+   "engagement_replies": 10008,
    "reset": 1,
    "banked": 0
   }
