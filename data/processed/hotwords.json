@@ -250,7 +250,7 @@
   {
    "topic": "Models",
    "posts": 15,
-   "share": 0.165,
+   "share": 0.172,
    "examples": [
     {
      "text": "Skydive + GPT-6.3 Astra in persistent mode",
@@ -271,14 +271,9 @@
   },
   {
    "topic": "Ship-or-reset series",
-   "posts": 12,
-   "share": 0.132,
+   "posts": 11,
+   "share": 0.126,
    "examples": [
-    {
-     "text": "@signulll Fixed today with chat & work merging",
-     "url": "https://x.com/thsottiaux/status/2132596901283504283",
-     "ts": "2026-12-14T22:01:37Z"
-    },
     {
      "text": "@ajambrosino @brianchew @simonbs Ship it",
      "url": "https://x.com/thsottiaux/status/2133468245072163001",
@@ -288,13 +283,18 @@
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
      "url": "https://x.com/thsottiaux/status/2135116346262430156",
      "ts": "2026-12-21T20:53:00Z"
+    },
+    {
+     "text": "@kloss_xyz Keep trolling, we'll keep shipping",
+     "url": "https://x.com/thsottiaux/status/2135185860178116978",
+     "ts": "2026-12-22T01:29:13Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.077,
+   "share": 0.08,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -316,7 +316,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 6,
-   "share": 0.066,
+   "share": 0.069,
    "examples": [
     {
      "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want. https://t.co/dV7AaIhLyN",
@@ -338,7 +338,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.033,
+   "share": 0.034,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -360,7 +360,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 2,
-   "share": 0.022,
+   "share": 0.023,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -376,14 +376,9 @@
   },
   {
    "topic": "Reliability / incidents",
-   "posts": 2,
-   "share": 0.022,
+   "posts": 1,
+   "share": 0.011,
    "examples": [
-    {
-     "text": "@signulll Fixed today with chat & work merging",
-     "url": "https://x.com/thsottiaux/status/2132596901283504283",
-     "ts": "2026-12-14T22:01:37Z"
-    },
     {
      "text": "@ajambrosino pls fix https://t.co/0dK9MmigDl",
      "url": "https://x.com/thsottiaux/status/2134014569794417020",
@@ -400,103 +395,7 @@
    "total": 5
   },
   {
-   "handle": "Aly12138",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "s_streichsbier",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "adonis_singh",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kloss_xyz",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "ajambrosino",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "beffjezos",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "AdamHoltererer",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "TimJayas",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "SuperformerIbby",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kimmonismus",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "DaxiaZ92304",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "hydralabsai",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "jsnnsa",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "wan73184085",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "josusanmartin",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "onuro",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "javpixel_art",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -508,25 +407,37 @@
    "total": 2
   },
   {
-   "handle": "zhoushuijie",
+   "handle": "wan73184085",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "snowmaker",
+   "handle": "DaxiaZ92304",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "KinderDev",
+   "handle": "josusanmartin",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Lumixlvow",
+   "handle": "AdamHoltererer",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "adonis_singh",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "jsnnsa",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -538,7 +449,91 @@
    "total": 2
   },
   {
+   "handle": "Lumixlvow",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "s_streichsbier",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "zhoushuijie",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ajambrosino",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "SuperformerIbby",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "KinderDev",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kimmonismus",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "PENGYWAN",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "lucas_builds",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "onuro",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "TimJayas",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "snowmaker",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kloss_xyz",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Aly12138",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "hydralabsai",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -636,21 +631,21 @@
    "ts": "2026-12-27 09:23",
    "text": "Better be on top of your token game with a name like that",
    "url": "https://x.com/thsottiaux/status/2136996318010884315",
-   "likes": 4212,
+   "likes": 4224,
    "replies": 214
   },
   {
    "ts": "2026-12-27 09:21",
    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
    "url": "https://x.com/thsottiaux/status/2136995950824673692",
-   "likes": 19756,
-   "replies": 3383
+   "likes": 19794,
+   "replies": 3388
   },
   {
    "ts": "2026-12-27 09:20",
    "text": "Was stuck, got through",
    "url": "https://x.com/thsottiaux/status/2136995636528726368",
-   "likes": 200,
+   "likes": 202,
    "replies": 21
   },
   {
@@ -671,14 +666,14 @@
    "ts": "2026-12-26 14:40",
    "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
    "url": "https://x.com/thsottiaux/status/2136713824992731588",
-   "likes": 22815,
-   "replies": 2364
+   "likes": 22949,
+   "replies": 2393
   },
   {
    "ts": "2026-12-26 06:49",
    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-   "likes": 19667,
+   "likes": 19697,
    "replies": 3235
   },
   {

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T20:57:21.863927+00:00",
- "generated_at_local": "2026-12-29 04:57",
+ "generated_at": "2026-12-28T22:24:51.298880+00:00",
+ "generated_at_local": "2026-12-29 06:24",
  "timezone": "UTC+8",
  "posts": 1170,
  "replies": 845,
@@ -8,16 +8,16 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2026-12-28T00:04:56Z",
  "resets_tracked": 45,
- "p_24h": 0.2128,
- "p_48h": 0.4441,
- "modal_reset_at": "2026-12-30T04:57:21.863927+00:00",
+ "p_24h": 0.2244,
+ "p_48h": 0.4606,
+ "modal_reset_at": "2026-12-30T04:24:51.298880+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1274,
+  "brier": 0.1301,
   "brier_baseline": 0.1178,
-  "logloss": 0.4346,
+  "logloss": 0.4442,
   "logloss_baseline": 0.3983,
-  "skill": -0.091,
+  "skill": -0.115,
   "base_rate": 0.1364
  },
  "top_terms": [
@@ -268,7 +268,7 @@
   {
    "topic": "Models",
    "posts": 15,
-   "share": 0.165,
+   "share": 0.172,
    "examples": [
     {
      "text": "Skydive + GPT-6.3 Astra in persistent mode",
@@ -289,14 +289,9 @@
   },
   {
    "topic": "Ship-or-reset series",
-   "posts": 12,
-   "share": 0.132,
+   "posts": 11,
+   "share": 0.126,
    "examples": [
-    {
-     "text": "@signulll Fixed today with chat & work merging",
-     "url": "https://x.com/thsottiaux/status/2132596901283504283",
-     "ts": "2026-12-14T22:01:37Z"
-    },
     {
      "text": "@ajambrosino @brianchew @simonbs Ship it",
      "url": "https://x.com/thsottiaux/status/2133468245072163001",
@@ -306,13 +301,18 @@
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
      "url": "https://x.com/thsottiaux/status/2135116346262430156",
      "ts": "2026-12-21T20:53:00Z"
+    },
+    {
+     "text": "@kloss_xyz Keep trolling, we'll keep shipping",
+     "url": "https://x.com/thsottiaux/status/2135185860178116978",
+     "ts": "2026-12-22T01:29:13Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
    "posts": 7,
-   "share": 0.077,
+   "share": 0.08,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -334,7 +334,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 6,
-   "share": 0.066,
+   "share": 0.069,
    "examples": [
     {
      "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want. https://t.co/dV7AaIhLyN",
@@ -356,7 +356,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 3,
-   "share": 0.033,
+   "share": 0.034,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -378,7 +378,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 2,
-   "share": 0.022,
+   "share": 0.023,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -394,14 +394,9 @@
   },
   {
    "topic": "Reliability / incidents",
-   "posts": 2,
-   "share": 0.022,
+   "posts": 1,
+   "share": 0.011,
    "examples": [
-    {
-     "text": "@signulll Fixed today with chat & work merging",
-     "url": "https://x.com/thsottiaux/status/2132596901283504283",
-     "ts": "2026-12-14T22:01:37Z"
-    },
     {
      "text": "@ajambrosino pls fix https://t.co/0dK9MmigDl",
      "url": "https://x.com/thsottiaux/status/2134014569794417020",
@@ -1469,7 +1464,7 @@
    "date": "2026-12-24",
    "posts": 7,
    "replies": 3,
-   "likes": 33900,
+   "likes": 33913,
    "engagement_replies": 8715,
    "reset": 0,
    "banked": 0
@@ -1478,7 +1473,7 @@
    "date": "2026-12-25",
    "posts": 1,
    "replies": 1,
-   "likes": 453,
+   "likes": 455,
    "engagement_replies": 246,
    "reset": 0,
    "banked": 0
@@ -1487,8 +1482,8 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 105395,
-   "engagement_replies": 15556,
+   "likes": 105762,
+   "engagement_replies": 15585,
    "reset": 1,
    "banked": 0
   },
@@ -1496,8 +1491,8 @@
    "date": "2026-12-27",
    "posts": 12,
    "replies": 9,
-   "likes": 77966,
-   "engagement_replies": 11443,
+   "likes": 78572,
+   "engagement_replies": 11466,
    "reset": 1,
    "banked": 0
   },
@@ -1505,8 +1500,8 @@
    "date": "2026-12-28",
    "posts": 1,
    "replies": 0,
-   "likes": 29071,
-   "engagement_replies": 6151,
+   "likes": 29328,
+   "engagement_replies": 6272,
    "reset": 1,
    "banked": 0
   }
