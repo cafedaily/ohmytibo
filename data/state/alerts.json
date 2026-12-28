@@ -571,7 +571,7 @@
    "body": "北京时间 12-28 08:02 · Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by…",
    "url": "https://x.com/thsottiaux/status/2136995950824673692",
    "created_at": "2026-12-28T01:03:47+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -670,10 +670,10 @@
   "reset:2136995950824673692"
  ],
  "summary": {
-  "checked_at": "2026-12-28T11:23:20+00:00",
+  "checked_at": "2026-12-28T20:57:21+00:00",
   "channels": [],
   "configured": false,
-  "pending": 1,
+  "pending": 0,
   "undelivered_7d": 11,
   "last_sent": null,
   "recent": [
@@ -681,7 +681,7 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2026-12-28T01:03:47+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
