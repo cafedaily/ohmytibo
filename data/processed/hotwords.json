@@ -8,7 +8,7 @@
    "count_28d_before": 0,
    "lift": 3.46,
    "docs": 5,
-   "share": 0.0124,
+   "share": 0.015,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -20,7 +20,7 @@
    "count_28d_before": 0,
    "lift": 3.17,
    "docs": 4,
-   "share": 0.01,
+   "share": 0.012,
    "sample": "Merry Christmas",
    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
    "sample_ts": "2026-12-25T19:34:45Z"
@@ -32,7 +32,7 @@
    "count_28d_before": 0,
    "lift": 3.17,
    "docs": 4,
-   "share": 0.01,
+   "share": 0.012,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -44,10 +44,22 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.009,
    "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
    "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
    "sample_ts": "2026-12-22T01:37:46Z"
+  },
+  {
+   "term": "through",
+   "kind": "word",
+   "count_7d": 6,
+   "count_28d_before": 3,
+   "lift": 2.5,
+   "docs": 6,
+   "share": 0.018,
+   "sample": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example i",
+   "sample_url": "https://x.com/thsottiaux/status/2135265881873690766",
+   "sample_ts": "2026-12-22T06:47:12Z"
   },
   {
    "term": "merry christmas",
@@ -56,31 +68,19 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.005,
+   "share": 0.006,
    "sample": "Merry Christmas",
    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
    "sample_ts": "2026-12-25T19:34:45Z"
-  },
-  {
-   "term": "through",
-   "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 3,
-   "lift": 2.31,
-   "docs": 6,
-   "share": 0.0149,
-   "sample": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example i",
-   "sample_url": "https://x.com/thsottiaux/status/2135265881873690766",
-   "sample_ts": "2026-12-22T06:47:12Z"
   },
   {
    "term": "game",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.18,
+   "lift": 2.29,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.009,
    "sample": "@adonis_singh look mom, no game engine",
    "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
    "sample_ts": "2026-12-23T23:50:23Z"
@@ -90,9 +90,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.18,
+   "lift": 2.29,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.009,
    "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
    "sample_ts": "2026-12-25T22:49:48Z"
@@ -102,9 +102,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 4,
-   "lift": 1.51,
+   "lift": 1.73,
    "docs": 4,
-   "share": 0.01,
+   "share": 0.012,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
    "sample_ts": "2026-12-25T19:39:35Z"
@@ -114,9 +114,9 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 9,
-   "lift": 0.91,
+   "lift": 1.18,
    "docs": 5,
-   "share": 0.0124,
+   "share": 0.015,
    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
    "sample_ts": "2026-12-24T00:24:54Z"
@@ -124,38 +124,14 @@
   {
    "term": "astra",
    "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 28,
-   "lift": -0.55,
-   "docs": 5,
-   "share": 0.0124,
-   "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
-   "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
-   "sample_ts": "2026-12-21T07:38:26Z"
-  },
-  {
-   "term": "gpt",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 24,
-   "lift": -1.0,
-   "docs": 3,
-   "share": 0.0075,
-   "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
-   "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
-   "sample_ts": "2026-12-21T07:38:26Z"
-  },
-  {
-   "term": "gpt astra",
-   "kind": "phrase",
-   "count_7d": 2,
-   "count_28d_before": 22,
-   "lift": -1.37,
-   "docs": 2,
-   "share": 0.005,
-   "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
-   "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
-   "sample_ts": "2026-12-21T07:38:26Z"
+   "count_7d": 4,
+   "count_28d_before": 29,
+   "lift": -0.58,
+   "docs": 4,
+   "share": 0.012,
+   "sample": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra",
+   "sample_url": "https://x.com/thsottiaux/status/2135264206672781354",
+   "sample_ts": "2026-12-22T06:40:32Z"
   }
  ],
  "top": [
@@ -164,9 +140,9 @@
    "kind": "word",
    "count_7d": 6,
    "count_28d_before": 3,
-   "lift": 2.31,
+   "lift": 2.5,
    "docs": 6,
-   "share": 0.0149,
+   "share": 0.018,
    "sample": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example i",
    "sample_url": "https://x.com/thsottiaux/status/2135265881873690766",
    "sample_ts": "2026-12-22T06:47:12Z"
@@ -178,7 +154,7 @@
    "count_28d_before": 0,
    "lift": 3.46,
    "docs": 5,
-   "share": 0.0124,
+   "share": 0.015,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -188,24 +164,12 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 9,
-   "lift": 0.91,
+   "lift": 1.18,
    "docs": 5,
-   "share": 0.0124,
+   "share": 0.015,
    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
    "sample_ts": "2026-12-24T00:24:54Z"
-  },
-  {
-   "term": "astra",
-   "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 28,
-   "lift": -0.55,
-   "docs": 5,
-   "share": 0.0124,
-   "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
-   "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
-   "sample_ts": "2026-12-21T07:38:26Z"
   },
   {
    "term": "christmas",
@@ -214,7 +178,7 @@
    "count_28d_before": 0,
    "lift": 3.17,
    "docs": 4,
-   "share": 0.01,
+   "share": 0.012,
    "sample": "Merry Christmas",
    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
    "sample_ts": "2026-12-25T19:34:45Z"
@@ -224,12 +188,24 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 4,
-   "lift": 1.51,
+   "lift": 1.73,
    "docs": 4,
-   "share": 0.01,
+   "share": 0.012,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
    "sample_ts": "2026-12-25T19:39:35Z"
+  },
+  {
+   "term": "astra",
+   "kind": "word",
+   "count_7d": 4,
+   "count_28d_before": 29,
+   "lift": -0.58,
+   "docs": 4,
+   "share": 0.012,
+   "sample": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra",
+   "sample_url": "https://x.com/thsottiaux/status/2135264206672781354",
+   "sample_ts": "2026-12-22T06:40:32Z"
   },
   {
    "term": "second",
@@ -238,7 +214,7 @@
    "count_28d_before": 0,
    "lift": 2.81,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.009,
    "sample": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
    "sample_url": "https://x.com/thsottiaux/status/2135188013458305415",
    "sample_ts": "2026-12-22T01:37:46Z"
@@ -248,9 +224,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.18,
+   "lift": 2.29,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.009,
    "sample": "@adonis_singh look mom, no game engine",
    "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
    "sample_ts": "2026-12-23T23:50:23Z"
@@ -260,55 +236,43 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.18,
+   "lift": 2.29,
    "docs": 3,
-   "share": 0.0075,
+   "share": 0.009,
    "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
    "sample_ts": "2026-12-25T22:49:48Z"
-  },
-  {
-   "term": "gpt",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 24,
-   "lift": -1.0,
-   "docs": 3,
-   "share": 0.0075,
-   "sample": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in",
-   "sample_url": "https://x.com/thsottiaux/status/2134916389551132815",
-   "sample_ts": "2026-12-21T07:38:26Z"
   }
  ],
- "tokens_recent": 402,
- "tokens_base": 1485,
+ "tokens_recent": 334,
+ "tokens_base": 1553,
  "topics": [
   {
    "topic": "Models",
-   "posts": 19,
-   "share": 0.165,
+   "posts": 17,
+   "share": 0.159,
    "examples": [
-    {
-     "text": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
-     "url": "https://x.com/thsottiaux/status/2132299722757165320",
-     "ts": "2026-12-14T02:20:44Z"
-    },
-    {
-     "text": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games ",
-     "url": "https://x.com/thsottiaux/status/2132375249044042232",
-     "ts": "2026-12-14T07:20:51Z"
-    },
     {
      "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?",
      "url": "https://x.com/thsottiaux/status/2132540349994438860",
      "ts": "2026-12-14T18:16:54Z"
+    },
+    {
+     "text": "The team wants another round of feedback on Daybreak. Do you use the plugin or the models? What could be better?",
+     "url": "https://x.com/thsottiaux/status/2132541970656772548",
+     "ts": "2026-12-14T18:23:21Z"
+    },
+    {
+     "text": "Skydive + GPT-6.3 Astra in persistent mode",
+     "url": "https://x.com/thsottiaux/status/2132943121143239029",
+     "ts": "2026-12-15T20:57:22Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 16,
-   "share": 0.139,
+   "share": 0.15,
    "examples": [
     {
      "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
@@ -329,58 +293,53 @@
   },
   {
    "topic": "Reset / quota",
-   "posts": 11,
-   "share": 0.096,
+   "posts": 9,
+   "share": 0.084,
    "examples": [
-    {
-     "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
-     "url": "https://x.com/thsottiaux/status/2132327938427425201",
-     "ts": "2026-12-14T04:12:51Z"
-    },
-    {
-     "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
-     "url": "https://x.com/thsottiaux/status/2132328102026199477",
-     "ts": "2026-12-14T04:13:30Z"
-    },
     {
      "text": "@Bluethenics Instant is unlimited",
      "url": "https://x.com/thsottiaux/status/2132548537225527550",
      "ts": "2026-12-14T18:49:26Z"
+    },
+    {
+     "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on Mac",
+     "url": "https://x.com/thsottiaux/status/2132558049995010532",
+     "ts": "2026-12-14T19:27:14Z"
+    },
+    {
+     "text": "Microsoft Windows https://t.co/lswlEP6ypm",
+     "url": "https://x.com/thsottiaux/status/2134161957360218387",
+     "ts": "2026-12-19T05:40:36Z"
     }
    ]
   },
   {
    "topic": "Plans / pricing",
-   "posts": 10,
-   "share": 0.087,
+   "posts": 8,
+   "share": 0.075,
    "examples": [
-    {
-     "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
-     "url": "https://x.com/thsottiaux/status/2132327938427425201",
-     "ts": "2026-12-14T04:12:51Z"
-    },
-    {
-     "text": "@thecsguy @willdepue That's literally the prompt",
-     "url": "https://x.com/thsottiaux/status/2132338270067716576",
-     "ts": "2026-12-14T04:53:55Z"
-    },
     {
      "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
      "url": "https://x.com/thsottiaux/status/2132540379354513494",
      "ts": "2026-12-14T18:17:01Z"
+    },
+    {
+     "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on Mac",
+     "url": "https://x.com/thsottiaux/status/2132558049995010532",
+     "ts": "2026-12-14T19:27:14Z"
+    },
+    {
+     "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want. https://t.co/dV7AaIhLyN",
+     "url": "https://x.com/thsottiaux/status/2133467480266011127",
+     "ts": "2026-12-17T07:40:59Z"
     }
    ]
   },
   {
    "topic": "Growth / milestones",
-   "posts": 5,
-   "share": 0.043,
+   "posts": 4,
+   "share": 0.037,
    "examples": [
-    {
-     "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
-     "url": "https://x.com/thsottiaux/status/2132327938427425201",
-     "ts": "2026-12-14T04:12:51Z"
-    },
     {
      "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on Mac",
      "url": "https://x.com/thsottiaux/status/2132558049995010532",
@@ -390,19 +349,19 @@
      "text": "Alex, we have other users",
      "url": "https://x.com/thsottiaux/status/2134450744753549321",
      "ts": "2026-12-20T00:48:08Z"
+    },
+    {
+     "text": "Daybreak users, what could we improve? Big or small.",
+     "url": "https://x.com/thsottiaux/status/2135243751832363451",
+     "ts": "2026-12-22T05:19:16Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
-   "posts": 4,
-   "share": 0.035,
+   "posts": 3,
+   "share": 0.028,
    "examples": [
-    {
-     "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one",
-     "url": "https://x.com/thsottiaux/status/2132327938427425201",
-     "ts": "2026-12-14T04:12:51Z"
-    },
     {
      "text": "@Kappaemmedev yw",
      "url": "https://x.com/thsottiaux/status/2132542087426179517",
@@ -412,13 +371,18 @@
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
      "url": "https://x.com/thsottiaux/status/2135089206490013913",
      "ts": "2026-12-21T19:05:09Z"
+    },
+    {
+     "text": "@wan73184085 What happened",
+     "url": "https://x.com/thsottiaux/status/2135243967897931967",
+     "ts": "2026-12-22T05:20:07Z"
     }
    ]
   },
   {
    "topic": "Reliability / incidents",
    "posts": 2,
-   "share": 0.017,
+   "share": 0.019,
    "examples": [
     {
      "text": "@signulll Fixed today with chat & work merging",
@@ -447,7 +411,7 @@
    "total": 3
   },
   {
-   "handle": "onuro",
+   "handle": "PENGYWAN",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -459,7 +423,13 @@
    "total": 2
   },
   {
-   "handle": "javpixel_art",
+   "handle": "mylesBaiM",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "snowmaker",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -471,73 +441,7 @@
    "total": 2
   },
   {
-   "handle": "mylesBaiM",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "beffjezos",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "TimJayas",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "jsnnsa",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "KinderDev",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "zhoushuijie",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "hydralabsai",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Justrandomsfuff",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "josusanmartin",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "wan73184085",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kimmonismus",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "AdamHoltererer",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -549,19 +453,31 @@
    "total": 2
   },
   {
-   "handle": "SuperformerIbby",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "DaxiaZ92304",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "Aly12138",
+   "handle": "josusanmartin",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "KinderDev",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "jsnnsa",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "wan73184085",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -573,13 +489,61 @@
    "total": 2
   },
   {
-   "handle": "PENGYWAN",
+   "handle": "onuro",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "snowmaker",
+   "handle": "zhoushuijie",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "SuperformerIbby",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "AdamHoltererer",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Aly12138",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "javpixel_art",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kloss_xyz",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "beffjezos",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "s_streichsbier",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "TimJayas",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -596,7 +560,7 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 1,
-   "usage": 1,
+   "usage": 0,
    "limit": 0,
    "limits": 0,
    "vote": 0,
@@ -613,7 +577,7 @@
    "eod": 1,
    "propagate": 1,
    "propagated": 0,
-   "usage": 5,
+   "usage": 6,
    "limit": 2,
    "limits": 0,
    "vote": 0,
@@ -677,22 +641,22 @@
    "ts": "2026-12-27 09:23",
    "text": "Better be on top of your token game with a name like that",
    "url": "https://x.com/thsottiaux/status/2136996318010884315",
-   "likes": 3925,
-   "replies": 209
+   "likes": 4150,
+   "replies": 212
   },
   {
    "ts": "2026-12-27 09:21",
    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
    "url": "https://x.com/thsottiaux/status/2136995950824673692",
-   "likes": 18998,
-   "replies": 3347
+   "likes": 19477,
+   "replies": 3372
   },
   {
    "ts": "2026-12-27 09:20",
    "text": "Was stuck, got through",
    "url": "https://x.com/thsottiaux/status/2136995636528726368",
-   "likes": 172,
-   "replies": 19
+   "likes": 187,
+   "replies": 21
   },
   {
    "ts": "2026-12-27 09:20",
@@ -705,28 +669,28 @@
    "ts": "2026-12-27 09:20",
    "text": "Was stuck, got through",
    "url": "https://x.com/thsottiaux/status/2136995593327456383",
-   "likes": 197,
+   "likes": 208,
    "replies": 36
   },
   {
    "ts": "2026-12-26 14:40",
    "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
    "url": "https://x.com/thsottiaux/status/2136713824992731588",
-   "likes": 22432,
-   "replies": 2326
+   "likes": 22815,
+   "replies": 2364
   },
   {
    "ts": "2026-12-26 06:49",
    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-   "likes": 19591,
+   "likes": 19667,
    "replies": 3235
   },
   {
    "ts": "2026-12-26 03:39",
    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "url": "https://x.com/thsottiaux/status/2136547424890200433",
-   "likes": 13026,
+   "likes": 13028,
    "replies": 3141
   },
   {
