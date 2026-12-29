@@ -575,6 +575,42 @@
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
+  },
+  {
+   "key": "reset:2137685978311720999",
+   "kind": "reset",
+   "title": "检测到全局重置",
+   "body": "北京时间 12-29 07:32 · We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by…",
+   "url": "https://x.com/thsottiaux/status/2137685978311720999",
+   "created_at": "2026-12-29T03:31:12+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "promise:2137714741552595054",
+   "kind": "promise",
+   "title": "出现未兑现的重置承诺",
+   "body": "北京时间 12-29 08:58 · We will reset again tomorrow · 24h 概率 24%",
+   "url": "https://x.com/thsottiaux/status/2137714741552595054",
+   "created_at": "2026-12-29T03:31:12+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2137714741552595054",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-29 08:58 · We will reset again tomorrow",
+   "url": "https://x.com/thsottiaux/status/2137714741552595054",
+   "created_at": "2026-12-29T03:31:12+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
   }
  ],
  "bootstrapped_at": "2026-10-21T09:09:31+00:00",
@@ -667,16 +703,40 @@
   "promise:2136995950824673692",
   "signal:2136995950824673692",
   "p24:30:2026-12-26T22:33:59+00:00",
-  "reset:2136995950824673692"
+  "reset:2136995950824673692",
+  "reset:2137685978311720999",
+  "promise:2137714741552595054",
+  "signal:2137714741552595054"
  ],
  "summary": {
-  "checked_at": "2026-12-28T22:24:51+00:00",
+  "checked_at": "2026-12-29T03:31:12+00:00",
   "channels": [],
   "configured": false,
-  "pending": 0,
-  "undelivered_7d": 11,
+  "pending": 3,
+  "undelivered_7d": 13,
   "last_sent": null,
   "recent": [
+   {
+    "title": "检测到全局重置",
+    "kind": "reset",
+    "created_at": "2026-12-29T03:31:12+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "出现未兑现的重置承诺",
+    "kind": "promise",
+    "created_at": "2026-12-29T03:31:12+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "重置信号 · 相关",
+    "kind": "signal",
+    "created_at": "2026-12-29T03:31:12+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
    {
     "title": "检测到全局重置",
     "kind": "reset",
@@ -695,27 +755,6 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2026-12-27T01:29:57+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "出现未兑现的重置承诺",
-    "kind": "promise",
-    "created_at": "2026-12-27T01:29:57+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "重置信号 · 相关",
-    "kind": "signal",
-    "created_at": "2026-12-27T01:29:57+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "重置信号 · 相关",
-    "kind": "signal",
-    "created_at": "2026-12-26T09:53:34+00:00",
     "status": "expired",
     "reason": "no_channel"
    }
