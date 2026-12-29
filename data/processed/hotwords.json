@@ -8,7 +8,7 @@
    "count_28d_before": 0,
    "lift": 3.46,
    "docs": 3,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
    "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
    "sample_ts": "2026-12-23T20:34:15Z"
@@ -20,7 +20,7 @@
    "count_28d_before": 0,
    "lift": 3.46,
    "docs": 5,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -30,9 +30,9 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 3.25,
+   "lift": 3.22,
    "docs": 2,
-   "share": 0.016,
+   "share": 0.0157,
    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
    "sample_ts": "2026-12-29T01:06:12Z"
@@ -44,7 +44,7 @@
    "count_28d_before": 0,
    "lift": 3.17,
    "docs": 4,
-   "share": 0.0092,
+   "share": 0.009,
    "sample": "Merry Christmas",
    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
    "sample_ts": "2026-12-25T19:34:45Z"
@@ -56,7 +56,7 @@
    "count_28d_before": 0,
    "lift": 3.17,
    "docs": 4,
-   "share": 0.0092,
+   "share": 0.009,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -66,9 +66,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 2.51,
+   "lift": 2.48,
    "docs": 3,
-   "share": 0.0092,
+   "share": 0.009,
    "sample": "Better be on top of your token game with a name like that",
    "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
    "sample_ts": "2026-12-27T01:23:20Z"
@@ -80,7 +80,7 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 2,
-   "share": 0.0046,
+   "share": 0.0045,
    "sample": "Merry Christmas",
    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
    "sample_ts": "2026-12-25T19:34:45Z"
@@ -92,19 +92,31 @@
    "count_28d_before": 0,
    "lift": 2.32,
    "docs": 1,
-   "share": 0.0046,
+   "share": 0.0045,
    "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
    "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
    "sample_ts": "2026-12-29T01:13:02Z"
+  },
+  {
+   "term": "through",
+   "kind": "word",
+   "count_7d": 5,
+   "count_28d_before": 2,
+   "lift": 2.31,
+   "docs": 5,
+   "share": 0.0112,
+   "sample": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+   "sample_url": "https://x.com/thsottiaux/status/2135870320909381660",
+   "sample_ts": "2026-12-23T22:49:01Z"
   },
   {
    "term": "game",
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.15,
+   "lift": 2.12,
    "docs": 3,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "@adonis_singh look mom, no game engine",
    "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
    "sample_ts": "2026-12-23T23:50:23Z"
@@ -114,9 +126,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.15,
+   "lift": 2.12,
    "docs": 3,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
    "sample_ts": "2026-12-25T22:49:48Z"
@@ -126,33 +138,21 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.15,
+   "lift": 2.12,
    "docs": 1,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
    "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
    "sample_ts": "2026-12-29T01:13:02Z"
-  },
-  {
-   "term": "through",
-   "kind": "word",
-   "count_7d": 5,
-   "count_28d_before": 3,
-   "lift": 2.01,
-   "docs": 5,
-   "share": 0.0114,
-   "sample": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
-   "sample_url": "https://x.com/thsottiaux/status/2135870320909381660",
-   "sample_ts": "2026-12-23T22:49:01Z"
   },
   {
    "term": "pst",
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 4,
-   "lift": 1.73,
+   "lift": 1.68,
    "docs": 5,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
    "sample_ts": "2026-12-25T19:39:35Z"
@@ -162,9 +162,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 1.7,
+   "lift": 1.66,
    "docs": 3,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
    "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
    "sample_ts": "2026-12-23T20:34:15Z"
@@ -174,9 +174,9 @@
    "kind": "phrase",
    "count_7d": 2,
    "count_28d_before": 1,
-   "lift": 1.66,
+   "lift": 1.63,
    "docs": 2,
-   "share": 0.0046,
+   "share": 0.0045,
    "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
    "sample_ts": "2026-12-25T22:49:48Z"
@@ -185,10 +185,10 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 7,
-   "count_28d_before": 9,
-   "lift": 1.28,
+   "count_28d_before": 8,
+   "lift": 1.35,
    "docs": 7,
-   "share": 0.016,
+   "share": 0.0157,
    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
    "sample_ts": "2026-12-24T00:24:54Z"
@@ -200,9 +200,9 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 3.25,
+   "lift": 3.22,
    "docs": 2,
-   "share": 0.016,
+   "share": 0.0157,
    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
    "sample_ts": "2026-12-29T01:06:12Z"
@@ -211,10 +211,10 @@
    "term": "reset",
    "kind": "word",
    "count_7d": 7,
-   "count_28d_before": 9,
-   "lift": 1.28,
+   "count_28d_before": 8,
+   "lift": 1.35,
    "docs": 7,
-   "share": 0.016,
+   "share": 0.0157,
    "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
    "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
    "sample_ts": "2026-12-24T00:24:54Z"
@@ -226,7 +226,7 @@
    "count_28d_before": 0,
    "lift": 3.46,
    "docs": 3,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
    "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
    "sample_ts": "2026-12-23T20:34:15Z"
@@ -238,7 +238,7 @@
    "count_28d_before": 0,
    "lift": 3.46,
    "docs": 5,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -247,10 +247,10 @@
    "term": "through",
    "kind": "word",
    "count_7d": 5,
-   "count_28d_before": 3,
-   "lift": 2.01,
+   "count_28d_before": 2,
+   "lift": 2.31,
    "docs": 5,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
    "sample_url": "https://x.com/thsottiaux/status/2135870320909381660",
    "sample_ts": "2026-12-23T22:49:01Z"
@@ -260,9 +260,9 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 4,
-   "lift": 1.73,
+   "lift": 1.68,
    "docs": 5,
-   "share": 0.0114,
+   "share": 0.0112,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
    "sample_ts": "2026-12-25T19:39:35Z"
@@ -274,7 +274,7 @@
    "count_28d_before": 0,
    "lift": 3.17,
    "docs": 4,
-   "share": 0.0092,
+   "share": 0.009,
    "sample": "Merry Christmas",
    "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
    "sample_ts": "2026-12-25T19:34:45Z"
@@ -284,9 +284,9 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 1,
-   "lift": 2.51,
+   "lift": 2.48,
    "docs": 3,
-   "share": 0.0092,
+   "share": 0.009,
    "sample": "Better be on top of your token game with a name like that",
    "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
    "sample_ts": "2026-12-27T01:23:20Z"
@@ -296,9 +296,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.15,
+   "lift": 2.12,
    "docs": 3,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "@adonis_singh look mom, no game engine",
    "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
    "sample_ts": "2026-12-23T23:50:23Z"
@@ -308,9 +308,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.15,
+   "lift": 2.12,
    "docs": 3,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
    "sample_ts": "2026-12-25T22:49:48Z"
@@ -320,9 +320,9 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 1,
-   "lift": 2.15,
+   "lift": 2.12,
    "docs": 1,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
    "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
    "sample_ts": "2026-12-29T01:13:02Z"
@@ -332,21 +332,21 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 1.7,
+   "lift": 1.66,
    "docs": 3,
-   "share": 0.0069,
+   "share": 0.0067,
    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
    "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
    "sample_ts": "2026-12-23T20:34:15Z"
   }
  ],
- "tokens_recent": 437,
- "tokens_base": 1515,
+ "tokens_recent": 446,
+ "tokens_base": 1460,
  "topics": [
   {
    "topic": "Models",
    "posts": 16,
-   "share": 0.178,
+   "share": 0.176,
    "examples": [
     {
      "text": "Skydive + GPT-6.3 Astra in persistent mode",
@@ -368,7 +368,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 13,
-   "share": 0.144,
+   "share": 0.143,
    "examples": [
     {
      "text": "@ajambrosino @brianchew @simonbs Ship it",
@@ -390,7 +390,7 @@
   {
    "topic": "Reset / quota",
    "posts": 9,
-   "share": 0.1,
+   "share": 0.099,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -411,8 +411,8 @@
   },
   {
    "topic": "Plans / pricing",
-   "posts": 7,
-   "share": 0.078,
+   "posts": 8,
+   "share": 0.088,
    "examples": [
     {
      "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want. https://t.co/dV7AaIhLyN",
@@ -496,7 +496,7 @@
    "total": 3
   },
   {
-   "handle": "lucas_builds",
+   "handle": "adonis_singh",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -508,7 +508,7 @@
    "total": 2
   },
   {
-   "handle": "zhoushuijie",
+   "handle": "SuperformerIbby",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -520,19 +520,7 @@
    "total": 2
   },
   {
-   "handle": "beffjezos",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "adonis_singh",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "javpixel_art",
+   "handle": "TimJayas",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -544,37 +532,19 @@
    "total": 2
   },
   {
-   "handle": "TimJayas",
+   "handle": "ajambrosino",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "mylesBaiM",
+   "handle": "zhoushuijie",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "SuperformerIbby",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Aly12138",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kimmonismus",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "neerajjj6785",
+   "handle": "javpixel_art",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -586,19 +556,49 @@
    "total": 2
   },
   {
-   "handle": "ajambrosino",
+   "handle": "Aly12138",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "AIDispatchLab",
+   "handle": "mylesBaiM",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "lucas_builds",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "kimmonismus",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "beffjezos",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "neerajjj6785",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ItzChickenYall",
    "replies": 1,
    "named": 0,
    "total": 1
   },
   {
-   "handle": "ItzChickenYall",
+   "handle": "YvonneL_YL",
    "replies": 1,
    "named": 0,
    "total": 1
@@ -610,13 +610,13 @@
    "total": 1
   },
   {
-   "handle": "mgeorgi",
+   "handle": "AIDispatchLab",
    "replies": 1,
    "named": 0,
    "total": 1
   },
   {
-   "handle": "YvonneL_YL",
+   "handle": "mgeorgi",
    "replies": 1,
    "named": 0,
    "total": 1
@@ -679,11 +679,11 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 3,
+   "usage": 2,
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 3,
+   "day": 2,
    "series": 0
   },
   {
@@ -696,11 +696,11 @@
    "eod": 0,
    "propagate": 0,
    "propagated": 0,
-   "usage": 2,
+   "usage": 3,
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 1,
+   "day": 2,
    "series": 0
   }
  ],
@@ -709,15 +709,15 @@
    "ts": "2026-12-29 08:58",
    "text": "We will reset again tomorrow",
    "url": "https://x.com/thsottiaux/status/2137714741552595054",
-   "likes": 16423,
-   "replies": 1394
+   "likes": 16868,
+   "replies": 1423
   },
   {
    "ts": "2026-12-29 07:03",
    "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
    "url": "https://x.com/thsottiaux/status/2137685978311720999",
-   "likes": 69659,
-   "replies": 6327
+   "likes": 71796,
+   "replies": 6424
   },
   {
    "ts": "2026-12-27 09:23",
