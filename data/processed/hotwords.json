@@ -150,7 +150,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 4,
-   "lift": 1.68,
+   "lift": 1.67,
    "docs": 5,
    "share": 0.0112,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
@@ -162,7 +162,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 1.66,
+   "lift": 1.65,
    "docs": 3,
    "share": 0.0067,
    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
@@ -260,7 +260,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 4,
-   "lift": 1.68,
+   "lift": 1.67,
    "docs": 5,
    "share": 0.0112,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
@@ -332,7 +332,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 1.66,
+   "lift": 1.65,
    "docs": 3,
    "share": 0.0067,
    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
@@ -341,18 +341,13 @@
   }
  ],
  "tokens_recent": 446,
- "tokens_base": 1460,
+ "tokens_base": 1458,
  "topics": [
   {
    "topic": "Models",
-   "posts": 16,
-   "share": 0.176,
+   "posts": 15,
+   "share": 0.167,
    "examples": [
-    {
-     "text": "Skydive + GPT-6.3 Astra in persistent mode",
-     "url": "https://x.com/thsottiaux/status/2132943121143239029",
-     "ts": "2026-12-15T20:57:22Z"
-    },
     {
      "text": "@Nonsolay Plot twist would be that top left is also a model",
      "url": "https://x.com/thsottiaux/status/2133034930909409477",
@@ -362,13 +357,18 @@
      "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
      "url": "https://x.com/thsottiaux/status/2134008577266188647",
      "ts": "2026-12-18T19:31:07Z"
+    },
+    {
+     "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is n",
+     "url": "https://x.com/thsottiaux/status/2134009075126161575",
+     "ts": "2026-12-18T19:33:06Z"
     }
    ]
   },
   {
    "topic": "Ship-or-reset series",
    "posts": 13,
-   "share": 0.143,
+   "share": 0.144,
    "examples": [
     {
      "text": "@ajambrosino @brianchew @simonbs Ship it",
@@ -390,7 +390,7 @@
   {
    "topic": "Reset / quota",
    "posts": 9,
-   "share": 0.099,
+   "share": 0.1,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -412,7 +412,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 8,
-   "share": 0.088,
+   "share": 0.089,
    "examples": [
     {
      "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want. https://t.co/dV7AaIhLyN",
@@ -490,16 +490,16 @@
  ],
  "mentions": [
   {
+   "handle": "AdamHoltererer",
+   "replies": 2,
+   "named": 2,
+   "total": 4
+  },
+  {
    "handle": "niodev_",
    "replies": 1,
    "named": 2,
    "total": 3
-  },
-  {
-   "handle": "adonis_singh",
-   "replies": 1,
-   "named": 1,
-   "total": 2
   },
   {
    "handle": "Lumixlvow",
@@ -508,43 +508,13 @@
    "total": 2
   },
   {
-   "handle": "SuperformerIbby",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "KinderDev",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "TimJayas",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "AdamHoltererer",
+   "handle": "kimmonismus",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
    "handle": "ajambrosino",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "zhoushuijie",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "javpixel_art",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -562,19 +532,13 @@
    "total": 2
   },
   {
-   "handle": "mylesBaiM",
+   "handle": "adonis_singh",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "lucas_builds",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kimmonismus",
+   "handle": "KinderDev",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -586,10 +550,52 @@
    "total": 2
   },
   {
+   "handle": "lucas_builds",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "mylesBaiM",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "zhoushuijie",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "SuperformerIbby",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "javpixel_art",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "neerajjj6785",
    "replies": 1,
    "named": 1,
    "total": 2
+  },
+  {
+   "handle": "mgeorgi",
+   "replies": 1,
+   "named": 0,
+   "total": 1
+  },
+  {
+   "handle": "AIDispatchLab",
+   "replies": 1,
+   "named": 0,
+   "total": 1
   },
   {
    "handle": "ItzChickenYall",
@@ -605,18 +611,6 @@
   },
   {
    "handle": "whynot_actnow",
-   "replies": 1,
-   "named": 0,
-   "total": 1
-  },
-  {
-   "handle": "AIDispatchLab",
-   "replies": 1,
-   "named": 0,
-   "total": 1
-  },
-  {
-   "handle": "mgeorgi",
    "replies": 1,
    "named": 0,
    "total": 1
@@ -683,7 +677,7 @@
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 2,
+   "day": 1,
    "series": 0
   },
   {
@@ -700,7 +694,7 @@
    "limit": 0,
    "limits": 1,
    "vote": 0,
-   "day": 2,
+   "day": 3,
    "series": 0
   }
  ],
@@ -709,35 +703,35 @@
    "ts": "2026-12-29 08:58",
    "text": "We will reset again tomorrow",
    "url": "https://x.com/thsottiaux/status/2137714741552595054",
-   "likes": 16868,
-   "replies": 1423
+   "likes": 17692,
+   "replies": 1495
   },
   {
    "ts": "2026-12-29 07:03",
    "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
    "url": "https://x.com/thsottiaux/status/2137685978311720999",
-   "likes": 71796,
-   "replies": 6424
+   "likes": 75004,
+   "replies": 6527
   },
   {
    "ts": "2026-12-27 09:23",
    "text": "Better be on top of your token game with a name like that",
    "url": "https://x.com/thsottiaux/status/2136996318010884315",
-   "likes": 4257,
-   "replies": 215
+   "likes": 4270,
+   "replies": 216
   },
   {
    "ts": "2026-12-27 09:21",
    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
    "url": "https://x.com/thsottiaux/status/2136995950824673692",
-   "likes": 20045,
+   "likes": 20074,
    "replies": 3396
   },
   {
    "ts": "2026-12-27 09:20",
    "text": "Was stuck, got through",
    "url": "https://x.com/thsottiaux/status/2136995636528726368",
-   "likes": 219,
+   "likes": 222,
    "replies": 21
   },
   {
@@ -758,14 +752,14 @@
    "ts": "2026-12-26 14:40",
    "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
    "url": "https://x.com/thsottiaux/status/2136713824992731588",
-   "likes": 23014,
-   "replies": 2398
+   "likes": 23030,
+   "replies": 2402
   },
   {
    "ts": "2026-12-26 06:49",
    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-   "likes": 19754,
+   "likes": 19765,
    "replies": 3238
   },
   {
