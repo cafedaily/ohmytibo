@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-30T06:17:06.573407+00:00",
- "generated_local": "2026-12-30 14:17",
+ "generated_at": "2026-12-30T14:26:02.415807+00:00",
+ "generated_local": "2026-12-30 22:26",
  "forecast": {
-  "p_24h": 0.1855,
-  "p_48h": 0.4012,
-  "p_72h": 0.5863,
-  "p_7d": 0.8244,
+  "p_24h": 0.2007,
+  "p_48h": 0.4232,
+  "p_72h": 0.5956,
+  "p_7d": 0.829,
   "last_reset": "2026-12-30T01:37:03+00:00",
   "last_reset_local": "2026-12-30 09:37",
-  "modal_reset_at": "2027-01-01T04:17:06.573407+00:00",
-  "modal_reset_local": "2027-01-01 12:17",
-  "hours_since_last_reset": 4.67,
+  "modal_reset_at": "2027-01-01T04:26:02.415807+00:00",
+  "modal_reset_local": "2027-01-01 12:26",
+  "hours_since_last_reset": 12.82,
   "reset_count": 47,
   "mean_gap_days": 4.24,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 2.98,
   "backtest": {
    "days": 44,
-   "brier": 0.156,
+   "brier": 0.159,
    "brier_baseline": 0.1488,
-   "logloss": 0.5041,
+   "logloss": 0.5127,
    "logloss_baseline": 0.4741,
-   "skill": -0.063,
+   "skill": -0.081,
    "base_rate": 0.1818
   },
   "weekly": [
    {
     "date": "2026-12-30",
-    "p": 0.1068
+    "p": 0.0764
    },
    {
     "date": "2026-12-31",
-    "p": 0.2104
+    "p": 0.2176
    },
    {
     "date": "2027-01-01",
-    "p": 0.2113
+    "p": 0.2185
    },
    {
     "date": "2027-01-02",
-    "p": 0.1293
+    "p": 0.1337
    },
    {
     "date": "2027-01-03",
-    "p": 0.0666
+    "p": 0.0689
    },
    {
     "date": "2027-01-04",
-    "p": 0.0404
+    "p": 0.0417
    },
    {
     "date": "2027-01-05",
-    "p": 0.0403
+    "p": 0.0417
    },
    {
     "date": "2027-01-06",
-    "p": 0.0515
+    "p": 0.0532
    },
    {
     "date": "2027-01-07",
-    "p": 0.0432
+    "p": 0.0447
    },
    {
     "date": "2027-01-08",
-    "p": 0.0286
+    "p": 0.0296
    },
    {
     "date": "2027-01-09",
-    "p": 0.0079
+    "p": 0.0116
    }
   ],
   "pending_promise": null
@@ -1148,8 +1148,8 @@
    "date": "2026-12-26",
    "posts": 10,
    "replies": 7,
-   "likes": 106230,
-   "engagement_replies": 15600,
+   "likes": 106236,
+   "engagement_replies": 15601,
    "reset": 1,
    "banked": 0
   },
@@ -1157,8 +1157,8 @@
    "date": "2026-12-27",
    "posts": 12,
    "replies": 9,
-   "likes": 80365,
-   "engagement_replies": 11509,
+   "likes": 80466,
+   "engagement_replies": 11510,
    "reset": 1,
    "banked": 0
   },
@@ -1166,7 +1166,7 @@
    "date": "2026-12-28",
    "posts": 1,
    "replies": 0,
-   "likes": 31130,
+   "likes": 31174,
    "engagement_replies": 6391,
    "reset": 1,
    "banked": 0
@@ -1175,17 +1175,17 @@
    "date": "2026-12-29",
    "posts": 4,
    "replies": 3,
-   "likes": 125749,
-   "engagement_replies": 9424,
+   "likes": 127567,
+   "engagement_replies": 9467,
    "reset": 1,
    "banked": 0
   },
   {
    "date": "2026-12-30",
-   "posts": 5,
-   "replies": 2,
-   "likes": 44669,
-   "engagement_replies": 24249,
+   "posts": 8,
+   "replies": 5,
+   "likes": 65049,
+   "engagement_replies": 26603,
    "reset": 1,
    "banked": 0
   }
@@ -1197,9 +1197,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 1,
-    "lift": 3.23,
+    "lift": 3.14,
     "docs": 2,
-    "share": 0.0158,
+    "share": 0.0137,
     "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
     "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
     "sample_ts": "2026-12-29T01:06:12Z"
@@ -1209,9 +1209,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 8,
-    "lift": 1.37,
+    "lift": 1.19,
     "docs": 7,
-    "share": 0.0158,
+    "share": 0.0137,
     "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
     "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
     "sample_ts": "2026-12-24T00:24:54Z"
@@ -1221,9 +1221,9 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 4,
-    "lift": 1.93,
+    "lift": 1.78,
     "docs": 6,
-    "share": 0.0136,
+    "share": 0.0117,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
@@ -1235,7 +1235,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 3,
-    "share": 0.0113,
+    "share": 0.0098,
     "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
     "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
     "sample_ts": "2026-12-23T20:34:15Z"
@@ -1247,7 +1247,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 5,
-    "share": 0.0113,
+    "share": 0.0098,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
@@ -1257,9 +1257,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 2,
-    "lift": 2.32,
+    "lift": 2.2,
     "docs": 5,
-    "share": 0.0113,
+    "share": 0.0098,
     "sample": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
     "sample_url": "https://x.com/thsottiaux/status/2135870320909381660",
     "sample_ts": "2026-12-23T22:49:01Z"
@@ -1271,7 +1271,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1281,9 +1281,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.49,
+    "lift": 2.41,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
     "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sample_ts": "2026-12-25T22:49:48Z"
@@ -1293,9 +1293,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.49,
+    "lift": 2.41,
     "docs": 3,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Better be on top of your token game with a name like that",
     "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
     "sample_ts": "2026-12-27T01:23:20Z"
@@ -1305,9 +1305,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.13,
+    "lift": 2.04,
     "docs": 3,
-    "share": 0.0068,
+    "share": 0.0059,
     "sample": "@adonis_singh look mom, no game engine",
     "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
     "sample_ts": "2026-12-23T23:50:23Z"
@@ -1317,9 +1317,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.13,
+    "lift": 2.04,
     "docs": 1,
-    "share": 0.0068,
+    "share": 0.0059,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1329,12 +1329,24 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.67,
+    "lift": 1.55,
     "docs": 3,
-    "share": 0.0068,
+    "share": 0.0059,
     "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
     "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
     "sample_ts": "2026-12-23T20:34:15Z"
+   },
+   {
+    "term": "take",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 3,
+    "lift": 1.18,
+    "docs": 2,
+    "share": 0.0059,
+    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
+    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
+    "sample_ts": "2026-12-29T01:06:12Z"
    }
   ],
   "surge": [
@@ -1345,7 +1357,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 3,
-    "share": 0.0113,
+    "share": 0.0098,
     "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
     "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
     "sample_ts": "2026-12-23T20:34:15Z"
@@ -1357,22 +1369,10 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 5,
-    "share": 0.0113,
+    "share": 0.0098,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
-   },
-   {
-    "term": "tokens",
-    "kind": "word",
-    "count_7d": 7,
-    "count_28d_before": 1,
-    "lift": 3.23,
-    "docs": 2,
-    "share": 0.0158,
-    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
-    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
-    "sample_ts": "2026-12-29T01:06:12Z"
    },
    {
     "term": "christmas",
@@ -1381,7 +1381,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1393,19 +1393,31 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
+   },
+   {
+    "term": "tokens",
+    "kind": "word",
+    "count_7d": 7,
+    "count_28d_before": 1,
+    "lift": 3.14,
+    "docs": 2,
+    "share": 0.0137,
+    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
+    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
+    "sample_ts": "2026-12-29T01:06:12Z"
    },
    {
     "term": "holidays",
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.49,
+    "lift": 2.41,
     "docs": 4,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
     "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sample_ts": "2026-12-25T22:49:48Z"
@@ -1415,24 +1427,12 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.49,
+    "lift": 2.41,
     "docs": 3,
-    "share": 0.009,
+    "share": 0.0078,
     "sample": "Better be on top of your token game with a name like that",
     "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
     "sample_ts": "2026-12-27T01:23:20Z"
-   },
-   {
-    "term": "through",
-    "kind": "word",
-    "count_7d": 5,
-    "count_28d_before": 2,
-    "lift": 2.32,
-    "docs": 5,
-    "share": 0.0113,
-    "sample": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
-    "sample_url": "https://x.com/thsottiaux/status/2135870320909381660",
-    "sample_ts": "2026-12-23T22:49:01Z"
    },
    {
     "term": "merry christmas",
@@ -1441,7 +1441,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0045,
+    "share": 0.0039,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1453,19 +1453,31 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 1,
-    "share": 0.0045,
+    "share": 0.0039,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
+   },
+   {
+    "term": "through",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 2,
+    "lift": 2.2,
+    "docs": 5,
+    "share": 0.0098,
+    "sample": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+    "sample_url": "https://x.com/thsottiaux/status/2135870320909381660",
+    "sample_ts": "2026-12-23T22:49:01Z"
    },
    {
     "term": "game",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.13,
+    "lift": 2.04,
     "docs": 3,
-    "share": 0.0068,
+    "share": 0.0059,
     "sample": "@adonis_singh look mom, no game engine",
     "sample_url": "https://x.com/thsottiaux/status/2135885764068323510",
     "sample_ts": "2026-12-23T23:50:23Z"
@@ -1475,9 +1487,9 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 1,
-    "lift": 2.13,
+    "lift": 2.04,
     "docs": 1,
-    "share": 0.0068,
+    "share": 0.0059,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1487,48 +1499,60 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 4,
-    "lift": 1.93,
+    "lift": 1.78,
     "docs": 6,
-    "share": 0.0136,
+    "share": 0.0117,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
-   },
-   {
-    "term": "enjoy",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 2,
-    "lift": 1.67,
-    "docs": 3,
-    "share": 0.0068,
-    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
-    "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
-    "sample_ts": "2026-12-23T20:34:15Z"
    },
    {
     "term": "pst enjoy",
     "kind": "phrase",
     "count_7d": 2,
     "count_28d_before": 1,
-    "lift": 1.64,
+    "lift": 1.56,
     "docs": 2,
-    "share": 0.0045,
+    "share": 0.0039,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
     "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sample_ts": "2026-12-25T22:49:48Z"
+   },
+   {
+    "term": "enjoy",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 2,
+    "lift": 1.55,
+    "docs": 3,
+    "share": 0.0059,
+    "sample": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
+    "sample_url": "https://x.com/thsottiaux/status/2135836404206977379",
+    "sample_ts": "2026-12-23T20:34:15Z"
    },
    {
     "term": "reset",
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 8,
-    "lift": 1.37,
+    "lift": 1.19,
     "docs": 7,
-    "share": 0.0158,
+    "share": 0.0137,
     "sample": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdl",
     "sample_url": "https://x.com/thsottiaux/status/2135894450614550969",
     "sample_ts": "2026-12-24T00:24:54Z"
+   },
+   {
+    "term": "take",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 3,
+    "lift": 1.18,
+    "docs": 2,
+    "share": 0.0059,
+    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
+    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
+    "sample_ts": "2026-12-29T01:06:12Z"
    }
   ]
  },
@@ -1555,7 +1579,7 @@
     ],
     "forward": true,
     "after_last_reset": false,
-    "age_hours": 29.3
+    "age_hours": 37.5
    },
    {
     "id": "2136996318010884315",
@@ -1570,7 +1594,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 76.9
+    "age_hours": 85.0
    },
    {
     "id": "2136995636528726368",
@@ -1585,7 +1609,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 76.9
+    "age_hours": 85.1
    },
    {
     "id": "2136995607223169235",
@@ -1600,7 +1624,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 76.9
+    "age_hours": 85.1
    },
    {
     "id": "2136995593327456383",
@@ -1615,7 +1639,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 76.9
+    "age_hours": 85.1
    },
    {
     "id": "2136713824992731588",
@@ -1631,7 +1655,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 95.6
+    "age_hours": 103.8
    },
    {
     "id": "2135894450614550969",
@@ -1646,7 +1670,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 149.9
+    "age_hours": 158.0
    },
    {
     "id": "2134450744753549321",
@@ -1661,7 +1685,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 245.5
+    "age_hours": 253.6
    },
    {
     "id": "2134413765903069224",
@@ -1677,7 +1701,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 247.9
+    "age_hours": 256.1
    }
   ]
  },
@@ -1689,7 +1713,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-30T06:17:06+00:00",
+    "at": "2026-12-30T14:26:02+00:00",
     "ok": true,
     "fetched": 54,
     "cached": 0,
@@ -1697,32 +1721,32 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-30T06:17:06+00:00"
+    "last_ok": "2026-12-30T14:26:02+00:00"
    },
    "feed": {
-    "at": "2026-12-30T06:17:06+00:00",
+    "at": "2026-12-30T14:26:02+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 1,
+    "new": 0,
     "error": null,
     "total": 81,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-30T06:17:06+00:00"
+    "last_ok": "2026-12-30T14:26:02+00:00"
    },
    "pipeline": {
-    "at": "2026-12-30T06:16:07+00:00",
+    "at": "2026-12-30T14:25:09+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-30T06:16:07+00:00"
+    "last_ok": "2026-12-30T14:25:09+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-30T06:17:06+00:00",
+   "checked_at": "2026-12-30T14:26:02+00:00",
    "channels": [],
    "configured": false,
-   "pending": 2,
+   "pending": 1,
    "undelivered_7d": 15,
    "last_sent": null,
    "recent": [
@@ -1737,7 +1761,7 @@
      "title": "24 小时重置概率升至 32%",
      "kind": "probability",
      "created_at": "2026-12-29T23:34:07+00:00",
-     "status": "pending",
+     "status": "expired",
      "reason": "no_channel"
     },
     {
@@ -1771,14 +1795,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-27T05:39:45+00:00",
-    "mode": "full",
-    "seconds": 58.9,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-27T13:10:13+00:00",
     "mode": "full",
@@ -1894,7 +1910,15 @@
    {
     "at": "2026-12-30T06:16:07+00:00",
     "mode": "full",
-    "seconds": 59.1,
+    "seconds": 59.2,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-30T14:25:09+00:00",
+    "mode": "full",
+    "seconds": 52.6,
     "ok": true,
     "failed": [],
     "warnings": []
