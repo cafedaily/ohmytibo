@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-29T23:34:07.391371+00:00",
- "generated_at_local": "2026-12-30 07:34",
+ "generated_at": "2026-12-30T00:26:05.512971+00:00",
+ "generated_at_local": "2026-12-30 08:26",
  "timezone": "UTC+8",
- "posts": 1176,
+ "posts": 1177,
  "replies": 849,
- "days_covered": 123,
+ "days_covered": 124,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-29T21:30:31Z",
+ "last_post": "2026-12-30T00:08:58Z",
  "resets_tracked": 46,
  "p_24h": 0.3209,
  "p_48h": 0.6077,
- "modal_reset_at": "2026-12-30T04:34:07.391371+00:00",
+ "modal_reset_at": "2026-12-30T04:26:05.512971+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1438,
-  "brier_baseline": 0.1338,
-  "logloss": 0.4768,
-  "logloss_baseline": 0.4382,
-  "skill": -0.088,
-  "base_rate": 0.1591
+  "brier": 0.1625,
+  "brier_baseline": 0.1488,
+  "logloss": 0.5258,
+  "logloss_baseline": 0.4741,
+  "skill": -0.109,
+  "base_rate": 0.1818
  },
  "top_terms": [
   {
@@ -316,7 +316,7 @@
   {
    "topic": "Models",
    "posts": 15,
-   "share": 0.167,
+   "share": 0.165,
    "examples": [
     {
      "text": "@Nonsolay Plot twist would be that top left is also a model",
@@ -338,7 +338,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 13,
-   "share": 0.144,
+   "share": 0.143,
    "examples": [
     {
      "text": "@ajambrosino @brianchew @simonbs Ship it",
@@ -360,7 +360,7 @@
   {
    "topic": "Reset / quota",
    "posts": 9,
-   "share": 0.1,
+   "share": 0.099,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -382,7 +382,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 8,
-   "share": 0.089,
+   "share": 0.088,
    "examples": [
     {
      "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want. https://t.co/dV7AaIhLyN",
@@ -1562,17 +1562,17 @@
    "date": "2026-12-29",
    "posts": 4,
    "replies": 3,
-   "likes": 122055,
-   "engagement_replies": 9158,
+   "likes": 122494,
+   "engagement_replies": 9261,
    "reset": 1,
    "banked": 0
   },
   {
    "date": "2026-12-30",
-   "posts": 2,
+   "posts": 3,
    "replies": 1,
-   "likes": 10582,
-   "engagement_replies": 8442,
+   "likes": 16434,
+   "engagement_replies": 13278,
    "reset": 0,
    "banked": 0
   }
