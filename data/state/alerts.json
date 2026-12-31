@@ -635,6 +635,66 @@
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
+  },
+  {
+   "key": "promise:2138509638547222619",
+   "kind": "promise",
+   "title": "出现未兑现的重置承诺",
+   "body": "北京时间 12-31 13:36 · Tomorrow = Reset · 24h 概率 35%",
+   "url": "https://x.com/thsottiaux/status/2138509638547222619",
+   "created_at": "2026-12-31T06:15:07+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "p24:30:2026-12-30T01:37:03+00:00",
+   "kind": "probability",
+   "title": "24 小时重置概率升至 35%",
+   "body": "越过 30% 阈值 · 距上次重置 29 小时 · 峰值时点北京时间 12-31 14:15",
+   "url": "",
+   "created_at": "2026-12-31T06:15:07+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2138509895813218755",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-31 13:37 · Also, used to love watching your stream. Thanks for all the great hours of fun.",
+   "url": "https://x.com/thsottiaux/status/2138509895813218755",
+   "created_at": "2026-12-31T06:15:07+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2138509638547222619",
+   "kind": "signal",
+   "title": "重置信号 · 重置话题",
+   "body": "北京时间 12-31 13:36 · Tomorrow = Reset",
+   "url": "https://x.com/thsottiaux/status/2138509638547222619",
+   "created_at": "2026-12-31T06:15:07+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
+  },
+  {
+   "key": "signal:2138488687654748540",
+   "kind": "signal",
+   "title": "重置信号 · 相关",
+   "body": "北京时间 12-31 12:13 · I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra,",
+   "url": "https://x.com/thsottiaux/status/2138488687654748540",
+   "created_at": "2026-12-31T06:15:07+00:00",
+   "status": "pending",
+   "reason": "no_channel",
+   "attempts": 0,
+   "deliveries": {}
   }
  ],
  "bootstrapped_at": "2026-10-21T09:09:31+00:00",
@@ -732,55 +792,60 @@
   "promise:2137714741552595054",
   "signal:2137714741552595054",
   "p24:30:2026-12-28T23:32:02+00:00",
-  "reset:2138086935554113935"
+  "reset:2138086935554113935",
+  "promise:2138509638547222619",
+  "p24:30:2026-12-30T01:37:03+00:00",
+  "signal:2138509895813218755",
+  "signal:2138509638547222619",
+  "signal:2138488687654748540"
  ],
  "summary": {
-  "checked_at": "2026-12-31T01:41:50+00:00",
+  "checked_at": "2026-12-31T06:15:07+00:00",
   "channels": [],
   "configured": false,
-  "pending": 0,
-  "undelivered_7d": 15,
+  "pending": 5,
+  "undelivered_7d": 20,
   "last_sent": null,
   "recent": [
    {
-    "title": "检测到全局重置",
-    "kind": "reset",
-    "created_at": "2026-12-30T06:17:06+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "24 小时重置概率升至 32%",
-    "kind": "probability",
-    "created_at": "2026-12-29T23:34:07+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
-    "title": "检测到全局重置",
-    "kind": "reset",
-    "created_at": "2026-12-29T03:31:12+00:00",
-    "status": "expired",
-    "reason": "no_channel"
-   },
-   {
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
-    "created_at": "2026-12-29T03:31:12+00:00",
-    "status": "expired",
+    "created_at": "2026-12-31T06:15:07+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "24 小时重置概率升至 35%",
+    "kind": "probability",
+    "created_at": "2026-12-31T06:15:07+00:00",
+    "status": "pending",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
-    "created_at": "2026-12-29T03:31:12+00:00",
-    "status": "expired",
+    "created_at": "2026-12-31T06:15:07+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "重置信号 · 重置话题",
+    "kind": "signal",
+    "created_at": "2026-12-31T06:15:07+00:00",
+    "status": "pending",
+    "reason": "no_channel"
+   },
+   {
+    "title": "重置信号 · 相关",
+    "kind": "signal",
+    "created_at": "2026-12-31T06:15:07+00:00",
+    "status": "pending",
     "reason": "no_channel"
    },
    {
     "title": "检测到全局重置",
     "kind": "reset",
-    "created_at": "2026-12-28T01:03:47+00:00",
+    "created_at": "2026-12-30T06:17:06+00:00",
     "status": "expired",
     "reason": "no_channel"
    }
