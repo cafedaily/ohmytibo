@@ -338,28 +338,28 @@
    "sample_ts": "2026-12-27T01:20:27Z"
   },
   {
+   "term": "pst",
+   "kind": "word",
+   "count_7d": 7,
+   "count_28d_before": 4,
+   "lift": 1.11,
+   "docs": 7,
+   "share": 0.0065,
+   "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+   "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
+   "sample_ts": "2026-12-25T19:39:35Z"
+  },
+  {
    "term": "pst enjoy",
    "kind": "phrase",
    "count_7d": 2,
    "count_28d_before": 1,
-   "lift": 1.01,
+   "lift": 1.0,
    "docs": 2,
    "share": 0.0019,
    "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
    "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
    "sample_ts": "2026-12-25T22:49:48Z"
-  },
-  {
-   "term": "pst",
-   "kind": "word",
-   "count_7d": 6,
-   "count_28d_before": 4,
-   "lift": 0.9,
-   "docs": 6,
-   "share": 0.0056,
-   "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-   "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
-   "sample_ts": "2026-12-25T19:39:35Z"
   }
  ],
  "top": [
@@ -414,11 +414,11 @@
   {
    "term": "pst",
    "kind": "word",
-   "count_7d": 6,
+   "count_7d": 7,
    "count_28d_before": 4,
-   "lift": 0.9,
-   "docs": 6,
-   "share": 0.0056,
+   "lift": 1.11,
+   "docs": 7,
+   "share": 0.0065,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
    "sample_ts": "2026-12-25T19:39:35Z"
@@ -572,7 +572,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 6,
-   "lift": -0.14,
+   "lift": -0.15,
    "docs": 2,
    "share": 0.0037,
    "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
@@ -724,13 +724,13 @@
    "sample_ts": "2026-12-30T08:05:05Z"
   }
  ],
- "tokens_recent": 1074,
+ "tokens_recent": 1075,
  "tokens_base": 1441,
  "topics": [
   {
    "topic": "Models",
    "posts": 19,
-   "share": 0.179,
+   "share": 0.178,
    "examples": [
     {
      "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -752,7 +752,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 19,
-   "share": 0.179,
+   "share": 0.178,
    "examples": [
     {
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
@@ -774,7 +774,7 @@
   {
    "topic": "Reset / quota",
    "posts": 13,
-   "share": 0.123,
+   "share": 0.121,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -796,7 +796,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 12,
-   "share": 0.113,
+   "share": 0.112,
    "examples": [
     {
      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is n",
@@ -818,7 +818,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 11,
-   "share": 0.104,
+   "share": 0.103,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -840,7 +840,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 4,
-   "share": 0.038,
+   "share": 0.037,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -862,7 +862,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 4,
-   "share": 0.038,
+   "share": 0.037,
    "examples": [
     {
      "text": "@ajambrosino pls fix https://t.co/0dK9MmigDl",
@@ -896,79 +896,7 @@
    "total": 3
   },
   {
-   "handle": "neerajjj6785",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "SuperformerIbby",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Lumixlvow",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "zhoushuijie",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "ajambrosino",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "LDT0545",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "VictorTaelin",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "Orion_DesignsX",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "ishuagra02",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "norbertbodziony",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "javpixel_art",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "kimmonismus",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "KinderDev",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -992,12 +920,6 @@
    "total": 2
   },
   {
-   "handle": "danyafobead",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "jxnlco",
    "replies": 1,
    "named": 1,
@@ -1016,19 +938,97 @@
    "total": 2
   },
   {
+   "handle": "kimmonismus",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "danyafobead",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "SuperformerIbby",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "zhoushuijie",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ajambrosino",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "Orion_DesignsX",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "neerajjj6785",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LDT0545",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "javpixel_art",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "KinderDev",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "VictorTaelin",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "ishuagra02",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
    "handle": "OpenAI",
    "replies": 0,
    "named": 2,
    "total": 2
   },
   {
-   "handle": "Cowsep",
+   "handle": "AIDispatchLab",
    "replies": 1,
    "named": 0,
    "total": 1
   },
   {
    "handle": "TimSweeneyEpic",
+   "replies": 1,
+   "named": 0,
+   "total": 1
+  },
+  {
+   "handle": "Economist9527",
    "replies": 1,
    "named": 0,
    "total": 1
@@ -1109,8 +1109,8 @@
    "ts": "2026-12-30 09:37",
    "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
    "url": "https://x.com/thsottiaux/status/2138086935554113935",
-   "likes": 23773,
-   "replies": 5402
+   "likes": 23789,
+   "replies": 5405
   },
   {
    "ts": "2026-12-29 08:58",

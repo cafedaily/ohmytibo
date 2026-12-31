@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-31T21:23:25.416234+00:00",
- "generated_at_local": "2027-01-01 05:23",
+ "generated_at": "2026-12-31T22:17:42.271996+00:00",
+ "generated_at_local": "2027-01-01 06:17",
  "timezone": "UTC+8",
- "posts": 1201,
+ "posts": 1202,
  "replies": 870,
  "days_covered": 125,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2026-12-31T18:48:36Z",
+ "last_post": "2026-12-31T22:10:14Z",
  "resets_tracked": 47,
- "p_24h": 0.39,
- "p_48h": 0.6273,
- "modal_reset_at": "2027-01-01T04:23:25.416234+00:00",
+ "p_24h": 0.3974,
+ "p_48h": 0.6284,
+ "modal_reset_at": "2027-01-01T04:17:42.271996+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1742,
+  "brier": 0.177,
   "brier_baseline": 0.1627,
-  "logloss": 0.5496,
+  "logloss": 0.5592,
   "logloss_baseline": 0.5066,
-  "skill": -0.085,
+  "skill": -0.104,
   "base_rate": 0.2045
  },
  "top_terms": [
@@ -72,11 +72,11 @@
   {
    "term": "pst",
    "kind": "word",
-   "count_7d": 6,
+   "count_7d": 7,
    "count_28d_before": 4,
-   "lift": 0.9,
-   "docs": 6,
-   "share": 0.0056,
+   "lift": 1.11,
+   "docs": 7,
+   "share": 0.0065,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
    "sample_ts": "2026-12-25T19:39:35Z"
@@ -316,7 +316,7 @@
   {
    "topic": "Models",
    "posts": 19,
-   "share": 0.179,
+   "share": 0.178,
    "examples": [
     {
      "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -338,7 +338,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 19,
-   "share": 0.179,
+   "share": 0.178,
    "examples": [
     {
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
@@ -360,7 +360,7 @@
   {
    "topic": "Reset / quota",
    "posts": 13,
-   "share": 0.123,
+   "share": 0.121,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -382,7 +382,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 12,
-   "share": 0.113,
+   "share": 0.112,
    "examples": [
     {
      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is n",
@@ -404,7 +404,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 11,
-   "share": 0.104,
+   "share": 0.103,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -426,7 +426,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 4,
-   "share": 0.038,
+   "share": 0.037,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -448,7 +448,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 4,
-   "share": 0.038,
+   "share": 0.037,
    "examples": [
     {
      "text": "@ajambrosino pls fix https://t.co/0dK9MmigDl",
@@ -1581,8 +1581,8 @@
    "date": "2026-12-30",
    "posts": 8,
    "replies": 5,
-   "likes": 83755,
-   "engagement_replies": 29294,
+   "likes": 83800,
+   "engagement_replies": 29297,
    "reset": 1,
    "banked": 0
   },
@@ -1590,17 +1590,17 @@
    "date": "2026-12-31",
    "posts": 16,
    "replies": 15,
-   "likes": 119072,
-   "engagement_replies": 11223,
+   "likes": 119754,
+   "engagement_replies": 11278,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2027-01-01",
-   "posts": 3,
+   "posts": 4,
    "replies": 2,
-   "likes": 10113,
-   "engagement_replies": 1382,
+   "likes": 12725,
+   "engagement_replies": 1825,
    "reset": 0,
    "banked": 0
   }
