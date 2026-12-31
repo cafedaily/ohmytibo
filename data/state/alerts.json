@@ -643,7 +643,7 @@
    "body": "北京时间 12-31 13:36 · Tomorrow = Reset · 24h 概率 35%",
    "url": "https://x.com/thsottiaux/status/2138509638547222619",
    "created_at": "2026-12-31T06:15:07+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -655,7 +655,7 @@
    "body": "越过 30% 阈值 · 距上次重置 29 小时 · 峰值时点北京时间 12-31 14:15",
    "url": "",
    "created_at": "2026-12-31T06:15:07+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -667,7 +667,7 @@
    "body": "北京时间 12-31 13:37 · Also, used to love watching your stream. Thanks for all the great hours of fun.",
    "url": "https://x.com/thsottiaux/status/2138509895813218755",
    "created_at": "2026-12-31T06:15:07+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -679,7 +679,7 @@
    "body": "北京时间 12-31 13:36 · Tomorrow = Reset",
    "url": "https://x.com/thsottiaux/status/2138509638547222619",
    "created_at": "2026-12-31T06:15:07+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -691,7 +691,7 @@
    "body": "北京时间 12-31 12:13 · I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra,",
    "url": "https://x.com/thsottiaux/status/2138488687654748540",
    "created_at": "2026-12-31T06:15:07+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -800,10 +800,10 @@
   "signal:2138488687654748540"
  ],
  "summary": {
-  "checked_at": "2026-12-31T14:32:32+00:00",
+  "checked_at": "2026-12-31T21:23:25+00:00",
   "channels": [],
   "configured": false,
-  "pending": 5,
+  "pending": 0,
   "undelivered_7d": 20,
   "last_sent": null,
   "recent": [
@@ -811,35 +811,35 @@
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
     "created_at": "2026-12-31T06:15:07+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "24 小时重置概率升至 35%",
     "kind": "probability",
     "created_at": "2026-12-31T06:15:07+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-31T06:15:07+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 重置话题",
     "kind": "signal",
     "created_at": "2026-12-31T06:15:07+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2026-12-31T06:15:07+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
