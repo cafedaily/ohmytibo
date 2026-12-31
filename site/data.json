@@ -1,73 +1,73 @@
 {
- "generated_at": "2026-12-31T06:15:07.471103+00:00",
- "generated_local": "2026-12-31 14:15",
+ "generated_at": "2026-12-31T08:37:12.914447+00:00",
+ "generated_local": "2026-12-31 16:37",
  "forecast": {
-  "p_24h": 0.3541,
-  "p_48h": 0.622,
-  "p_72h": 0.7483,
-  "p_7d": 0.9309,
+  "p_24h": 0.3792,
+  "p_48h": 0.6257,
+  "p_72h": 0.7404,
+  "p_7d": 0.9331,
   "last_reset": "2026-12-30T01:37:03+00:00",
   "last_reset_local": "2026-12-30 09:37",
-  "modal_reset_at": "2026-12-31T06:15:07.471103+00:00",
-  "modal_reset_local": "2026-12-31 14:15",
-  "hours_since_last_reset": 28.63,
+  "modal_reset_at": "2027-01-01T04:37:12.914447+00:00",
+  "modal_reset_local": "2027-01-01 12:37",
+  "hours_since_last_reset": 31.0,
   "reset_count": 47,
   "mean_gap_days": 4.24,
   "median_gap_days": 2.17,
   "recent_mean_gap_days": 2.98,
   "backtest": {
    "days": 44,
-   "brier": 0.1713,
+   "brier": 0.1742,
    "brier_baseline": 0.1627,
-   "logloss": 0.541,
+   "logloss": 0.5496,
    "logloss_baseline": 0.5066,
-   "skill": -0.068,
+   "skill": -0.085,
    "base_rate": 0.2045
   },
   "weekly": [
    {
     "date": "2026-12-31",
-    "p": 0.2201
+    "p": 0.1658
    },
    {
     "date": "2027-01-01",
-    "p": 0.3233
+    "p": 0.3521
    },
    {
     "date": "2027-01-02",
-    "p": 0.1689
+    "p": 0.1753
    },
    {
     "date": "2027-01-03",
-    "p": 0.0758
+    "p": 0.0777
    },
    {
     "date": "2027-01-04",
-    "p": 0.0419
+    "p": 0.0443
    },
    {
     "date": "2027-01-05",
-    "p": 0.0394
+    "p": 0.0435
    },
    {
     "date": "2027-01-06",
-    "p": 0.0467
+    "p": 0.0519
    },
    {
     "date": "2027-01-07",
-    "p": 0.0342
+    "p": 0.0366
    },
    {
     "date": "2027-01-08",
-    "p": 0.0192
+    "p": 0.0202
    },
    {
     "date": "2027-01-09",
-    "p": 0.0105
+    "p": 0.0111
    },
    {
     "date": "2027-01-10",
-    "p": 0.0023
+    "p": 0.0031
    }
   ],
   "pending_promise": {
@@ -1188,17 +1188,17 @@
    "date": "2026-12-30",
    "posts": 8,
    "replies": 5,
-   "likes": 81150,
-   "engagement_replies": 28944,
+   "likes": 81732,
+   "engagement_replies": 28967,
    "reset": 1,
    "banked": 0
   },
   {
    "date": "2026-12-31",
-   "posts": 14,
-   "replies": 13,
-   "likes": 53175,
-   "engagement_replies": 6889,
+   "posts": 16,
+   "replies": 15,
+   "likes": 76160,
+   "engagement_replies": 8579,
    "reset": 0,
    "banked": 0
   }
@@ -1209,10 +1209,10 @@
     "term": "reset",
     "kind": "word",
     "count_7d": 10,
-    "count_28d_before": 8,
-    "lift": 1.22,
+    "count_28d_before": 7,
+    "lift": 1.38,
     "docs": 8,
-    "share": 0.0138,
+    "share": 0.0137,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
@@ -1234,9 +1234,9 @@
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 4,
-    "lift": 1.37,
+    "lift": 1.36,
     "docs": 6,
-    "share": 0.0083,
+    "share": 0.0082,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
@@ -1270,7 +1270,7 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 24,
-    "lift": -1.19,
+    "lift": -1.2,
     "docs": 2,
     "share": 0.0069,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
@@ -1306,7 +1306,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.17,
+    "lift": 2.16,
     "docs": 4,
     "share": 0.0055,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
@@ -1318,7 +1318,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.17,
+    "lift": 2.16,
     "docs": 2,
     "share": 0.0055,
     "sample": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
@@ -1330,7 +1330,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 1.17,
+    "lift": 1.16,
     "docs": 4,
     "share": 0.0055,
     "sample": "Was stuck, got through",
@@ -1342,7 +1342,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 6,
-    "lift": 0.36,
+    "lift": 0.35,
     "docs": 2,
     "share": 0.0055,
     "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
@@ -1390,7 +1390,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.22,
+    "lift": 1.21,
     "docs": 3,
     "share": 0.0041,
     "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
@@ -1398,11 +1398,23 @@
     "sample_ts": "2026-12-30T08:05:05Z"
    },
    {
+    "term": "team",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 2,
+    "lift": 1.21,
+    "docs": 3,
+    "share": 0.0041,
+    "sample": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedba",
+    "sample_url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "sample_ts": "2026-12-30T08:16:18Z"
+   },
+   {
     "term": "better",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 0.8,
+    "lift": 0.79,
     "docs": 3,
     "share": 0.0041,
     "sample": "Better be on top of your token game with a name like that",
@@ -1414,7 +1426,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 0.8,
+    "lift": 0.79,
     "docs": 2,
     "share": 0.0041,
     "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
@@ -1426,7 +1438,7 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 5,
-    "lift": 0.22,
+    "lift": 0.21,
     "docs": 3,
     "share": 0.0041,
     "sample": "Thank you codex",
@@ -1538,7 +1550,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1550,7 +1562,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 1,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1560,7 +1572,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.17,
+    "lift": 2.16,
     "docs": 4,
     "share": 0.0055,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
@@ -1572,7 +1584,7 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 2.17,
+    "lift": 2.16,
     "docs": 2,
     "share": 0.0055,
     "sample": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
@@ -1592,13 +1604,25 @@
     "sample_ts": "2026-12-29T01:13:02Z"
    },
    {
+    "term": "reset",
+    "kind": "word",
+    "count_7d": 10,
+    "count_28d_before": 7,
+    "lift": 1.38,
+    "docs": 8,
+    "share": 0.0137,
+    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
+    "sample_ts": "2026-12-25T19:39:35Z"
+   },
+   {
     "term": "pst",
     "kind": "word",
     "count_7d": 6,
     "count_28d_before": 4,
-    "lift": 1.37,
+    "lift": 1.36,
     "docs": 6,
-    "share": 0.0083,
+    "share": 0.0082,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
@@ -1608,31 +1632,19 @@
     "kind": "phrase",
     "count_7d": 2,
     "count_28d_before": 1,
-    "lift": 1.32,
+    "lift": 1.31,
     "docs": 2,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
     "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sample_ts": "2026-12-25T22:49:48Z"
-   },
-   {
-    "term": "reset",
-    "kind": "word",
-    "count_7d": 10,
-    "count_28d_before": 8,
-    "lift": 1.22,
-    "docs": 8,
-    "share": 0.0138,
-    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-    "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
-    "sample_ts": "2026-12-25T19:39:35Z"
    },
    {
     "term": "tasks",
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 2,
-    "lift": 1.22,
+    "lift": 1.21,
     "docs": 3,
     "share": 0.0041,
     "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
@@ -1640,11 +1652,23 @@
     "sample_ts": "2026-12-30T08:05:05Z"
    },
    {
+    "term": "team",
+    "kind": "word",
+    "count_7d": 3,
+    "count_28d_before": 2,
+    "lift": 1.21,
+    "docs": 3,
+    "share": 0.0041,
+    "sample": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedba",
+    "sample_url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "sample_ts": "2026-12-30T08:16:18Z"
+   },
+   {
     "term": "through",
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 1.17,
+    "lift": 1.16,
     "docs": 4,
     "share": 0.0055,
     "sample": "Was stuck, got through",
@@ -1656,24 +1680,12 @@
     "kind": "word",
     "count_7d": 3,
     "count_28d_before": 3,
-    "lift": 0.8,
+    "lift": 0.79,
     "docs": 3,
     "share": 0.0041,
     "sample": "Better be on top of your token game with a name like that",
     "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
     "sample_ts": "2026-12-27T01:23:20Z"
-   },
-   {
-    "term": "take",
-    "kind": "word",
-    "count_7d": 3,
-    "count_28d_before": 3,
-    "lift": 0.8,
-    "docs": 2,
-    "share": 0.0041,
-    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
-    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
-    "sample_ts": "2026-12-29T01:06:12Z"
    }
   ]
  },
@@ -1700,7 +1712,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 0.6
+    "age_hours": 3.0
    },
    {
     "id": "2138509638547222619",
@@ -1715,7 +1727,7 @@
     ],
     "forward": true,
     "after_last_reset": true,
-    "age_hours": 0.6
+    "age_hours": 3.0
    },
    {
     "id": "2138488687654748540",
@@ -1731,7 +1743,7 @@
     ],
     "forward": true,
     "after_last_reset": true,
-    "age_hours": 2.0
+    "age_hours": 4.4
    },
    {
     "id": "2138427656140116438",
@@ -1746,7 +1758,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 6.1
+    "age_hours": 8.4
    },
    {
     "id": "2138418160546218012",
@@ -1761,7 +1773,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 6.7
+    "age_hours": 9.1
    },
    {
     "id": "2138400778054504849",
@@ -1776,7 +1788,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 7.8
+    "age_hours": 10.2
    },
    {
     "id": "2138391202001297668",
@@ -1791,7 +1803,7 @@
     ],
     "forward": false,
     "after_last_reset": true,
-    "age_hours": 8.5
+    "age_hours": 10.9
    },
    {
     "id": "2137714741552595054",
@@ -1807,7 +1819,7 @@
     ],
     "forward": true,
     "after_last_reset": false,
-    "age_hours": 53.3
+    "age_hours": 55.7
    },
    {
     "id": "2136996318010884315",
@@ -1822,7 +1834,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 100.9
+    "age_hours": 103.2
    },
    {
     "id": "2136995636528726368",
@@ -1837,7 +1849,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 100.9
+    "age_hours": 103.3
    },
    {
     "id": "2136995607223169235",
@@ -1852,7 +1864,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 100.9
+    "age_hours": 103.3
    },
    {
     "id": "2136995593327456383",
@@ -1867,7 +1879,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 100.9
+    "age_hours": 103.3
    },
    {
     "id": "2136713824992731588",
@@ -1883,7 +1895,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 119.6
+    "age_hours": 121.9
    },
    {
     "id": "2135894450614550969",
@@ -1898,7 +1910,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 173.8
+    "age_hours": 176.2
    },
    {
     "id": "2134450744753549321",
@@ -1913,7 +1925,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 269.4
+    "age_hours": 271.8
    },
    {
     "id": "2134413765903069224",
@@ -1929,7 +1941,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 271.9
+    "age_hours": 274.3
    }
   ]
  },
@@ -1941,37 +1953,37 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-31T06:15:07+00:00",
+    "at": "2026-12-31T08:37:12+00:00",
     "ok": true,
-    "fetched": 54,
+    "fetched": 2,
     "cached": 0,
-    "empty": 7,
+    "empty": 0,
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-31T06:15:07+00:00"
+    "last_ok": "2026-12-31T08:37:12+00:00"
    },
    "feed": {
-    "at": "2026-12-31T06:15:07+00:00",
+    "at": "2026-12-31T08:37:12+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 2,
+    "new": 0,
     "error": null,
     "total": 83,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-31T06:15:07+00:00"
+    "last_ok": "2026-12-31T08:37:12+00:00"
    },
    "pipeline": {
-    "at": "2026-12-31T06:14:08+00:00",
+    "at": "2026-12-31T08:37:11+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-31T06:14:08+00:00"
+    "last_ok": "2026-12-31T08:37:11+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-31T06:15:07+00:00",
+   "checked_at": "2026-12-31T08:37:12+00:00",
    "channels": [],
    "configured": false,
    "pending": 5,
@@ -2023,14 +2035,6 @@
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-28T01:02:47+00:00",
-    "mode": "full",
-    "seconds": 59.6,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-28T11:22:23+00:00",
     "mode": "full",
@@ -2147,6 +2151,14 @@
     "at": "2026-12-31T06:14:08+00:00",
     "mode": "full",
     "seconds": 59.3,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2026-12-31T08:37:11+00:00",
+    "mode": "fast",
+    "seconds": 1.9,
     "ok": true,
     "failed": [],
     "warnings": []
