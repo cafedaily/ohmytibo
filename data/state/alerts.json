@@ -703,7 +703,7 @@
    "body": "北京时间 01-01 09:09 · I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been…",
    "url": "https://x.com/thsottiaux/status/2138488687654748540",
    "created_at": "2027-01-01T02:53:13+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -715,7 +715,7 @@
    "body": "北京时间 01-01 09:10 · Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the  · 24h 概率 25%",
    "url": "https://x.com/thsottiaux/status/2138805081932001443",
    "created_at": "2027-01-01T02:53:13+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -727,7 +727,7 @@
    "body": "北京时间 01-01 09:10 · Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the ",
    "url": "https://x.com/thsottiaux/status/2138805081932001443",
    "created_at": "2027-01-01T02:53:13+00:00",
-   "status": "pending",
+   "status": "expired",
    "reason": "no_channel",
    "attempts": 0,
    "deliveries": {}
@@ -839,10 +839,10 @@
   "signal:2138805081932001443"
  ],
  "summary": {
-  "checked_at": "2027-01-01T10:30:17+00:00",
+  "checked_at": "2027-01-01T17:22:12+00:00",
   "channels": [],
   "configured": false,
-  "pending": 3,
+  "pending": 0,
   "undelivered_7d": 23,
   "last_sent": null,
   "recent": [
@@ -850,21 +850,21 @@
     "title": "检测到全局重置",
     "kind": "reset",
     "created_at": "2027-01-01T02:53:13+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "出现未兑现的重置承诺",
     "kind": "promise",
     "created_at": "2027-01-01T02:53:13+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
     "title": "重置信号 · 相关",
     "kind": "signal",
     "created_at": "2027-01-01T02:53:13+00:00",
-    "status": "pending",
+    "status": "expired",
     "reason": "no_channel"
    },
    {
