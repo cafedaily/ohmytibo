@@ -1,23 +1,23 @@
 {
- "generated_at": "2027-01-01T06:49:03.125715+00:00",
- "generated_at_local": "2027-01-01 14:49",
+ "generated_at": "2027-01-01T10:30:17.331351+00:00",
+ "generated_at_local": "2027-01-01 18:30",
  "timezone": "UTC+8",
- "posts": 1208,
- "replies": 875,
+ "posts": 1209,
+ "replies": 876,
  "days_covered": 126,
  "first_post": "2026-08-22T00:50:36Z",
- "last_post": "2027-01-01T06:13:21Z",
+ "last_post": "2027-01-01T08:47:16Z",
  "resets_tracked": 48,
- "p_24h": 0.2713,
- "p_48h": 0.5476,
- "modal_reset_at": "2027-01-03T01:49:03.125715+00:00",
+ "p_24h": 0.2915,
+ "p_48h": 0.572,
+ "modal_reset_at": "2027-01-02T01:30:17.331351+00:00",
  "backtest": {
   "days": 44,
-  "brier": 0.1706,
+  "brier": 0.1742,
   "brier_baseline": 0.1627,
-  "logloss": 0.5371,
+  "logloss": 0.5495,
   "logloss_baseline": 0.5066,
-  "skill": -0.06,
+  "skill": -0.085,
   "base_rate": 0.2045
  },
  "top_terms": [
@@ -28,7 +28,7 @@
    "count_28d_before": 0,
    "lift": 4.75,
    "docs": 3,
-   "share": 0.0114,
+   "share": 0.0113,
    "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
    "sample_url": "https://x.com/thsottiaux/status/2138184585750180332",
    "sample_ts": "2026-12-30T08:05:05Z"
@@ -38,7 +38,7 @@
    "kind": "word",
    "count_7d": 11,
    "count_28d_before": 7,
-   "lift": 0.93,
+   "lift": 0.92,
    "docs": 9,
    "share": 0.0096,
    "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
@@ -62,7 +62,7 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 2.54,
+   "lift": 2.53,
    "docs": 2,
    "share": 0.0061,
    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
@@ -158,7 +158,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 6,
-   "lift": 0.07,
+   "lift": 0.06,
    "docs": 3,
    "share": 0.0044,
    "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
@@ -174,7 +174,7 @@
    "count_28d_before": 0,
    "lift": 4.75,
    "docs": 3,
-   "share": 0.0114,
+   "share": 0.0113,
    "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
    "sample_url": "https://x.com/thsottiaux/status/2138184585750180332",
    "sample_ts": "2026-12-30T08:05:05Z"
@@ -316,7 +316,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 20,
-   "share": 0.179,
+   "share": 0.177,
    "examples": [
     {
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
@@ -338,7 +338,7 @@
   {
    "topic": "Models",
    "posts": 19,
-   "share": 0.17,
+   "share": 0.168,
    "examples": [
     {
      "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
@@ -360,7 +360,7 @@
   {
    "topic": "Reset / quota",
    "posts": 14,
-   "share": 0.125,
+   "share": 0.124,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -382,7 +382,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 12,
-   "share": 0.107,
+   "share": 0.106,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -404,7 +404,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 12,
-   "share": 0.107,
+   "share": 0.106,
    "examples": [
     {
      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is n",
@@ -426,7 +426,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 4,
-   "share": 0.036,
+   "share": 0.035,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -448,7 +448,7 @@
   {
    "topic": "Reliability / incidents",
    "posts": 4,
-   "share": 0.036,
+   "share": 0.035,
    "examples": [
     {
      "text": "@ajambrosino pls fix https://t.co/0dK9MmigDl",
@@ -1590,17 +1590,17 @@
    "date": "2026-12-31",
    "posts": 16,
    "replies": 15,
-   "likes": 124269,
-   "engagement_replies": 11435,
+   "likes": 125288,
+   "engagement_replies": 11461,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2027-01-01",
-   "posts": 10,
-   "replies": 7,
-   "likes": 61002,
-   "engagement_replies": 7467,
+   "posts": 11,
+   "replies": 8,
+   "likes": 72762,
+   "engagement_replies": 8295,
    "reset": 1,
    "banked": 0
   }
