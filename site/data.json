@@ -1,79 +1,79 @@
 {
- "generated_at": "2026-12-31T22:17:42.271996+00:00",
- "generated_local": "2027-01-01 06:17",
+ "generated_at": "2027-01-01T02:53:13.684655+00:00",
+ "generated_local": "2027-01-01 10:53",
  "forecast": {
-  "p_24h": 0.3974,
-  "p_48h": 0.6284,
-  "p_72h": 0.7343,
-  "p_7d": 0.9347,
-  "last_reset": "2026-12-30T01:37:03+00:00",
-  "last_reset_local": "2026-12-30 09:37",
-  "modal_reset_at": "2027-01-01T04:17:42.271996+00:00",
-  "modal_reset_local": "2027-01-01 12:17",
-  "hours_since_last_reset": 44.68,
-  "reset_count": 47,
-  "mean_gap_days": 4.24,
+  "p_24h": 0.2466,
+  "p_48h": 0.517,
+  "p_72h": 0.7248,
+  "p_7d": 0.9178,
+  "last_reset": "2027-01-01T01:09:01+00:00",
+  "last_reset_local": "2027-01-01 09:09",
+  "modal_reset_at": "2027-01-03T01:53:13.684655+00:00",
+  "modal_reset_local": "2027-01-03 09:53",
+  "hours_since_last_reset": 1.74,
+  "reset_count": 48,
+  "mean_gap_days": 4.19,
   "median_gap_days": 2.17,
-  "recent_mean_gap_days": 2.98,
+  "recent_mean_gap_days": 2.02,
   "backtest": {
    "days": 44,
-   "brier": 0.177,
+   "brier": 0.1778,
    "brier_baseline": 0.1627,
-   "logloss": 0.5592,
+   "logloss": 0.5626,
    "logloss_baseline": 0.5066,
-   "skill": -0.104,
+   "skill": -0.11,
    "base_rate": 0.2045
   },
   "weekly": [
    {
-    "date": "2026-12-31",
-    "p": 0.0703
-   },
-   {
     "date": "2027-01-01",
-    "p": 0.3854
+    "p": 0.1869
    },
    {
     "date": "2027-01-02",
-    "p": 0.2013
+    "p": 0.2742
    },
    {
     "date": "2027-01-03",
-    "p": 0.0903
+    "p": 0.2337
    },
    {
     "date": "2027-01-04",
-    "p": 0.05
+    "p": 0.1112
    },
    {
     "date": "2027-01-05",
-    "p": 0.0469
+    "p": 0.0491
    },
    {
     "date": "2027-01-06",
-    "p": 0.0556
+    "p": 0.028
    },
    {
     "date": "2027-01-07",
-    "p": 0.0408
+    "p": 0.0276
    },
    {
     "date": "2027-01-08",
-    "p": 0.0229
+    "p": 0.0329
    },
    {
     "date": "2027-01-09",
-    "p": 0.0126
+    "p": 0.0232
    },
    {
     "date": "2027-01-10",
-    "p": 0.005
+    "p": 0.0128
+   },
+   {
+    "date": "2027-01-11",
+    "p": 0.0018
    }
   ],
   "pending_promise": {
-   "id": "2138509638547222619",
-   "ts": "2026-12-31T05:36:44Z",
-   "text": "Tomorrow = Reset"
+   "id": "2138805081932001443",
+   "ts": "2027-01-01T01:10:43Z",
+   "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https"
   }
  },
  "daily": [
@@ -1197,18 +1197,18 @@
    "date": "2026-12-31",
    "posts": 16,
    "replies": 15,
-   "likes": 119754,
-   "engagement_replies": 11278,
+   "likes": 122423,
+   "engagement_replies": 11373,
    "reset": 0,
    "banked": 0
   },
   {
    "date": "2027-01-01",
-   "posts": 4,
+   "posts": 5,
    "replies": 2,
-   "likes": 12725,
-   "engagement_replies": 1825,
-   "reset": 0,
+   "likes": 45683,
+   "engagement_replies": 6098,
+   "reset": 1,
    "banked": 0
   }
  ],
@@ -1221,7 +1221,7 @@
     "count_28d_before": 0,
     "lift": 4.75,
     "docs": 3,
-    "share": 0.0121,
+    "share": 0.0118,
     "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
     "sample_url": "https://x.com/thsottiaux/status/2138184585750180332",
     "sample_ts": "2026-12-30T08:05:05Z"
@@ -1229,11 +1229,11 @@
    {
     "term": "reset",
     "kind": "word",
-    "count_7d": 10,
+    "count_7d": 11,
     "count_28d_before": 7,
-    "lift": 0.88,
-    "docs": 8,
-    "share": 0.0093,
+    "lift": 0.97,
+    "docs": 9,
+    "share": 0.01,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
@@ -1243,9 +1243,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 1,
-    "lift": 2.59,
+    "lift": 2.57,
     "docs": 2,
-    "share": 0.0065,
+    "share": 0.0063,
     "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
     "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
     "sample_ts": "2026-12-29T01:06:12Z"
@@ -1255,9 +1255,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 3,
-    "lift": 1.45,
+    "lift": 1.42,
     "docs": 6,
-    "share": 0.0065,
+    "share": 0.0063,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
@@ -1267,9 +1267,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 4,
-    "lift": 1.11,
+    "lift": 1.07,
     "docs": 7,
-    "share": 0.0065,
+    "share": 0.0063,
     "sample": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
     "sample_url": "https://x.com/thsottiaux/status/2136547424890200433",
     "sample_ts": "2026-12-25T19:39:35Z"
@@ -1281,7 +1281,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 5,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
@@ -1293,7 +1293,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 4,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Better be on top of your token game with a name like that",
     "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
     "sample_ts": "2026-12-27T01:23:20Z"
@@ -1305,7 +1305,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 2,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the clien",
     "sample_url": "https://x.com/thsottiaux/status/2138705110570336332",
     "sample_ts": "2026-12-31T18:33:28Z"
@@ -1317,7 +1317,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 2,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the clien",
     "sample_url": "https://x.com/thsottiaux/status/2138705110570336332",
     "sample_ts": "2026-12-31T18:33:28Z"
@@ -1327,9 +1327,9 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 2,
-    "lift": 1.47,
+    "lift": 1.44,
     "docs": 5,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedba",
     "sample_url": "https://x.com/thsottiaux/status/2138187410047631381",
     "sample_ts": "2026-12-30T08:16:18Z"
@@ -1339,21 +1339,33 @@
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 5,
-    "lift": 0.38,
+    "lift": 0.34,
     "docs": 4,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Thank you codex",
     "sample_url": "https://x.com/thsottiaux/status/2138400778054504849",
     "sample_ts": "2026-12-30T22:24:09Z"
+   },
+   {
+    "term": "usage",
+    "kind": "word",
+    "count_7d": 5,
+    "count_28d_before": 6,
+    "lift": 0.11,
+    "docs": 3,
+    "share": 0.0045,
+    "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
+    "sample_url": "https://x.com/thsottiaux/status/2138418160546218012",
+    "sample_ts": "2026-12-30T23:33:14Z"
    },
    {
     "term": "gpt",
     "kind": "word",
     "count_7d": 5,
     "count_28d_before": 24,
-    "lift": -1.74,
+    "lift": -1.78,
     "docs": 2,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1365,7 +1377,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1377,7 +1389,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1387,9 +1399,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.85,
+    "lift": 1.83,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
     "sample_url": "https://x.com/thsottiaux/status/2136595292728484104",
     "sample_ts": "2026-12-25T22:49:48Z"
@@ -1399,9 +1411,9 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 1,
-    "lift": 1.85,
+    "lift": 1.83,
     "docs": 2,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
     "sample_url": "https://x.com/thsottiaux/status/2137338978378641753",
     "sample_ts": "2026-12-28T00:04:56Z"
@@ -1411,24 +1423,12 @@
     "kind": "word",
     "count_7d": 4,
     "count_28d_before": 3,
-    "lift": 0.72,
+    "lift": 0.69,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Better be on top of your token game with a name like that",
     "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
     "sample_ts": "2026-12-27T01:23:20Z"
-   },
-   {
-    "term": "usage",
-    "kind": "word",
-    "count_7d": 4,
-    "count_28d_before": 6,
-    "lift": -0.15,
-    "docs": 2,
-    "share": 0.0037,
-    "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
-    "sample_url": "https://x.com/thsottiaux/status/2138418160546218012",
-    "sample_ts": "2026-12-30T23:33:14Z"
    },
    {
     "term": "even",
@@ -1437,7 +1437,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1449,7 +1449,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1463,7 +1463,7 @@
     "count_28d_before": 0,
     "lift": 4.75,
     "docs": 3,
-    "share": 0.0121,
+    "share": 0.0118,
     "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
     "sample_url": "https://x.com/thsottiaux/status/2138184585750180332",
     "sample_ts": "2026-12-30T08:05:05Z"
@@ -1475,7 +1475,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 5,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
@@ -1487,7 +1487,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 4,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "Better be on top of your token game with a name like that",
     "sample_url": "https://x.com/thsottiaux/status/2136996318010884315",
     "sample_ts": "2026-12-27T01:23:20Z"
@@ -1499,7 +1499,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 2,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the clien",
     "sample_url": "https://x.com/thsottiaux/status/2138705110570336332",
     "sample_ts": "2026-12-31T18:33:28Z"
@@ -1511,7 +1511,7 @@
     "count_28d_before": 0,
     "lift": 3.46,
     "docs": 2,
-    "share": 0.0047,
+    "share": 0.0045,
     "sample": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the clien",
     "sample_url": "https://x.com/thsottiaux/status/2138705110570336332",
     "sample_ts": "2026-12-31T18:33:28Z"
@@ -1523,7 +1523,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1535,7 +1535,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Was stuck, got through",
     "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
     "sample_ts": "2026-12-27T01:20:27Z"
@@ -1547,7 +1547,7 @@
     "count_28d_before": 0,
     "lift": 3.17,
     "docs": 4,
-    "share": 0.0037,
+    "share": 0.0036,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1559,7 +1559,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1571,7 +1571,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1583,7 +1583,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1595,7 +1595,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
     "sample_url": "https://x.com/thsottiaux/status/2138396989427707926",
     "sample_ts": "2026-12-30T22:09:06Z"
@@ -1607,7 +1607,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 3,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
     "sample_url": "https://x.com/thsottiaux/status/2138418160546218012",
     "sample_ts": "2026-12-30T23:33:14Z"
@@ -1619,7 +1619,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and vi",
     "sample_url": "https://x.com/thsottiaux/status/2138488687654748540",
     "sample_ts": "2026-12-31T04:13:28Z"
@@ -1631,7 +1631,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 1,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the clien",
     "sample_url": "https://x.com/thsottiaux/status/2138705110570336332",
     "sample_ts": "2026-12-31T18:33:28Z"
@@ -1643,7 +1643,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 2,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the clien",
     "sample_url": "https://x.com/thsottiaux/status/2138705110570336332",
     "sample_ts": "2026-12-31T18:33:28Z"
@@ -1655,7 +1655,7 @@
     "count_28d_before": 0,
     "lift": 2.81,
     "docs": 1,
-    "share": 0.0028,
+    "share": 0.0027,
     "sample": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And w",
     "sample_url": "https://x.com/thsottiaux/status/2138708920264990785",
     "sample_ts": "2026-12-31T18:48:36Z"
@@ -1665,9 +1665,9 @@
     "kind": "word",
     "count_7d": 7,
     "count_28d_before": 1,
-    "lift": 2.59,
+    "lift": 2.57,
     "docs": 2,
-    "share": 0.0065,
+    "share": 0.0063,
     "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
     "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
     "sample_ts": "2026-12-29T01:06:12Z"
@@ -1679,7 +1679,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 2,
-    "share": 0.0019,
+    "share": 0.0018,
     "sample": "Merry Christmas",
     "sample_url": "https://x.com/thsottiaux/status/2136546208084885541",
     "sample_ts": "2026-12-25T19:34:45Z"
@@ -1691,7 +1691,7 @@
     "count_28d_before": 0,
     "lift": 2.32,
     "docs": 1,
-    "share": 0.0019,
+    "share": 0.0018,
     "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
     "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
     "sample_ts": "2026-12-29T01:13:02Z"
@@ -1700,13 +1700,29 @@
  },
  "signals": {
   "window_days": 14,
-  "count_24h": 6,
-  "count_72h": 8,
+  "count_24h": 3,
+  "count_72h": 7,
   "count_7d": 13,
-  "since_last_reset": 7,
+  "since_last_reset": 1,
   "baseline_per_day": 0.57,
   "level": "high",
   "items": [
+   {
+    "id": "2138805081932001443",
+    "ts": "2027-01-01T01:10:43+00:00",
+    "ts_local": "2027-01-01 09:10",
+    "kind": "related",
+    "label": "相关",
+    "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+    "url": "https://x.com/thsottiaux/status/2138805081932001443",
+    "sources": [
+     "feed",
+     "page"
+    ],
+    "forward": true,
+    "after_last_reset": true,
+    "age_hours": 1.7
+   },
    {
     "id": "2138509895813218755",
     "ts": "2026-12-31T05:37:45+00:00",
@@ -1720,8 +1736,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 16.7
+    "after_last_reset": false,
+    "age_hours": 21.3
    },
    {
     "id": "2138509638547222619",
@@ -1735,24 +1751,8 @@
      "page"
     ],
     "forward": true,
-    "after_last_reset": true,
-    "age_hours": 16.7
-   },
-   {
-    "id": "2138488687654748540",
-    "ts": "2026-12-31T04:13:28+00:00",
-    "ts_local": "2026-12-31 12:13",
-    "kind": "related",
-    "label": "相关",
-    "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-L…",
-    "url": "https://x.com/thsottiaux/status/2138488687654748540",
-    "sources": [
-     "feed",
-     "page"
-    ],
-    "forward": true,
-    "after_last_reset": true,
-    "age_hours": 18.1
+    "after_last_reset": false,
+    "age_hours": 21.3
    },
    {
     "id": "2138427656140116438",
@@ -1766,8 +1766,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 22.1
+    "after_last_reset": false,
+    "age_hours": 26.7
    },
    {
     "id": "2138418160546218012",
@@ -1781,8 +1781,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 22.7
+    "after_last_reset": false,
+    "age_hours": 27.3
    },
    {
     "id": "2138400778054504849",
@@ -1796,8 +1796,8 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 23.9
+    "after_last_reset": false,
+    "age_hours": 28.5
    },
    {
     "id": "2138391202001297668",
@@ -1811,15 +1811,15 @@
      "page"
     ],
     "forward": false,
-    "after_last_reset": true,
-    "age_hours": 24.5
+    "after_last_reset": false,
+    "age_hours": 29.1
    },
    {
     "id": "2137714741552595054",
     "ts": "2026-12-29T00:58:05+00:00",
     "ts_local": "2026-12-29 08:58",
-    "kind": "talk",
-    "label": "重置话题",
+    "kind": "related",
+    "label": "相关",
     "text": "We will reset again tomorrow",
     "url": "https://x.com/thsottiaux/status/2137714741552595054",
     "sources": [
@@ -1828,7 +1828,7 @@
     ],
     "forward": true,
     "after_last_reset": false,
-    "age_hours": 69.3
+    "age_hours": 73.9
    },
    {
     "id": "2136996318010884315",
@@ -1843,7 +1843,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 116.9
+    "age_hours": 121.5
    },
    {
     "id": "2136995636528726368",
@@ -1858,7 +1858,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 117.0
+    "age_hours": 121.5
    },
    {
     "id": "2136995607223169235",
@@ -1873,7 +1873,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 117.0
+    "age_hours": 121.5
    },
    {
     "id": "2136995593327456383",
@@ -1888,7 +1888,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 117.0
+    "age_hours": 121.5
    },
    {
     "id": "2136713824992731588",
@@ -1904,7 +1904,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 135.6
+    "age_hours": 140.2
    },
    {
     "id": "2135894450614550969",
@@ -1919,7 +1919,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 189.9
+    "age_hours": 194.5
    },
    {
     "id": "2134450744753549321",
@@ -1934,7 +1934,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 285.5
+    "age_hours": 290.1
    },
    {
     "id": "2134413765903069224",
@@ -1950,7 +1950,7 @@
     ],
     "forward": false,
     "after_last_reset": false,
-    "age_hours": 287.9
+    "age_hours": 292.5
    }
   ]
  },
@@ -1962,7 +1962,7 @@
   ],
   "health": {
    "corpus": {
-    "at": "2026-12-31T22:17:41+00:00",
+    "at": "2027-01-01T02:53:13+00:00",
     "ok": true,
     "fetched": 2,
     "cached": 0,
@@ -1970,35 +1970,56 @@
     "failed": 0,
     "failed_days": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-31T22:17:41+00:00"
+    "last_ok": "2027-01-01T02:53:13+00:00"
    },
    "feed": {
-    "at": "2026-12-31T22:17:42+00:00",
+    "at": "2027-01-01T02:53:13+00:00",
     "ok": true,
     "source": "network",
     "entries": 50,
-    "new": 0,
+    "new": 1,
     "error": null,
-    "total": 83,
+    "total": 84,
     "consecutive_failures": 0,
-    "last_ok": "2026-12-31T22:17:42+00:00"
+    "last_ok": "2027-01-01T02:53:13+00:00"
    },
    "pipeline": {
-    "at": "2026-12-31T22:17:40+00:00",
+    "at": "2027-01-01T02:53:11+00:00",
     "ok": true,
     "failed": [],
     "consecutive_failures": 0,
-    "last_ok": "2026-12-31T22:17:40+00:00"
+    "last_ok": "2027-01-01T02:53:11+00:00"
    }
   },
   "alerts": {
-   "checked_at": "2026-12-31T22:17:42+00:00",
+   "checked_at": "2027-01-01T02:53:13+00:00",
    "channels": [],
    "configured": false,
-   "pending": 0,
-   "undelivered_7d": 20,
+   "pending": 3,
+   "undelivered_7d": 23,
    "last_sent": null,
    "recent": [
+    {
+     "title": "检测到全局重置",
+     "kind": "reset",
+     "created_at": "2027-01-01T02:53:13+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "出现未兑现的重置承诺",
+     "kind": "promise",
+     "created_at": "2027-01-01T02:53:13+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
+    {
+     "title": "重置信号 · 相关",
+     "kind": "signal",
+     "created_at": "2027-01-01T02:53:13+00:00",
+     "status": "pending",
+     "reason": "no_channel"
+    },
     {
      "title": "出现未兑现的重置承诺",
      "kind": "promise",
@@ -2019,39 +2040,10 @@
      "created_at": "2026-12-31T06:15:07+00:00",
      "status": "expired",
      "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 重置话题",
-     "kind": "signal",
-     "created_at": "2026-12-31T06:15:07+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "重置信号 · 相关",
-     "kind": "signal",
-     "created_at": "2026-12-31T06:15:07+00:00",
-     "status": "expired",
-     "reason": "no_channel"
-    },
-    {
-     "title": "检测到全局重置",
-     "kind": "reset",
-     "created_at": "2026-12-30T06:17:06+00:00",
-     "status": "expired",
-     "reason": "no_channel"
     }
    ]
   },
   "runs": [
-   {
-    "at": "2026-12-29T03:31:10+00:00",
-    "mode": "fast",
-    "seconds": 2.7,
-    "ok": true,
-    "failed": [],
-    "warnings": []
-   },
    {
     "at": "2026-12-29T07:00:15+00:00",
     "mode": "full",
@@ -2167,7 +2159,15 @@
    {
     "at": "2026-12-31T22:17:40+00:00",
     "mode": "fast",
-    "seconds": 2.3,
+    "seconds": 2.4,
+    "ok": true,
+    "failed": [],
+    "warnings": []
+   },
+   {
+    "at": "2027-01-01T02:53:11+00:00",
+    "mode": "fast",
+    "seconds": 2.7,
     "ok": true,
     "failed": [],
     "warnings": []

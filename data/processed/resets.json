@@ -1032,7 +1032,7 @@
   "date": "2026-12-29",
   "hour_utc": 0,
   "minute_utc": 58,
-  "kind": "note",
+  "kind": "related",
   "title": "We will reset again tomorrow",
   "source": "x",
   "url": "https://x.com/thsottiaux/status/2137714741552595054",
@@ -1053,19 +1053,6 @@
   "first_seen": "2026-12-30T06:17:06+00:00"
  },
  {
-  "id": "2138488687654748540",
-  "ts": "2026-12-31T04:13:28Z",
-  "date": "2026-12-31",
-  "hour_utc": 4,
-  "minute_utc": 13,
-  "kind": "related",
-  "title": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been…",
-  "source": "x",
-  "url": "https://x.com/thsottiaux/status/2138488687654748540",
-  "mirror_url": "https://tiboreset.com/r/2138488687654748540",
-  "first_seen": "2026-12-31T06:15:07+00:00"
- },
- {
   "id": "2138509895813218755",
   "ts": "2026-12-31T05:37:45Z",
   "date": "2026-12-31",
@@ -1077,5 +1064,31 @@
   "url": "https://x.com/thsottiaux/status/2138509895813218755",
   "mirror_url": "https://tiboreset.com/r/2138509895813218755",
   "first_seen": "2026-12-31T06:15:07+00:00"
+ },
+ {
+  "id": "2138488687654748540",
+  "ts": "2027-01-01T01:09:01Z",
+  "date": "2027-01-01",
+  "hour_utc": 1,
+  "minute_utc": 9,
+  "kind": "reset",
+  "title": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been…",
+  "source": "x",
+  "url": "https://x.com/thsottiaux/status/2138488687654748540",
+  "mirror_url": "https://tiboreset.com/r/2138488687654748540",
+  "first_seen": "2026-12-31T06:15:07+00:00"
+ },
+ {
+  "id": "2138805081932001443",
+  "ts": "2027-01-01T01:10:43Z",
+  "date": "2027-01-01",
+  "hour_utc": 1,
+  "minute_utc": 10,
+  "kind": "related",
+  "title": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027…",
+  "source": "x",
+  "url": "https://x.com/thsottiaux/status/2138805081932001443",
+  "mirror_url": "https://tiboreset.com/r/2138805081932001443",
+  "first_seen": "2027-01-01T02:53:13+00:00"
  }
 ]
