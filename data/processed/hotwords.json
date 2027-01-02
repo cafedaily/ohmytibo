@@ -354,7 +354,7 @@
    "kind": "word",
    "count_7d": 3,
    "count_28d_before": 2,
-   "lift": 0.77,
+   "lift": 0.78,
    "docs": 3,
    "share": 0.0026,
    "sample": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
@@ -476,7 +476,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 5,
-   "lift": 0.33,
+   "lift": 0.34,
    "docs": 4,
    "share": 0.0044,
    "sample": "Thank you codex",
@@ -548,7 +548,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.67,
+   "lift": 0.68,
    "docs": 4,
    "share": 0.0035,
    "sample": "Better be on top of your token game with a name like that",
@@ -560,7 +560,7 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 3,
-   "lift": 0.67,
+   "lift": 0.68,
    "docs": 3,
    "share": 0.0035,
    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
@@ -572,12 +572,24 @@
    "kind": "word",
    "count_7d": 4,
    "count_28d_before": 4,
-   "lift": 0.32,
+   "lift": 0.33,
    "docs": 4,
    "share": 0.0035,
    "sample": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedba",
    "sample_url": "https://x.com/thsottiaux/status/2138187410047631381",
    "sample_ts": "2026-12-30T08:16:18Z"
+  },
+  {
+   "term": "model",
+   "kind": "word",
+   "count_7d": 4,
+   "count_28d_before": 7,
+   "lift": -0.39,
+   "docs": 3,
+   "share": 0.0035,
+   "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
+   "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
+   "sample_ts": "2026-12-29T01:13:02Z"
   },
   {
    "term": "even",
@@ -710,27 +722,15 @@
    "sample": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And w",
    "sample_url": "https://x.com/thsottiaux/status/2138708920264990785",
    "sample_ts": "2026-12-31T18:48:36Z"
-  },
-  {
-   "term": "happy",
-   "kind": "word",
-   "count_7d": 3,
-   "count_28d_before": 1,
-   "lift": 1.46,
-   "docs": 3,
-   "share": 0.0026,
-   "sample": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half",
-   "sample_url": "https://x.com/thsottiaux/status/2137718503365054966",
-   "sample_ts": "2026-12-29T01:13:02Z"
   }
  ],
  "tokens_recent": 1140,
- "tokens_base": 1473,
+ "tokens_base": 1478,
  "topics": [
   {
    "topic": "Ship-or-reset series",
    "posts": 20,
-   "share": 0.179,
+   "share": 0.177,
    "examples": [
     {
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
@@ -751,8 +751,8 @@
   },
   {
    "topic": "Models",
-   "posts": 17,
-   "share": 0.152,
+   "posts": 18,
+   "share": 0.159,
    "examples": [
     {
      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
@@ -774,7 +774,7 @@
   {
    "topic": "Reset / quota",
    "posts": 15,
-   "share": 0.134,
+   "share": 0.133,
    "examples": [
     {
      "text": "Microsoft Windows https://t.co/lswlEP6ypm",
@@ -796,7 +796,7 @@
   {
    "topic": "Codex / dev tooling",
    "posts": 12,
-   "share": 0.107,
+   "share": 0.106,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -818,7 +818,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 11,
-   "share": 0.098,
+   "share": 0.097,
    "examples": [
     {
      "text": "Daybreak users, what could we improve? Big or small.",
@@ -840,7 +840,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 4,
-   "share": 0.036,
+   "share": 0.035,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -896,25 +896,7 @@
    "total": 3
   },
   {
-   "handle": "LH",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "KritiDiaries",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "itssotsot",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "SuperformerIbby",
+   "handle": "danyafobead",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -926,19 +908,13 @@
    "total": 2
   },
   {
-   "handle": "JamesPoetzscher",
+   "handle": "threejs",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "jxnlco",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "zhoushuijie",
+   "handle": "mattyp",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -956,13 +932,49 @@
    "total": 2
   },
   {
-   "handle": "danyafobead",
+   "handle": "stephendayai",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "SuperformerIbby",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "zhoushuijie",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "JamesPoetzscher",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
    "handle": "ishuagra02",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "itssotsot",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "LH",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "neerajjj6785",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -980,43 +992,13 @@
    "total": 2
   },
   {
-   "handle": "LDT0545",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "threejs",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
    "handle": "VictorTaelin",
    "replies": 1,
    "named": 1,
    "total": 2
   },
   {
-   "handle": "neerajjj6785",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "stephendayai",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "gabriel1",
-   "replies": 1,
-   "named": 1,
-   "total": 2
-  },
-  {
-   "handle": "beffjezos",
+   "handle": "Orion_DesignsX",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -1028,7 +1010,25 @@
    "total": 2
   },
   {
-   "handle": "kimmonismus",
+   "handle": "beffjezos",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "jxnlco",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "KritiDiaries",
+   "replies": 1,
+   "named": 1,
+   "total": 2
+  },
+  {
+   "handle": "gabriel1",
    "replies": 1,
    "named": 1,
    "total": 2
@@ -1109,22 +1109,22 @@
    "ts": "2027-01-01 12:57",
    "text": "Keep the mystery alive",
    "url": "https://x.com/thsottiaux/status/2138862147052646419",
-   "likes": 778,
-   "replies": 51
+   "likes": 846,
+   "replies": 54
   },
   {
    "ts": "2027-01-01 12:45",
    "text": "It’s been a pretty expensive but fun week",
    "url": "https://x.com/thsottiaux/status/2138859167104557308",
-   "likes": 4359,
-   "replies": 221
+   "likes": 4453,
+   "replies": 224
   },
   {
    "ts": "2027-01-01 09:10",
    "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
    "url": "https://x.com/thsottiaux/status/2138805081932001443",
-   "likes": 35097,
-   "replies": 4274
+   "likes": 35616,
+   "replies": 4320
   },
   {
    "ts": "2026-12-30 09:37",
