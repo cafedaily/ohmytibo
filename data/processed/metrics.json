@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T05:39:53.364617+00:00",
- "generated_at_local": "2027-01-02 13:39",
+ "generated_at": "2027-01-02T06:04:15.025480+00:00",
+ "generated_at_local": "2027-01-02 14:04",
  "timezone": "UTC+8",
  "posts": 1215,
  "replies": 881,
@@ -8,9 +8,9 @@
  "first_post": "2026-08-22T00:50:36Z",
  "last_post": "2027-01-02T01:58:14Z",
  "resets_tracked": 48,
- "p_24h": 0.3725,
- "p_48h": 0.6321,
- "modal_reset_at": "2027-01-03T01:39:53.364617+00:00",
+ "p_24h": 0.3624,
+ "p_48h": 0.6312,
+ "modal_reset_at": "2027-01-02T06:04:15.025480+00:00",
  "backtest": {
   "days": 44,
   "brier": 0.1835,
@@ -28,7 +28,7 @@
    "count_28d_before": 0,
    "lift": 4.75,
    "docs": 3,
-   "share": 0.0114,
+   "share": 0.0115,
    "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
    "sample_url": "https://x.com/thsottiaux/status/2138184585750180332",
    "sample_ts": "2026-12-30T08:05:05Z"
@@ -38,7 +38,7 @@
    "kind": "word",
    "count_7d": 9,
    "count_28d_before": 9,
-   "lift": 0.35,
+   "lift": 0.36,
    "docs": 7,
    "share": 0.0079,
    "sample": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
@@ -50,9 +50,9 @@
    "kind": "word",
    "count_7d": 8,
    "count_28d_before": 3,
-   "lift": 1.59,
+   "lift": 1.61,
    "docs": 7,
-   "share": 0.007,
+   "share": 0.0071,
    "sample": "Was stuck, got through",
    "sample_url": "https://x.com/thsottiaux/status/2136995593327456383",
    "sample_ts": "2026-12-27T01:20:27Z"
@@ -62,9 +62,9 @@
    "kind": "word",
    "count_7d": 7,
    "count_28d_before": 1,
-   "lift": 2.56,
+   "lift": 2.57,
    "docs": 2,
-   "share": 0.0061,
+   "share": 0.0062,
    "sample": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how d",
    "sample_url": "https://x.com/thsottiaux/status/2137716780995125550",
    "sample_ts": "2026-12-29T01:06:12Z"
@@ -122,7 +122,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 2,
-   "lift": 1.43,
+   "lift": 1.44,
    "docs": 5,
    "share": 0.0044,
    "sample": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedba",
@@ -134,7 +134,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 5,
-   "lift": 0.34,
+   "lift": 0.35,
    "docs": 4,
    "share": 0.0044,
    "sample": "Thank you codex",
@@ -146,7 +146,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 6,
-   "lift": 0.1,
+   "lift": 0.11,
    "docs": 5,
    "share": 0.0044,
    "sample": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
@@ -158,7 +158,7 @@
    "kind": "word",
    "count_7d": 5,
    "count_28d_before": 6,
-   "lift": 0.1,
+   "lift": 0.11,
    "docs": 3,
    "share": 0.0044,
    "sample": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this i",
@@ -174,7 +174,7 @@
    "count_28d_before": 0,
    "lift": 4.75,
    "docs": 3,
-   "share": 0.0114,
+   "share": 0.0115,
    "sample": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
    "sample_url": "https://x.com/thsottiaux/status/2138184585750180332",
    "sample_ts": "2026-12-30T08:05:05Z"
@@ -316,7 +316,7 @@
   {
    "topic": "Ship-or-reset series",
    "posts": 20,
-   "share": 0.177,
+   "share": 0.18,
    "examples": [
     {
      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
@@ -337,14 +337,9 @@
   },
   {
    "topic": "Models",
-   "posts": 18,
-   "share": 0.159,
+   "posts": 17,
+   "share": 0.153,
    "examples": [
-    {
-     "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-     "url": "https://x.com/thsottiaux/status/2134162240869916889",
-     "ts": "2026-12-19T05:41:43Z"
-    },
     {
      "text": "@Dimillian What do you mean 6.3 Astra is cooked.",
      "url": "https://x.com/thsottiaux/status/2134450547923259663",
@@ -354,35 +349,40 @@
      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll s",
      "url": "https://x.com/thsottiaux/status/2134916389551132815",
      "ts": "2026-12-21T07:38:26Z"
+    },
+    {
+     "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or c",
+     "url": "https://x.com/thsottiaux/status/2134922280706945312",
+     "ts": "2026-12-21T08:01:51Z"
     }
    ]
   },
   {
    "topic": "Reset / quota",
-   "posts": 15,
-   "share": 0.133,
+   "posts": 13,
+   "share": 0.117,
    "examples": [
-    {
-     "text": "Microsoft Windows https://t.co/lswlEP6ypm",
-     "url": "https://x.com/thsottiaux/status/2134161957360218387",
-     "ts": "2026-12-19T05:40:36Z"
-    },
-    {
-     "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-     "url": "https://x.com/thsottiaux/status/2134162240869916889",
-     "ts": "2026-12-19T05:41:43Z"
-    },
     {
      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my res",
      "url": "https://x.com/thsottiaux/status/2135894450614550969",
      "ts": "2026-12-24T00:24:54Z"
+    },
+    {
+     "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+     "url": "https://x.com/thsottiaux/status/2136547424890200433",
+     "ts": "2026-12-25T19:39:35Z"
+    },
+    {
+     "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+     "url": "https://x.com/thsottiaux/status/2136595292728484104",
+     "ts": "2026-12-25T22:49:48Z"
     }
    ]
   },
   {
    "topic": "Codex / dev tooling",
    "posts": 12,
-   "share": 0.106,
+   "share": 0.108,
    "examples": [
     {
      "text": "Codex app was Feb 2 this year?! @ajambrosino",
@@ -404,7 +404,7 @@
   {
    "topic": "Plans / pricing",
    "posts": 11,
-   "share": 0.097,
+   "share": 0.099,
    "examples": [
     {
      "text": "Daybreak users, what could we improve? Big or small.",
@@ -426,7 +426,7 @@
   {
    "topic": "Growth / milestones",
    "posts": 4,
-   "share": 0.035,
+   "share": 0.036,
    "examples": [
     {
      "text": "Alex, we have other users",
@@ -1590,8 +1590,8 @@
    "date": "2026-12-31",
    "posts": 16,
    "replies": 15,
-   "likes": 127355,
-   "engagement_replies": 11528,
+   "likes": 127719,
+   "engagement_replies": 11543,
    "reset": 0,
    "banked": 0
   },
@@ -1599,8 +1599,8 @@
    "date": "2027-01-01",
    "posts": 11,
    "replies": 8,
-   "likes": 88013,
-   "engagement_replies": 9507,
+   "likes": 88507,
+   "engagement_replies": 9544,
    "reset": 1,
    "banked": 0
   },
@@ -1608,8 +1608,8 @@
    "date": "2027-01-02",
    "posts": 6,
    "replies": 5,
-   "likes": 31235,
-   "engagement_replies": 3368,
+   "likes": 31717,
+   "engagement_replies": 3413,
    "reset": 0,
    "banked": 0
   }
